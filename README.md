@@ -23,6 +23,10 @@ ServiceFlow là hệ thống quản lý hoạt động cung cấp dịch vụ k�
 | 09 | [Requirements Traceability Matrix](docs/09-requirements-traceability-matrix.md) | Bản nháp truy vết 62 FR, 25 NFR và test case dự kiến; chưa có test thực thi |
 | 10 | Mô hình dữ liệu và thiết kế kỹ thuật | Chưa bắt đầu; chỉ thực hiện sau khi rà soát các tài liệu nghiệp vụ |
 
+## Sổ quyết định cần xác nhận
+
+[Open Decisions Register](docs/open-decisions-register.md) tổng hợp 153 mục còn mở từ BA-01 đến BA-09. Các mục chưa có người chịu trách nhiệm hoặc thời hạn cho tới khi doanh nghiệp chỉ định; không tự gán giá trị hay chính sách.
+
 ## Nguyên tắc phát triển
 
 - Commit message và nội dung commit bằng tiếng Việt.
