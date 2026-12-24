@@ -92,7 +92,7 @@ Khách hàng/người đại diện, nhà cung cấp, ngân hàng và hệ thố
 | Kiểm tra chuẩn bị/an toàn | I | A | — | C | C | R | R | C | — | — | — | C | — |
 | Thực hiện Work Order | I | A | — | C | C | R | R | C | — | — | — | C | — |
 | Ghi nhận nhật ký/ảnh/bằng chứng | I | A | — | — | I | R | R | C | — | — | — | C | — |
-| Ghi nhận và xác nhận giờ công | I | A | — | — | C | A/R* | R | — | — | C | — | — | — |
+| Ghi nhận và xác nhận giờ công | I | A | — | — | C | R | R | — | — | C | — | — | — |
 | Đề xuất phát sinh | I | A | C | R | C | R | R | C | C | C | — | C | — |
 | Tổ chức khắc phục/làm lại | I | A | C | C | R | R | R | C | — | C | — | C | — |
 
