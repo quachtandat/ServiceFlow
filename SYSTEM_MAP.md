@@ -1,6 +1,6 @@
 # SYSTEM_MAP — Bản đồ tài liệu và hệ thống ServiceFlow
 
-- Phiên bản: 0.1
+- Phiên bản: 0.2
 - Cập nhật: 24/12/2026
 - Trạng thái repository: Khởi tạo tài liệu nghiệp vụ; chưa có source code ứng dụng.
 
@@ -16,9 +16,9 @@ Khi source code được tạo, phải cập nhật bản đồ này cùng mỗi
 |---|---|---|
 | Tổng quan dự án và trạng thái BA | `README.md` | Bắt đầu một phiên làm việc hoặc cần xem tiến độ tài liệu |
 | Business Scope và Business Context | `docs/01-business-scope-context.md` | Mọi thay đổi ảnh hưởng phạm vi, mô hình vận hành hoặc ranh giới hệ thống |
-| Bản đồ hệ thống | `SYSTEM_MAP.md` | Bắt đầu mọi công việc sửa chức năng hoặc cập nhật kiến trúc |
+| Danh mục Actor, Role và Responsibility | `docs/02-actors-roles-responsibilities.md` | Xác định người thực hiện, quyền nghiệp vụ, phạm vi dữ liệu và phân tách nhiệm vụ trước khi thiết kế quy trình/phân quyền |\n| Bản đồ hệ thống | `SYSTEM_MAP.md` | Bắt đầu mọi công việc sửa chức năng hoặc cập nhật kiến trúc |
 
-## 3. Ánh xạ nghiệp vụ sang module dự kiến
+## 3. Tài liệu BA theo thứ tự phụ thuộc\n\n| Mã | Tài liệu | Trạng thái |\n|---|---|---|\n| BA-01 | `docs/01-business-scope-context.md` | Bản nháp cơ sở, cần rà soát |\n| BA-02 | `docs/02-actors-roles-responsibilities.md` | Bản nháp đề xuất, cần rà soát |\n| BA-03 trở đi | Quy trình, quy tắc, ngoại lệ, chứng từ, ma trận trách nhiệm, yêu cầu và truy vết | Chưa hoàn thiện |\n\n## 4. Ánh xạ nghiệp vụ sang module dự kiến
 
 Các tên dưới đây là mã phân hệ nghiệp vụ, chưa khẳng định tên thư mục hoặc source file triển khai.
 
@@ -35,7 +35,7 @@ Các tên dưới đây là mã phân hệ nghiệp vụ, chưa khẳng định 
 | GOV | Tài khoản, phân quyền, phê duyệt, nhật ký | BA-01, Actor/Role, RACI, Approval Matrix |
 | RPT | Báo cáo vận hành, nhân sự, kho, tài chính, chất lượng | BA-01, FR/NFR, Traceability Matrix |
 
-## 4. Các luồng liên phân hệ
+## 5. Các luồng liên phân hệ
 
 ### 4.1. Luồng dịch vụ
 
@@ -53,7 +53,7 @@ WO xác định nhu cầu → INV kiểm tra tồn → mua hàng/nhận hàng �
 
 GOV áp dụng xuyên suốt các phân hệ: xác thực người thao tác, phân quyền theo vai trò và phạm vi dữ liệu, phê duyệt, nhật ký và kiểm tra.
 
-## 5. Quy tắc truy tìm source file khi triển khai
+## 6. Quy tắc truy tìm source file khi triển khai
 
 Khi một chức năng được yêu cầu sửa:
 1. Đọc mục chức năng tương ứng trong SYSTEM_MAP.
@@ -66,7 +66,7 @@ Khi một chức năng được yêu cầu sửa:
 
 Không đoán đường dẫn source file. Chỉ ghi đường dẫn sau khi file thực sự tồn tại trong repository.
 
-## 6. Vị trí source code hiện tại
+## 7. Vị trí source code hiện tại
 
 Chưa có source code ứng dụng trong repository tại thời điểm lập bản đồ này. Các đường dẫn module ở mục 3 chỉ là phân hệ nghiệp vụ, không phải đường dẫn code đã tồn tại.
 
@@ -85,7 +85,7 @@ Khi khởi tạo source code, cập nhật bảng sau:
 | GOV | Chưa triển khai | Chưa triển khai | Chưa triển khai | Chưa triển khai | Chưa có |
 | RPT | Chưa triển khai | Chưa triển khai | Chưa triển khai | Chưa triển khai | Chưa có |
 
-## 7. Tài liệu kiểm thử
+## 8. Tài liệu kiểm thử
 
 Các tài liệu kiểm thử sẽ được bổ sung khi bắt đầu triển khai:
 - `docs/qa/TEST_STRATEGY.md`: chiến lược, loại kiểm thử, môi trường và tiêu chí.
@@ -94,7 +94,7 @@ Các tài liệu kiểm thử sẽ được bổ sung khi bắt đầu triển k
 
 Không ghi kết quả kiểm thử chưa thực sự chạy. Không ghi tải đồng thời hoặc số user vượt quá thực tế đã thử.
 
-## 8. Quy tắc cập nhật bản đồ
+## 9. Quy tắc cập nhật bản đồ
 
 Phải cập nhật SYSTEM_MAP khi:
 - Thêm, xóa hoặc đổi tên module/source file.
