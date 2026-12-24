@@ -15,7 +15,7 @@ ServiceFlow là hệ thống quản lý hoạt động cung cấp dịch vụ k�
 | 01 | [Business Scope và Business Context](docs/01-business-scope-context.md) | Bản nháp cơ sở, cần rà soát |
 | 02 | [Danh mục Actor, Role và Responsibility](docs/02-actors-roles-responsibilities.md) | Bản nháp đề xuất, cần rà soát |
 | 03 | [Business Process Flow](docs/03-business-process-flow.md) | Bản nháp đề xuất 9 quy trình, cần rà soát |
-| 04 | Business Rules Catalogue | Đã có quy tắc nền tảng trong nghiên cứu; sẽ chuẩn hóa thành tài liệu |
+| 04 | [Business Rules Catalogue](docs/04-business-rules-catalogue.md) | Bản nháp 99 quy tắc BR-001–BR-099, cần rà soát |
 | 05 | Exception Handling Catalogue | Chưa thực hiện |
 | 06 | Document Flow và hồ sơ chứng từ | Đã có danh mục sơ bộ; sẽ chuẩn hóa |
 | 07 | RACI Matrix và Approval Matrix | Chưa thực hiện |
