@@ -18,7 +18,7 @@ ServiceFlow là hệ thống quản lý hoạt động cung cấp dịch vụ k�
 | 04 | [Business Rules Catalogue](docs/04-business-rules-catalogue.md) | Bản nháp 99 quy tắc BR-001–BR-099, cần rà soát |
 | 05 | [Exception Handling Catalogue](docs/05-exception-handling-catalogue.md) | Bản nháp 21 tình huống EXC-001–EXC-021, cần rà soát |
 | 06 | [Document Flow và hồ sơ chứng từ](docs/06-document-flow-and-records.md) | Bản nháp 42 loại hồ sơ/chứng từ, luồng 9 quy trình; cần rà soát |
-| 07 | RACI Matrix và Approval Matrix | Chưa thực hiện |
+| 07 | [RACI Matrix và Approval Matrix](docs/07-raci-and-approval-matrix.md) | Bản nháp RACI, 28 điểm phê duyệt và 13 nhóm SoD; hạn mức chờ xác nhận |
 | 08 | Functional Requirements và Non-functional Requirements | Chưa thực hiện |
 | 09 | Traceability Matrix | Chưa thực hiện |
 | 10 | Mô hình dữ liệu và thiết kế kỹ thuật | Chưa bắt đầu; chỉ thực hiện sau khi rà soát các tài liệu nghiệp vụ |
