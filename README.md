@@ -1,0 +1,37 @@
+# ServiceFlow
+
+ServiceFlow là hệ thống quản lý hoạt động cung cấp dịch vụ kỹ thuật theo mô hình doanh nghiệp trực tiếp quản lý đội kỹ thuật viên.
+
+## Mô hình vận hành nền tảng
+
+- Doanh nghiệp trực tiếp tiếp nhận khách hàng, quản lý kỹ thuật viên, điều phối công việc và chịu trách nhiệm chất lượng dịch vụ.
+- Đối tác giới thiệu khách, đội thuê ngoài và nhà thầu phụ là các luồng mở rộng, không phải mô hình vận hành cốt lõi.
+- Nghiệp vụ dịch vụ, nhân sự, vật tư, tài chính, bảo hành và kiểm soát nội bộ phải được đặc tả trước khi thiết kế cơ sở dữ liệu hoặc kiến trúc kỹ thuật.
+
+## Tài liệu Business Analysis
+
+| Thứ tự | Tài liệu | Trạng thái |
+|---|---|---|
+| 01 | [Business Scope và Business Context](docs/01-business-scope-context.md) | Bản nháp cơ sở, cần rà soát |
+| 02 | Danh mục Actor, Role và Responsibility | Chưa thực hiện |
+| 03 | Business Process Flow | Chưa thực hiện |
+| 04 | Business Rules Catalogue | Đã có quy tắc nền tảng trong nghiên cứu; sẽ chuẩn hóa thành tài liệu |
+| 05 | Exception Handling Catalogue | Chưa thực hiện |
+| 06 | Document Flow và hồ sơ chứng từ | Đã có danh mục sơ bộ; sẽ chuẩn hóa |
+| 07 | RACI Matrix và Approval Matrix | Chưa thực hiện |
+| 08 | Functional Requirements và Non-functional Requirements | Chưa thực hiện |
+| 09 | Traceability Matrix | Chưa thực hiện |
+| 10 | Mô hình dữ liệu và thiết kế kỹ thuật | Chưa bắt đầu; chỉ thực hiện sau khi rà soát các tài liệu nghiệp vụ |
+
+## Nguyên tắc phát triển
+
+- Commit message và nội dung commit bằng tiếng Việt.
+- Code rõ ràng, dễ bảo trì; không viết comment trong source code.
+- Duy trì [SYSTEM_MAP.md](SYSTEM_MAP.md) để tra cứu vị trí tài liệu, module và source file theo chức năng.
+- Mỗi chức năng phải được kiểm thử; lỗi phải có kịch bản tái hiện, số lần tái hiện, môi trường và số người dùng/tải đã thử.
+- Quy trình xử lý lỗi tối đa 3 vòng sửa và kiểm thử lại. Lỗi chưa giải quyết phải được ghi nhận minh bạch.
+- Không tự suy đoán quyết định nghiệp vụ, hạn mức, chính sách hoặc quy định pháp lý. Nội dung chưa xác nhận phải được đánh dấu rõ.
+
+## Trạng thái repository
+
+Repository đang được khởi tạo từ bộ tài liệu nghiệp vụ. Chưa có source code ứng dụng ở thời điểm tạo tài liệu này.
