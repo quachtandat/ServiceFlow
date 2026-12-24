@@ -110,7 +110,38 @@ BA-07 xác định RACI theo hoạt động BP-01 đến BP-09, 28 điểm phê 
 
 Không triển khai quyền duyệt hoặc hạn mức theo các dòng tham chiếu nếu chưa có quyết định chính thức. Người có trách nhiệm cuối cùng (A) không mặc nhiên là người có thẩm quyền ký/duyệt giao dịch.
 
-## 8. Ánh xạ quy trình sang phân hệ
+## 8. Yêu cầu chức năng và phi chức năng
+
+BA-08 chuyển phạm vi và tài liệu nghiệp vụ thành 62 yêu cầu chức năng FR-001–FR-062 và 25 yêu cầu phi chức năng NFR-001–NFR-025. Mỗi FR có ưu tiên, trạng thái, nguồn và điều kiện chấp nhận; NFR có cách xác minh và các chỉ tiêu cần doanh nghiệp xác nhận.
+
+| Nhóm yêu cầu | Phạm vi | Phân hệ chính |
+|---|---|---|
+| FR-001–FR-008 | Khách hàng, liên hệ, địa điểm, thiết bị và tiếp nhận | CRM |
+| FR-009–FR-016 | Khảo sát, báo giá, hợp đồng, phát sinh | SRV, CRM, GOV |
+| FR-017–FR-024 | Work Order, điều phối, nhật ký và phát sinh | WO, SRV |
+| FR-025–FR-030 | Nhân sự, giờ công và chi phí nhân công | HR, LAB, FIN |
+| FR-031–FR-039 | Vật tư, mua hàng, kho và kiểm kê | INV, WO, FIN |
+| FR-040–FR-049 | Thu chi, công nợ, tạm ứng và quyết toán | FIN, INV, LAB |
+| FR-050–FR-054 | Nghiệm thu, khiếu nại và bảo hành | WO, QA, WAR |
+| FR-055–FR-062 | Phân quyền, phê duyệt, chứng từ, ngoại lệ, báo cáo và tích hợp | GOV, RPT, các phân hệ |
+| NFR-001–NFR-025 | Bảo mật, audit, toàn vẹn, khả dụng, hiệu năng, sao lưu, tương thích và vận hành | Xuyên suốt |
+
+Không chuyển yêu cầu PROPOSED/PENDING thành validation cứng. Không tự đặt chỉ tiêu số cho hiệu năng, tải, sẵn sàng, RPO/RTO hoặc thời gian phục hồi khi chưa có dữ liệu và quyết định của doanh nghiệp.
+
+## 9. Requirements Traceability Matrix
+
+BA-09 liên kết FR-001–FR-062 và NFR-001–NFR-025 với BP-01–BP-09, BR-001–BR-099, EXC-001–EXC-021, DOC-001–DOC-042, Role, APR/SOD và test case dự kiến TC/NTC. Các mã test là kế hoạch, trạng thái mặc định NOT RUN; không phải bằng chứng kiểm thử.
+
+| Ma trận | Phạm vi | Mục đích |
+|---|---|---|
+| FR Traceability | 62 FR | Nguồn nghiệp vụ, quy trình, quy tắc, ngoại lệ, chứng từ, role/approval và TC |
+| NFR Traceability | 25 NFR | FR liên quan, policy nguồn, phương pháp xác minh và NTC |
+| Process Coverage | BP-01 đến BP-09 | Nhìn yêu cầu theo từng quy trình |
+| Change Impact | BP/BR/EXC/DOC/Role/APR/FR/NFR | Xác định yêu cầu và test bị ảnh hưởng khi thay đổi |
+
+Khi một nguồn thay đổi, phải rà soát các yêu cầu tham chiếu nguồn đó, cập nhật tài liệu liên quan và đánh giá kiểm thử hồi quy.
+
+## 10. Ánh xạ quy trình sang phân hệ
 
 Tên dưới đây là mã phân hệ nghiệp vụ, chưa khẳng định tên thư mục hoặc source file triển khai.
 
@@ -126,7 +157,7 @@ Tên dưới đây là mã phân hệ nghiệp vụ, chưa khẳng định tên 
 | BP-08 Thu tiền/công nợ/quyết toán | FIN, INV, LAB, GOV | BA-02, BA-03, BA-04, BA-05, BA-06, BA-07 |
 | BP-09 Bảo hành/khiếu nại | WAR, WO, CRM, FIN, GOV | BA-02, BA-03, BA-04, BA-05, BA-06, BA-07 |
 
-## 9. Ánh xạ nghiệp vụ sang module dự kiến
+## 11. Ánh xạ nghiệp vụ sang module dự kiến
 
 | Mã phân hệ | Chức năng | Tài liệu nghiệp vụ cần đọc trước khi triển khai |
 |---|---|---|
