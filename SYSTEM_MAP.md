@@ -1,6 +1,6 @@
 # SYSTEM_MAP — Bản đồ tài liệu và hệ thống ServiceFlow
 
-- Phiên bản: 0.4
+- Phiên bản: 0.5
 - Cập nhật: 24/12/2026
 - Trạng thái repository: Đang xây dựng bộ tài liệu nghiệp vụ; chưa có source code ứng dụng.
 
@@ -19,6 +19,7 @@ Khi source code được tạo, phải cập nhật bản đồ này cùng mỗi
 | Actor, Role và Responsibility | `docs/02-actors-roles-responsibilities.md` | Xác định người thực hiện, trách nhiệm, phạm vi dữ liệu và SoD |
 | Business Process Flow | `docs/03-business-process-flow.md` | Tra cứu luồng xử lý, điều kiện bắt đầu/kết thúc, trạng thái, chứng từ và ngoại lệ |
 | Business Rules Catalogue | `docs/04-business-rules-catalogue.md` | Tra cứu mã BR, mức xác nhận, điều kiện áp dụng, kiểm soát và vấn đề cần quyết định |
+| Exception Handling Catalogue | `docs/05-exception-handling-catalogue.md` | Tra cứu tình huống ngoại lệ, phân tuyến, bước xử lý, chứng từ, điều kiện đóng và điểm cần chuyển cấp |
 | Bản đồ hệ thống | `SYSTEM_MAP.md` | Bắt đầu mọi công việc sửa chức năng hoặc cập nhật kiến trúc |
 
 ## 3. Tài liệu BA theo thứ tự phụ thuộc
@@ -29,7 +30,7 @@ Khi source code được tạo, phải cập nhật bản đồ này cùng mỗi
 | BA-02 | `docs/02-actors-roles-responsibilities.md` | Bản nháp đề xuất, cần rà soát |
 | BA-03 | `docs/03-business-process-flow.md` | Bản nháp đề xuất 9 quy trình, cần rà soát |
 | BA-04 | `docs/04-business-rules-catalogue.md` | Bản nháp 99 quy tắc BR-001–BR-099, cần rà soát |
-| BA-05 | Exception Handling Catalogue | Chưa thực hiện |
+| BA-05 | `docs/05-exception-handling-catalogue.md` | Bản nháp 21 tình huống EXC-001–EXC-021, cần rà soát |
 | BA-06 | Document Flow và hồ sơ chứng từ | Có danh mục sơ bộ; chưa chuẩn hóa |
 | BA-07 | RACI Matrix và Approval Matrix | Chưa thực hiện |
 | BA-08 | Functional Requirements và Non-functional Requirements | Chưa thực hiện |
@@ -54,56 +55,85 @@ BA-04 là catalogue tham chiếu quy tắc cho các quy trình và phân hệ. M
 
 Không chuyển quy tắc PROPOSED hoặc PENDING thành validation cứng trước khi được phê duyệt. Quy tắc LEGAL-REVIEW cần được kiểm tra theo quy định hiện hành trước khi áp dụng.
 
-## 5. Ánh xạ quy trình sang phân hệ
+## 5. Ngoại lệ và kiểm soát xử lý
+
+BA-05 là catalogue tham chiếu các tình huống ngoại lệ EXC-001–EXC-021. Tài liệu phân loại rủi ro, điều kiện phát sinh, cách phát hiện, đầu mối tiếp nhận, người chủ trì, cấp quyết định, các bước xử lý, chứng từ, kết quả đóng và vấn đề cần doanh nghiệp xác nhận.
+
+| Nhóm | Dải mã | Phân hệ chịu ảnh hưởng |
+|---|---|---|
+| Khách hàng đổi lịch/hủy/từ chối | EXC-001–EXC-003 | CRM, SRV, WO, FIN |
+| Nhân sự/điều phối | EXC-004–EXC-005 | HR, WO, LAB |
+| Vật tư/mua hàng | EXC-006–EXC-008 | INV, WO, FIN |
+| Phát sinh/an toàn | EXC-009–EXC-010 | SRV, WO, GOV |
+| Nghiệm thu/khiếu nại | EXC-011–EXC-012 | WO, WAR, CRM, FIN |
+| Tiền mặt/công nợ/tạm ứng | EXC-013–EXC-015 | FIN, GOV |
+| Bảo hành/làm lại | EXC-016–EXC-017 | WAR, WO, FIN, LAB |
+| Mất kết nối/đồng bộ/dữ liệu | EXC-018–EXC-020 | GOV, FIN, INV, các phân hệ tích hợp |
+| Gian lận/vượt quyền | EXC-021 | GOV, tất cả phân hệ |
+
+Nguyên tắc kiểm soát:
+- Rủi ro an toàn, gian lận, thiếu chứng từ, vượt quyền hoặc giao dịch tài chính/kho chưa rõ trạng thái phải được tạm dừng ở bước có rủi ro và chuyển cấp.
+- Không tự động ghi nhận giao dịch, điều chỉnh kho/công nợ, khấu trừ lương hoặc kết luận trách nhiệm khi chưa đủ căn cứ.
+- Lưu hồ sơ, chứng từ và audit trail; không xóa/ghi đè giao dịch đã xác nhận.
+- Các trạng thái và phân tuyến trong BA-05 là đề xuất cho tới khi được doanh nghiệp phê duyệt.
+- BA-07 phải chuẩn hóa RACI, quyền quyết định, hạn mức và cơ chế kiêm nhiệm.
+
+## 6. Ánh xạ quy trình sang phân hệ
 
 Tên dưới đây là mã phân hệ nghiệp vụ, chưa khẳng định tên thư mục hoặc source file triển khai.
 
 | Quy trình | Phân hệ liên quan | Tài liệu cần đọc |
 |---|---|---|
-| BP-01 Tiếp nhận khách hàng/yêu cầu | CRM | BA-01, BA-02, BA-03 |
-| BP-02 Khảo sát/báo giá | CRM, SRV, GOV | BA-01, BA-02, BA-03, BA-04 |
-| BP-03 Hợp đồng/Work Order | CRM, SRV, WO, GOV | BA-01, BA-02, BA-03, BA-04 |
-| BP-04 Lịch/điều phối | WO, HR, LAB | BA-02, BA-03, BA-04 |
-| BP-05 Mua hàng/kho/cấp phát | INV, WO, FIN, GOV | BA-02, BA-03, BA-04, BA-06, BA-07 |
-| BP-06 Thực hiện/giờ công | WO, HR, LAB, INV | BA-02, BA-03, BA-04 |
+| BP-01 Tiếp nhận khách hàng/yêu cầu | CRM | BA-01, BA-02, BA-03, BA-05 |
+| BP-02 Khảo sát/báo giá | CRM, SRV, GOV | BA-01, BA-02, BA-03, BA-04, BA-05 |
+| BP-03 Hợp đồng/Work Order | CRM, SRV, WO, GOV | BA-01, BA-02, BA-03, BA-04, BA-05 |
+| BP-04 Lịch/điều phối | WO, HR, LAB | BA-02, BA-03, BA-04, BA-05 |
+| BP-05 Mua hàng/kho/cấp phát | INV, WO, FIN, GOV | BA-02, BA-03, BA-04, BA-05, BA-06, BA-07 |
+| BP-06 Thực hiện/giờ công | WO, HR, LAB, INV | BA-02, BA-03, BA-04, BA-05 |
 | BP-07 Nghiệm thu/phát sinh | WO, SRV, WAR, FIN | BA-02, BA-03, BA-04, BA-05, BA-06 |
-| BP-08 Thu tiền/công nợ/quyết toán | FIN, INV, LAB, GOV | BA-02, BA-03, BA-04, BA-06, BA-07 |
+| BP-08 Thu tiền/công nợ/quyết toán | FIN, INV, LAB, GOV | BA-02, BA-03, BA-04, BA-05, BA-06, BA-07 |
 | BP-09 Bảo hành/khiếu nại | WAR, WO, CRM, FIN, GOV | BA-02, BA-03, BA-04, BA-05, BA-06 |
 
-## 6. Ánh xạ nghiệp vụ sang module dự kiến
+## 7. Ánh xạ nghiệp vụ sang module dự kiến
 
 | Mã phân hệ | Chức năng | Tài liệu nghiệp vụ cần đọc trước khi triển khai |
 |---|---|---|
-| CRM | Khách hàng, người liên hệ, địa điểm, thiết bị | BA-01, BA-02, BA-03, Process CRM, Rules CRM |
-| SRV | Tiếp nhận, khảo sát, báo giá, hợp đồng | BA-01, BA-02, BA-03, Rules SRV, Exception SRV |
-| WO | Lệnh công việc, lịch và điều phối | BA-01, BA-02, BA-03, Rules WO |
-| HR | Nhân viên, đội, kỹ năng, ca và lịch | BA-01, BA-02, BA-03 |
-| LAB | Chấm công, thời gian thực tế, định mức và chi phí nhân công | BA-01, BA-03, Rules LAB |
-| INV | Kho, vật tư, mua hàng, cấp phát, hoàn trả | BA-01, BA-03, Rules INV, Document Flow |
-| FIN | Thu chi, công nợ, tạm ứng, thanh toán, quyết toán | BA-01, BA-03, Rules FIN, Approval Matrix |
-| WAR | Bảo hành, khiếu nại, làm lại và chất lượng | BA-01, BA-03, Exception Catalogue |
-| GOV | Tài khoản, phân quyền, phê duyệt, nhật ký | BA-02, BA-03, RACI, Approval Matrix |
-| RPT | Báo cáo vận hành, nhân sự, kho, tài chính, chất lượng | BA-01, BA-03, FR/NFR, Traceability Matrix |
+| CRM | Khách hàng, người liên hệ, địa điểm, thiết bị | BA-01, BA-02, BA-03, BA-05, Process CRM, Rules CRM |
+| SRV | Tiếp nhận, khảo sát, báo giá, hợp đồng | BA-01, BA-02, BA-03, BA-04, BA-05 |
+| WO | Lệnh công việc, lịch và điều phối | BA-01, BA-02, BA-03, BA-04, BA-05 |
+| HR | Nhân viên, đội, kỹ năng, ca và lịch | BA-01, BA-02, BA-03, BA-05 |
+| LAB | Chấm công, thời gian thực tế, định mức và chi phí nhân công | BA-01, BA-03, BA-04, BA-05 |
+| INV | Kho, vật tư, mua hàng, cấp phát, hoàn trả | BA-01, BA-03, BA-04, BA-05, Document Flow |
+| FIN | Thu chi, công nợ, tạm ứng, thanh toán, quyết toán | BA-01, BA-03, BA-04, BA-05, Approval Matrix |
+| WAR | Bảo hành, khiếu nại, làm lại và chất lượng | BA-01, BA-03, BA-04, BA-05, Document Flow |
+| GOV | Tài khoản, phân quyền, phê duyệt, nhật ký | BA-02, BA-03, BA-04, BA-05, RACI, Approval Matrix |
+| RPT | Báo cáo vận hành, nhân sự, kho, tài chính, chất lượng | BA-01, BA-03, BA-04, BA-05, FR/NFR, Traceability Matrix |
 
-## 7. Các luồng liên phân hệ
+## 8. Các luồng liên phân hệ
 
-### 6.1. Luồng dịch vụ
+### 8.1. Luồng dịch vụ
 
 CRM → SRV → WO → thực hiện dịch vụ → nghiệm thu → FIN → WAR.
 
-### 6.2. Luồng nhân lực
+### 8.2. Luồng nhân lực
 
 HR → lập lịch/ca → WO phân công → ghi nhận thời gian → LAB → FIN.
 
-### 6.3. Luồng vật tư
+### 8.3. Luồng vật tư
 
 WO xác định nhu cầu → INV kiểm tra tồn → mua hàng/nhận hàng → cấp phát → kỹ thuật viên nhận → sử dụng/hoàn trả → đối soát giá vốn.
 
-### 6.4. Luồng kiểm soát
+### 8.4. Luồng kiểm soát
 
 GOV áp dụng xuyên suốt các phân hệ: xác thực người thao tác, phân quyền theo vai trò và phạm vi dữ liệu, phê duyệt, nhật ký và kiểm tra.
 
-## 8. Quy tắc truy tìm source file khi triển khai
+### 8.5. Luồng ngoại lệ
+
+Quy trình phát sinh → tạo hồ sơ EXC → phân loại rủi ro → phân công chủ trì → xác minh/chờ phê duyệt → thực hiện phương án → kiểm tra kết quả → đóng hồ sơ.
+
+Ngoại lệ có thể liên kết nhiều Work Order/chứng từ nhưng không thay thế hoặc xóa hồ sơ giao dịch gốc.
+
+## 9. Quy tắc truy tìm source file khi triển khai
 
 Khi một chức năng được yêu cầu sửa:
 1. Đọc mục chức năng tương ứng trong SYSTEM_MAP.
@@ -117,7 +147,7 @@ Khi một chức năng được yêu cầu sửa:
 
 Không đoán đường dẫn source file. Chỉ ghi đường dẫn sau khi file thực sự tồn tại trong repository.
 
-## 9. Vị trí source code hiện tại
+## 10. Vị trí source code hiện tại
 
 Chưa có source code ứng dụng trong repository. Các mã phân hệ ở trên là phân hệ nghiệp vụ, không phải đường dẫn code đã tồn tại.
 
@@ -134,7 +164,7 @@ Chưa có source code ứng dụng trong repository. Các mã phân hệ ở tr�
 | GOV | Chưa triển khai | Chưa triển khai | Chưa triển khai | Chưa triển khai | Chưa có |
 | RPT | Chưa triển khai | Chưa triển khai | Chưa triển khai | Chưa triển khai | Chưa có |
 
-## 10. Tài liệu kiểm thử
+## 11. Tài liệu kiểm thử
 
 Các tài liệu kiểm thử sẽ được bổ sung khi bắt đầu triển khai:
 - `docs/qa/TEST_STRATEGY.md`: chiến lược, loại kiểm thử, môi trường và tiêu chí.
@@ -143,7 +173,7 @@ Các tài liệu kiểm thử sẽ được bổ sung khi bắt đầu triển k
 
 Không ghi kết quả kiểm thử chưa thực sự chạy. Không ghi tải đồng thời hoặc số user vượt quá thực tế đã thử.
 
-## 11. Quy tắc cập nhật bản đồ
+## 12. Quy tắc cập nhật bản đồ
 
 Phải cập nhật SYSTEM_MAP khi:
 - Thêm, xóa hoặc đổi tên module/source file.
