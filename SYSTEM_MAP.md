@@ -1,6 +1,6 @@
 # SYSTEM_MAP — Bản đồ tài liệu và hệ thống ServiceFlow
 
-- Phiên bản: 1.0
+- Phiên bản: 1.1
 - Cập nhật: 24/12/2026
 - Trạng thái repository: Đang xây dựng bộ tài liệu nghiệp vụ; chưa có source code ứng dụng.
 
@@ -152,30 +152,30 @@ Tên dưới đây là mã phân hệ nghiệp vụ, chưa khẳng định tên 
 
 | Quy trình | Phân hệ liên quan | Tài liệu cần đọc |
 |---|---|---|
-| BP-01 Tiếp nhận khách hàng/yêu cầu | CRM | BA-01, BA-02, BA-03, BA-05, BA-06, BA-07 |
+| BP-01 Tiếp nhận khách hàng/yêu cầu | CRM | BA-01, BA-02, BA-03, BA-04, BA-05, BA-06, BA-07, BA-08, BA-09 |
 | BP-02 Khảo sát/báo giá | CRM, SRV, GOV | BA-01, BA-02, BA-03, BA-04, BA-05, BA-06, BA-07, BA-08, BA-09 |
-| BP-03 Hợp đồng/Work Order | CRM, SRV, WO, GOV | BA-01, BA-02, BA-03, BA-04, BA-05, BA-06, BA-07 |
-| BP-04 Lịch/điều phối | WO, HR, LAB | BA-02, BA-03, BA-04, BA-05, BA-06, BA-07 |
-| BP-05 Mua hàng/kho/cấp phát | INV, WO, FIN, GOV | BA-02, BA-03, BA-04, BA-05, BA-06, BA-07 |
-| BP-06 Thực hiện/giờ công | WO, HR, LAB, INV | BA-02, BA-03, BA-04, BA-05, BA-06, BA-07 |
-| BP-07 Nghiệm thu/phát sinh | WO, SRV, WAR, FIN | BA-02, BA-03, BA-04, BA-05, BA-06, BA-07 |
-| BP-08 Thu tiền/công nợ/quyết toán | FIN, INV, LAB, GOV | BA-02, BA-03, BA-04, BA-05, BA-06, BA-07 |
-| BP-09 Bảo hành/khiếu nại | WAR, WO, CRM, FIN, GOV | BA-02, BA-03, BA-04, BA-05, BA-06, BA-07 |
+| BP-03 Hợp đồng/Work Order | CRM, SRV, WO, GOV | BA-01, BA-02, BA-03, BA-04, BA-05, BA-06, BA-07, BA-08, BA-09 |
+| BP-04 Lịch/điều phối | WO, HR, LAB | BA-01, BA-02, BA-03, BA-04, BA-05, BA-06, BA-07, BA-08, BA-09 |
+| BP-05 Mua hàng/kho/cấp phát | INV, WO, FIN, GOV | BA-01, BA-02, BA-03, BA-04, BA-05, BA-06, BA-07, BA-08, BA-09 |
+| BP-06 Thực hiện/giờ công | WO, HR, LAB, INV | BA-01, BA-02, BA-03, BA-04, BA-05, BA-06, BA-07, BA-08, BA-09 |
+| BP-07 Nghiệm thu/phát sinh | WO, SRV, WAR, FIN | BA-01, BA-02, BA-03, BA-04, BA-05, BA-06, BA-07, BA-08, BA-09 |
+| BP-08 Thu tiền/công nợ/quyết toán | FIN, INV, LAB, GOV | BA-01, BA-02, BA-03, BA-04, BA-05, BA-06, BA-07, BA-08, BA-09 |
+| BP-09 Bảo hành/khiếu nại | WAR, WO, CRM, FIN, GOV | BA-01, BA-02, BA-03, BA-04, BA-05, BA-06, BA-07, BA-08, BA-09 |
 
 ## 12. Ánh xạ nghiệp vụ sang module dự kiến
 
 | Mã phân hệ | Chức năng | Tài liệu nghiệp vụ cần đọc trước khi triển khai |
 |---|---|---|
-| CRM | Khách hàng, người liên hệ, địa điểm, thiết bị | BA-01, BA-02, BA-03, BA-05, Process CRM, Rules CRM |
-| SRV | Tiếp nhận, khảo sát, báo giá, hợp đồng | BA-01, BA-02, BA-03, BA-04, BA-05 |
-| WO | Lệnh công việc, lịch và điều phối | BA-01, BA-02, BA-03, BA-04, BA-05 |
-| HR | Nhân viên, đội, kỹ năng, ca và lịch | BA-01, BA-02, BA-03, BA-05 |
-| LAB | Chấm công, thời gian thực tế, định mức và chi phí nhân công | BA-01, BA-03, BA-04, BA-05 |
-| INV | Kho, vật tư, mua hàng, cấp phát, hoàn trả | BA-01, BA-03, BA-04, BA-05, Document Flow |
-| FIN | Thu chi, công nợ, tạm ứng, thanh toán, quyết toán | BA-01, BA-03, BA-04, BA-05, Approval Matrix |
-| WAR | Bảo hành, khiếu nại, làm lại và chất lượng | BA-01, BA-03, BA-04, BA-05, Document Flow |
-| GOV | Tài khoản, phân quyền, phê duyệt, nhật ký | BA-02, BA-03, BA-04, BA-05, RACI, Approval Matrix |
-| RPT | Báo cáo vận hành, nhân sự, kho, tài chính, chất lượng | BA-01, BA-03, BA-04, BA-05, FR/NFR, Traceability Matrix |
+| CRM | Khách hàng, người liên hệ, địa điểm, thiết bị | BA-01, BA-02, BA-03, BA-04, BA-05, BA-06, BA-07, BA-08, BA-09 |
+| SRV | Tiếp nhận, khảo sát, báo giá, hợp đồng | BA-01, BA-02, BA-03, BA-04, BA-05, BA-06, BA-07, BA-08, BA-09 |
+| WO | Lệnh công việc, lịch và điều phối | BA-01, BA-02, BA-03, BA-04, BA-05, BA-06, BA-07, BA-08, BA-09 |
+| HR | Nhân viên, đội, kỹ năng, ca và lịch | BA-01, BA-02, BA-03, BA-04, BA-05, BA-06, BA-07, BA-08, BA-09 |
+| LAB | Chấm công, thời gian thực tế, định mức và chi phí nhân công | BA-01, BA-02, BA-03, BA-04, BA-05, BA-06, BA-07, BA-08, BA-09 |
+| INV | Kho, vật tư, mua hàng, cấp phát, hoàn trả | BA-01, BA-02, BA-03, BA-04, BA-05, BA-06, BA-07, BA-08, BA-09 |
+| FIN | Thu chi, công nợ, tạm ứng, thanh toán, quyết toán | BA-01, BA-02, BA-03, BA-04, BA-05, BA-06, BA-07, BA-08, BA-09 |
+| WAR | Bảo hành, khiếu nại, làm lại và chất lượng | BA-01, BA-02, BA-03, BA-04, BA-05, BA-06, BA-07, BA-08, BA-09 |
+| GOV | Tài khoản, phân quyền, phê duyệt, nhật ký | BA-01, BA-02, BA-03, BA-04, BA-05, BA-06, BA-07, BA-08, BA-09 |
+| RPT | Báo cáo vận hành, nhân sự, kho, tài chính, chất lượng | BA-01, BA-02, BA-03, BA-04, BA-05, BA-06, BA-07, BA-08, BA-09 |
 
 ## 13. Các luồng liên phân hệ
 
