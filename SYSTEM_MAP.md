@@ -1,6 +1,6 @@
 # SYSTEM_MAP — Bản đồ tài liệu và hệ thống ServiceFlow
 
-- Phiên bản: 0.9
+- Phiên bản: 1.0
 - Cập nhật: 24/12/2026
 - Trạng thái repository: Đang xây dựng bộ tài liệu nghiệp vụ; chưa có source code ứng dụng.
 
@@ -24,6 +24,7 @@ Khi source code được tạo, phải cập nhật bản đồ này cùng mỗi
 | RACI Matrix và Approval Matrix | `docs/07-raci-and-approval-matrix.md` | Tra cứu R/A/C/I theo quy trình, điểm phê duyệt, SoD, ủy quyền và vấn đề hạn mức cần xác nhận |
 | Functional Requirements và Non-functional Requirements | `docs/08-functional-and-non-functional-requirements.md` | Tra cứu FR/NFR, ưu tiên, trạng thái xác nhận, điều kiện chấp nhận và chỉ tiêu chất lượng cần xác nhận |
 | Requirements Traceability Matrix | `docs/09-requirements-traceability-matrix.md` | Truy vết FR/NFR đến BP, BR, EXC, DOC, Role, Approval và test case dự kiến; phân tích tác động thay đổi |
+| Open Decisions Register | `docs/open-decisions-register.md` | Tập trung 153 mục OPEN từ BA-01 đến BA-09, theo dõi quyết định, người xác nhận, phạm vi và tài liệu cần cập nhật |
 | Bản đồ hệ thống | `SYSTEM_MAP.md` | Bắt đầu mọi công việc sửa chức năng hoặc cập nhật kiến trúc |
 
 ## 3. Tài liệu BA theo thứ tự phụ thuộc
@@ -141,7 +142,11 @@ BA-09 liên kết FR-001–FR-062 và NFR-001–NFR-025 với BP-01–BP-09, BR-
 
 Khi một nguồn thay đổi, phải rà soát các yêu cầu tham chiếu nguồn đó, cập nhật tài liệu liên quan và đánh giá kiểm thử hồi quy.
 
-## 10. Ánh xạ quy trình sang phân hệ
+## 10. Sổ quyết định cần xác nhận
+
+`docs/open-decisions-register.md` tập trung 153 mục còn mở từ BA-01 đến BA-09. Sổ giữ nguyên mã nguồn, không tự gán owner/deadline/hạn mức. Khi một mục được quyết định, phải cập nhật tài liệu BA gốc, BA-09 và SYSTEM_MAP nếu phạm vi/chức năng thay đổi.
+
+## 11. Ánh xạ quy trình sang phân hệ
 
 Tên dưới đây là mã phân hệ nghiệp vụ, chưa khẳng định tên thư mục hoặc source file triển khai.
 
@@ -157,7 +162,7 @@ Tên dưới đây là mã phân hệ nghiệp vụ, chưa khẳng định tên 
 | BP-08 Thu tiền/công nợ/quyết toán | FIN, INV, LAB, GOV | BA-02, BA-03, BA-04, BA-05, BA-06, BA-07 |
 | BP-09 Bảo hành/khiếu nại | WAR, WO, CRM, FIN, GOV | BA-02, BA-03, BA-04, BA-05, BA-06, BA-07 |
 
-## 11. Ánh xạ nghiệp vụ sang module dự kiến
+## 12. Ánh xạ nghiệp vụ sang module dự kiến
 
 | Mã phân hệ | Chức năng | Tài liệu nghiệp vụ cần đọc trước khi triển khai |
 |---|---|---|
@@ -172,31 +177,31 @@ Tên dưới đây là mã phân hệ nghiệp vụ, chưa khẳng định tên 
 | GOV | Tài khoản, phân quyền, phê duyệt, nhật ký | BA-02, BA-03, BA-04, BA-05, RACI, Approval Matrix |
 | RPT | Báo cáo vận hành, nhân sự, kho, tài chính, chất lượng | BA-01, BA-03, BA-04, BA-05, FR/NFR, Traceability Matrix |
 
-## 12. Các luồng liên phân hệ
+## 13. Các luồng liên phân hệ
 
-### 12.1. Luồng dịch vụ
+### 13.1. Luồng dịch vụ
 
 CRM → SRV → WO → thực hiện dịch vụ → nghiệm thu → FIN → WAR.
 
-### 12.2. Luồng nhân lực
+### 13.2. Luồng nhân lực
 
 HR → lập lịch/ca → WO phân công → ghi nhận thời gian → LAB → FIN.
 
-### 12.3. Luồng vật tư
+### 13.3. Luồng vật tư
 
 WO xác định nhu cầu → INV kiểm tra tồn → mua hàng/nhận hàng → cấp phát → kỹ thuật viên nhận → sử dụng/hoàn trả → đối soát giá vốn.
 
-### 12.4. Luồng kiểm soát
+### 13.4. Luồng kiểm soát
 
 GOV áp dụng xuyên suốt các phân hệ: xác thực người thao tác, phân quyền theo vai trò và phạm vi dữ liệu, phê duyệt, nhật ký và kiểm tra.
 
-### 12.5. Luồng ngoại lệ
+### 13.5. Luồng ngoại lệ
 
 Quy trình phát sinh → tạo hồ sơ EXC → phân loại rủi ro → phân công chủ trì → xác minh/chờ phê duyệt → thực hiện phương án → kiểm tra kết quả → đóng hồ sơ.
 
 Ngoại lệ có thể liên kết nhiều Work Order/chứng từ nhưng không thay thế hoặc xóa hồ sơ giao dịch gốc.
 
-## 13. Quy tắc truy tìm source file khi triển khai
+## 14. Quy tắc truy tìm source file khi triển khai
 
 Khi một chức năng được yêu cầu sửa:
 1. Đọc mục chức năng tương ứng trong SYSTEM_MAP.
@@ -210,7 +215,7 @@ Khi một chức năng được yêu cầu sửa:
 
 Không đoán đường dẫn source file. Chỉ ghi đường dẫn sau khi file thực sự tồn tại trong repository.
 
-## 14. Vị trí source code hiện tại
+## 15. Vị trí source code hiện tại
 
 Chưa có source code ứng dụng trong repository. Các mã phân hệ ở trên là phân hệ nghiệp vụ, không phải đường dẫn code đã tồn tại.
 
@@ -227,7 +232,7 @@ Chưa có source code ứng dụng trong repository. Các mã phân hệ ở tr�
 | GOV | Chưa triển khai | Chưa triển khai | Chưa triển khai | Chưa triển khai | Chưa có |
 | RPT | Chưa triển khai | Chưa triển khai | Chưa triển khai | Chưa triển khai | Chưa có |
 
-## 15. Tài liệu kiểm thử
+## 16. Tài liệu kiểm thử
 
 Các tài liệu kiểm thử sẽ được bổ sung khi bắt đầu triển khai:
 - `docs/qa/TEST_STRATEGY.md`: chiến lược, loại kiểm thử, môi trường và tiêu chí.
@@ -236,7 +241,7 @@ Các tài liệu kiểm thử sẽ được bổ sung khi bắt đầu triển k
 
 Không ghi kết quả kiểm thử chưa thực sự chạy. Không ghi tải đồng thời hoặc số user vượt quá thực tế đã thử.
 
-## 16. Quy tắc cập nhật bản đồ
+## 17. Quy tắc cập nhật bản đồ
 
 Phải cập nhật SYSTEM_MAP khi:
 - Thêm, xóa hoặc đổi tên module/source file.
