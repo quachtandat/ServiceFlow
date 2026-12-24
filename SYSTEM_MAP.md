@@ -1,6 +1,6 @@
 # SYSTEM_MAP — Bản đồ tài liệu và hệ thống ServiceFlow
 
-- Phiên bản: 0.5
+- Phiên bản: 0.6
 - Cập nhật: 24/12/2026
 - Trạng thái repository: Đang xây dựng bộ tài liệu nghiệp vụ; chưa có source code ứng dụng.
 
@@ -20,6 +20,7 @@ Khi source code được tạo, phải cập nhật bản đồ này cùng mỗi
 | Business Process Flow | `docs/03-business-process-flow.md` | Tra cứu luồng xử lý, điều kiện bắt đầu/kết thúc, trạng thái, chứng từ và ngoại lệ |
 | Business Rules Catalogue | `docs/04-business-rules-catalogue.md` | Tra cứu mã BR, mức xác nhận, điều kiện áp dụng, kiểm soát và vấn đề cần quyết định |
 | Exception Handling Catalogue | `docs/05-exception-handling-catalogue.md` | Tra cứu tình huống ngoại lệ, phân tuyến, bước xử lý, chứng từ, điều kiện đóng và điểm cần chuyển cấp |
+| Document Flow và hồ sơ chứng từ | `docs/06-document-flow-and-records.md` | Tra cứu mã DOC, người lập/kiểm tra, nội dung tối thiểu, luồng phát hành, liên kết hồ sơ và kiểm soát chứng từ |
 | Bản đồ hệ thống | `SYSTEM_MAP.md` | Bắt đầu mọi công việc sửa chức năng hoặc cập nhật kiến trúc |
 
 ## 3. Tài liệu BA theo thứ tự phụ thuộc
@@ -31,7 +32,7 @@ Khi source code được tạo, phải cập nhật bản đồ này cùng mỗi
 | BA-03 | `docs/03-business-process-flow.md` | Bản nháp đề xuất 9 quy trình, cần rà soát |
 | BA-04 | `docs/04-business-rules-catalogue.md` | Bản nháp 99 quy tắc BR-001–BR-099, cần rà soát |
 | BA-05 | `docs/05-exception-handling-catalogue.md` | Bản nháp 21 tình huống EXC-001–EXC-021, cần rà soát |
-| BA-06 | Document Flow và hồ sơ chứng từ | Có danh mục sơ bộ; chưa chuẩn hóa |
+| BA-06 | `docs/06-document-flow-and-records.md` | Bản nháp 42 loại hồ sơ/chứng từ, luồng theo BP-01 đến BP-09; cần rà soát |
 | BA-07 | RACI Matrix và Approval Matrix | Chưa thực hiện |
 | BA-08 | Functional Requirements và Non-functional Requirements | Chưa thực hiện |
 | BA-09 | Traceability Matrix | Chưa thực hiện |
@@ -78,23 +79,39 @@ Nguyên tắc kiểm soát:
 - Các trạng thái và phân tuyến trong BA-05 là đề xuất cho tới khi được doanh nghiệp phê duyệt.
 - BA-07 phải chuẩn hóa RACI, quyền quyết định, hạn mức và cơ chế kiêm nhiệm.
 
-## 6. Ánh xạ quy trình sang phân hệ
+## 6. Document Flow và hồ sơ chứng từ
+
+BA-06 là catalogue tham chiếu 42 loại hồ sơ/chứng từ DOC-001–DOC-042. Tài liệu mô tả mục đích, dữ liệu tối thiểu, vai trò lập/kiểm tra, liên kết hồ sơ, luồng chứng từ theo 9 quy trình, version, hủy/điều chỉnh và các vấn đề cần doanh nghiệp xác nhận.
+
+| Nhóm chứng từ | Dải mã | Phân hệ chịu ảnh hưởng |
+|---|---|---|
+| Khách hàng/tiếp nhận | DOC-001–DOC-006 | CRM |
+| Khảo sát/báo giá/hợp đồng | DOC-007–DOC-010 | CRM, SRV, GOV |
+| Work Order/điều phối/thực hiện | DOC-011–DOC-015 | WO, HR, LAB |
+| Mua hàng/kho | DOC-016–DOC-026 | INV, WO, FIN, GOV |
+| Phát sinh/nghiệm thu/chất lượng | DOC-027–DOC-030 | SRV, WO, QA, WAR |
+| Tài chính/công nợ | DOC-031–DOC-039 | FIN, INV, LAB |
+| Quản trị/kiểm soát | DOC-040–DOC-042 | GOV, tất cả phân hệ |
+
+Các mã DOC là mã tham chiếu tài liệu trong dự án, không phải số chứng từ kế toán hoặc mã pháp định. Mẫu chính thức, chữ ký, hóa đơn, thời hạn lưu và giá trị pháp lý phải được doanh nghiệp/kế toán/pháp chế rà soát.
+
+## 7. Ánh xạ quy trình sang phân hệ
 
 Tên dưới đây là mã phân hệ nghiệp vụ, chưa khẳng định tên thư mục hoặc source file triển khai.
 
 | Quy trình | Phân hệ liên quan | Tài liệu cần đọc |
 |---|---|---|
-| BP-01 Tiếp nhận khách hàng/yêu cầu | CRM | BA-01, BA-02, BA-03, BA-05 |
-| BP-02 Khảo sát/báo giá | CRM, SRV, GOV | BA-01, BA-02, BA-03, BA-04, BA-05 |
-| BP-03 Hợp đồng/Work Order | CRM, SRV, WO, GOV | BA-01, BA-02, BA-03, BA-04, BA-05 |
-| BP-04 Lịch/điều phối | WO, HR, LAB | BA-02, BA-03, BA-04, BA-05 |
+| BP-01 Tiếp nhận khách hàng/yêu cầu | CRM | BA-01, BA-02, BA-03, BA-05, BA-06 |
+| BP-02 Khảo sát/báo giá | CRM, SRV, GOV | BA-01, BA-02, BA-03, BA-04, BA-05, BA-06 |
+| BP-03 Hợp đồng/Work Order | CRM, SRV, WO, GOV | BA-01, BA-02, BA-03, BA-04, BA-05, BA-06 |
+| BP-04 Lịch/điều phối | WO, HR, LAB | BA-02, BA-03, BA-04, BA-05, BA-06 |
 | BP-05 Mua hàng/kho/cấp phát | INV, WO, FIN, GOV | BA-02, BA-03, BA-04, BA-05, BA-06, BA-07 |
-| BP-06 Thực hiện/giờ công | WO, HR, LAB, INV | BA-02, BA-03, BA-04, BA-05 |
+| BP-06 Thực hiện/giờ công | WO, HR, LAB, INV | BA-02, BA-03, BA-04, BA-05, BA-06 |
 | BP-07 Nghiệm thu/phát sinh | WO, SRV, WAR, FIN | BA-02, BA-03, BA-04, BA-05, BA-06 |
 | BP-08 Thu tiền/công nợ/quyết toán | FIN, INV, LAB, GOV | BA-02, BA-03, BA-04, BA-05, BA-06, BA-07 |
 | BP-09 Bảo hành/khiếu nại | WAR, WO, CRM, FIN, GOV | BA-02, BA-03, BA-04, BA-05, BA-06 |
 
-## 7. Ánh xạ nghiệp vụ sang module dự kiến
+## 8. Ánh xạ nghiệp vụ sang module dự kiến
 
 | Mã phân hệ | Chức năng | Tài liệu nghiệp vụ cần đọc trước khi triển khai |
 |---|---|---|
@@ -109,7 +126,7 @@ Tên dưới đây là mã phân hệ nghiệp vụ, chưa khẳng định tên 
 | GOV | Tài khoản, phân quyền, phê duyệt, nhật ký | BA-02, BA-03, BA-04, BA-05, RACI, Approval Matrix |
 | RPT | Báo cáo vận hành, nhân sự, kho, tài chính, chất lượng | BA-01, BA-03, BA-04, BA-05, FR/NFR, Traceability Matrix |
 
-## 8. Các luồng liên phân hệ
+## 9. Các luồng liên phân hệ
 
 ### 8.1. Luồng dịch vụ
 
@@ -133,7 +150,7 @@ Quy trình phát sinh → tạo hồ sơ EXC → phân loại rủi ro → phân
 
 Ngoại lệ có thể liên kết nhiều Work Order/chứng từ nhưng không thay thế hoặc xóa hồ sơ giao dịch gốc.
 
-## 9. Quy tắc truy tìm source file khi triển khai
+## 10. Quy tắc truy tìm source file khi triển khai
 
 Khi một chức năng được yêu cầu sửa:
 1. Đọc mục chức năng tương ứng trong SYSTEM_MAP.
@@ -147,7 +164,7 @@ Khi một chức năng được yêu cầu sửa:
 
 Không đoán đường dẫn source file. Chỉ ghi đường dẫn sau khi file thực sự tồn tại trong repository.
 
-## 10. Vị trí source code hiện tại
+## 11. Vị trí source code hiện tại
 
 Chưa có source code ứng dụng trong repository. Các mã phân hệ ở trên là phân hệ nghiệp vụ, không phải đường dẫn code đã tồn tại.
 
@@ -164,7 +181,7 @@ Chưa có source code ứng dụng trong repository. Các mã phân hệ ở tr�
 | GOV | Chưa triển khai | Chưa triển khai | Chưa triển khai | Chưa triển khai | Chưa có |
 | RPT | Chưa triển khai | Chưa triển khai | Chưa triển khai | Chưa triển khai | Chưa có |
 
-## 11. Tài liệu kiểm thử
+## 12. Tài liệu kiểm thử
 
 Các tài liệu kiểm thử sẽ được bổ sung khi bắt đầu triển khai:
 - `docs/qa/TEST_STRATEGY.md`: chiến lược, loại kiểm thử, môi trường và tiêu chí.
@@ -173,7 +190,7 @@ Các tài liệu kiểm thử sẽ được bổ sung khi bắt đầu triển k
 
 Không ghi kết quả kiểm thử chưa thực sự chạy. Không ghi tải đồng thời hoặc số user vượt quá thực tế đã thử.
 
-## 12. Quy tắc cập nhật bản đồ
+## 13. Quy tắc cập nhật bản đồ
 
 Phải cập nhật SYSTEM_MAP khi:
 - Thêm, xóa hoặc đổi tên module/source file.
