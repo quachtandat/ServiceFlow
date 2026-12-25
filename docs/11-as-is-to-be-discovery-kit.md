@@ -189,142 +189,140 @@ Không coi câu hỏi, phương án gợi ý, benchmark RSH-01 hoặc quy trình
 
 ## 5. Ma trận truy vết đủ 153 quyết định BA-01 đến BA-09
 
-## 5. Ma trận truy vết đủ 153 quyết định BA-01 đến BA-09
-
-Mỗi mã bên dưới được gán ít nhất một câu hỏi GOV-02 và một phiên làm việc. Đây là phân tuyến khảo sát, không phải xác nhận nội dung. Câu hỏi liên quan có thể được dùng bổ sung ở phiên khác nếu phát hiện phụ thuộc.
+Mỗi mã dưới đây được gán theo nội dung cụ thể của quyết định tới câu hỏi phù hợp nhất và phiên làm việc tương ứng. Đây là phân tuyến khảo sát, không phải xác nhận nội dung. Câu hỏi liên quan có thể được dùng bổ sung ở phiên khác nếu phát hiện phụ thuộc.
 
 | Mã OPEN gốc | Phiên | Câu hỏi dẫn | Nhóm bằng chứng cần đối chiếu |
 |---|---|---|---|
 | OPEN-001 | WS-01 | WS-01-Q01 | Tổ chức, danh mục dịch vụ, quy mô, phân vùng |
 | OPEN-002 | WS-01 | WS-01-Q02 | Tổ chức, danh mục dịch vụ, quy mô, phân vùng |
 | OPEN-003 | WS-01 | WS-01-Q03 | Tổ chức, danh mục dịch vụ, quy mô, phân vùng |
-| OPEN-004 | WS-03 | WS-03-Q04 | Hồ sơ nhân sự, kỹ năng, ca, chấm công, payroll |
-| OPEN-005 | WS-03 | WS-03-Q05 | Hồ sơ nhân sự, kỹ năng, ca, chấm công, payroll |
-| OPEN-006 | WS-02 | WS-02-Q06 | Hồ sơ khách, kênh tiếp nhận, khảo sát, báo giá, hợp đồng |
-| OPEN-007 | WS-05 | WS-05-Q07 | Phiếu thu/chi, bàn giao tiền, công nợ, tạm ứng, kế toán |
-| OPEN-008 | WS-04 | WS-04-Q08 | Danh mục kho/vật tư, mua hàng, nhận hàng, cấp phát, kiểm kê |
-| OPEN-009 | WS-07 | WS-07-Q09 | Quy chế, phân quyền, phê duyệt, chứng từ, ý kiến chuyên môn |
-| OPEN-010 | WS-05 | WS-05-Q10 | Phiếu thu/chi, bàn giao tiền, công nợ, tạm ứng, kế toán |
-| OPEN-011 | WS-06 | WS-06-Q01 | Nghiệm thu, bảo hành, khiếu nại, an toàn, làm lại |
-| OPEN-012 | WS-08 | WS-08-Q12 | Kiến trúc hiện trạng, dữ liệu, tích hợp, bảo mật, vận hành |
-| OPEN-013 | WS-02 | WS-02-Q03 | Hồ sơ khách, kênh tiếp nhận, khảo sát, báo giá, hợp đồng |
-| OPEN-014 | WS-08 | WS-08-Q02 | Kiến trúc hiện trạng, dữ liệu, tích hợp, bảo mật, vận hành |
-| OPEN-015 | WS-08 | WS-08-Q03 | Kiến trúc hiện trạng, dữ liệu, tích hợp, bảo mật, vận hành |
-| OPEN-ROLE-001 | WS-01 | WS-01-Q01 | Tổ chức, danh mục dịch vụ, quy mô, phân vùng |
+| OPEN-004 | WS-03 | WS-03-Q06 | Hồ sơ nhân sự, kỹ năng, ca, chấm công, payroll |
+| OPEN-005 | WS-05 | WS-05-Q10 | Phiếu thu/chi, bàn giao tiền, công nợ, tạm ứng, kế toán |
+| OPEN-006 | WS-02 | WS-02-Q09 | Hồ sơ khách, kênh tiếp nhận, khảo sát, báo giá, hợp đồng |
+| OPEN-007 | WS-05 | WS-05-Q02 | Phiếu thu/chi, bàn giao tiền, công nợ, tạm ứng, kế toán |
+| OPEN-008 | WS-04 | WS-04-Q01 | Danh mục kho/vật tư, mua hàng, nhận hàng, cấp phát, kiểm kê |
+| OPEN-009 | WS-07 | WS-07-Q03 | Quy chế, phân quyền, phê duyệt, chứng từ, ý kiến chuyên môn |
+| OPEN-010 | WS-05 | WS-05-Q01 | Phiếu thu/chi, bàn giao tiền, công nợ, tạm ứng, kế toán |
+| OPEN-011 | WS-06 | WS-06-Q03 | Nghiệm thu, bảo hành, khiếu nại, an toàn, làm lại |
+| OPEN-012 | WS-08 | WS-08-Q08 | Kiến trúc hiện trạng, dữ liệu, tích hợp, bảo mật, vận hành |
+| OPEN-013 | WS-02 | WS-02-Q01 | Hồ sơ khách, kênh tiếp nhận, khảo sát, báo giá, hợp đồng |
+| OPEN-014 | WS-01 | WS-01-Q06 | Tổ chức, danh mục dịch vụ, quy mô, phân vùng |
+| OPEN-015 | WS-07 | WS-07-Q06 | Quy chế, phân quyền, phê duyệt, chứng từ, ý kiến chuyên môn |
+| OPEN-ROLE-001 | WS-01 | WS-01-Q04 | Tổ chức, danh mục dịch vụ, quy mô, phân vùng |
 | OPEN-ROLE-002 | WS-07 | WS-07-Q02 | Quy chế, phân quyền, phê duyệt, chứng từ, ý kiến chuyên môn |
-| OPEN-ROLE-003 | WS-01 | WS-01-Q03 | Tổ chức, danh mục dịch vụ, quy mô, phân vùng |
-| OPEN-ROLE-004 | WS-07 | WS-07-Q04 | Quy chế, phân quyền, phê duyệt, chứng từ, ý kiến chuyên môn |
-| OPEN-ROLE-005 | WS-07 | WS-07-Q05 | Quy chế, phân quyền, phê duyệt, chứng từ, ý kiến chuyên môn |
-| OPEN-ROLE-006 | WS-07 | WS-07-Q06 | Quy chế, phân quyền, phê duyệt, chứng từ, ý kiến chuyên môn |
-| OPEN-ROLE-007 | WS-07 | WS-07-Q07 | Quy chế, phân quyền, phê duyệt, chứng từ, ý kiến chuyên môn |
-| OPEN-ROLE-008 | WS-08 | WS-08-Q08 | Kiến trúc hiện trạng, dữ liệu, tích hợp, bảo mật, vận hành |
-| OPEN-ROLE-009 | WS-01 | WS-01-Q03 | Tổ chức, danh mục dịch vụ, quy mô, phân vùng |
-| OPEN-ROLE-010 | WS-07 | WS-07-Q10 | Quy chế, phân quyền, phê duyệt, chứng từ, ý kiến chuyên môn |
-| OPEN-ROLE-011 | WS-07 | WS-07-Q01 | Quy chế, phân quyền, phê duyệt, chứng từ, ý kiến chuyên môn |
-| OPEN-ROLE-012 | WS-07 | WS-07-Q02 | Quy chế, phân quyền, phê duyệt, chứng từ, ý kiến chuyên môn |
-| OPEN-BP-001 | WS-02 | WS-02-Q01 | Hồ sơ khách, kênh tiếp nhận, khảo sát, báo giá, hợp đồng |
-| OPEN-BP-002 | WS-02 | WS-02-Q02 | Hồ sơ khách, kênh tiếp nhận, khảo sát, báo giá, hợp đồng |
+| OPEN-ROLE-003 | WS-01 | WS-01-Q02 | Tổ chức, danh mục dịch vụ, quy mô, phân vùng |
+| OPEN-ROLE-004 | WS-07 | WS-07-Q03 | Quy chế, phân quyền, phê duyệt, chứng từ, ý kiến chuyên môn |
+| OPEN-ROLE-005 | WS-07 | WS-07-Q03 | Quy chế, phân quyền, phê duyệt, chứng từ, ý kiến chuyên môn |
+| OPEN-ROLE-006 | WS-03 | WS-03-Q05 | Hồ sơ nhân sự, kỹ năng, ca, chấm công, payroll |
+| OPEN-ROLE-007 | WS-05 | WS-05-Q02 | Phiếu thu/chi, bàn giao tiền, công nợ, tạm ứng, kế toán |
+| OPEN-ROLE-008 | WS-08 | WS-08-Q07 | Kiến trúc hiện trạng, dữ liệu, tích hợp, bảo mật, vận hành |
+| OPEN-ROLE-009 | WS-01 | WS-01-Q05 | Tổ chức, danh mục dịch vụ, quy mô, phân vùng |
+| OPEN-ROLE-010 | WS-07 | WS-07-Q02 | Quy chế, phân quyền, phê duyệt, chứng từ, ý kiến chuyên môn |
+| OPEN-ROLE-011 | WS-06 | WS-06-Q02 | Nghiệm thu, bảo hành, khiếu nại, an toàn, làm lại |
+| OPEN-ROLE-012 | WS-07 | WS-07-Q01 | Quy chế, phân quyền, phê duyệt, chứng từ, ý kiến chuyên môn |
+| OPEN-BP-001 | WS-01 | WS-01-Q01 | Tổ chức, danh mục dịch vụ, quy mô, phân vùng |
+| OPEN-BP-002 | WS-02 | WS-02-Q01 | Hồ sơ khách, kênh tiếp nhận, khảo sát, báo giá, hợp đồng |
 | OPEN-BP-003 | WS-02 | WS-02-Q03 | Hồ sơ khách, kênh tiếp nhận, khảo sát, báo giá, hợp đồng |
 | OPEN-BP-004 | WS-02 | WS-02-Q04 | Hồ sơ khách, kênh tiếp nhận, khảo sát, báo giá, hợp đồng |
 | OPEN-BP-005 | WS-02 | WS-02-Q05 | Hồ sơ khách, kênh tiếp nhận, khảo sát, báo giá, hợp đồng |
 | OPEN-BP-006 | WS-02 | WS-02-Q06 | Hồ sơ khách, kênh tiếp nhận, khảo sát, báo giá, hợp đồng |
-| OPEN-BP-007 | WS-03 | WS-03-Q07 | Hồ sơ nhân sự, kỹ năng, ca, chấm công, payroll |
-| OPEN-BP-008 | WS-03 | WS-03-Q08 | Hồ sơ nhân sự, kỹ năng, ca, chấm công, payroll |
-| OPEN-BP-009 | WS-04 | WS-04-Q09 | Danh mục kho/vật tư, mua hàng, nhận hàng, cấp phát, kiểm kê |
-| OPEN-BP-010 | WS-04 | WS-04-Q10 | Danh mục kho/vật tư, mua hàng, nhận hàng, cấp phát, kiểm kê |
-| OPEN-BP-011 | WS-04 | WS-04-Q01 | Danh mục kho/vật tư, mua hàng, nhận hàng, cấp phát, kiểm kê |
-| OPEN-BP-012 | WS-03 | WS-03-Q02 | Hồ sơ nhân sự, kỹ năng, ca, chấm công, payroll |
-| OPEN-BP-013 | WS-06 | WS-06-Q03 | Nghiệm thu, bảo hành, khiếu nại, an toàn, làm lại |
-| OPEN-BP-014 | WS-05 | WS-05-Q02 | Phiếu thu/chi, bàn giao tiền, công nợ, tạm ứng, kế toán |
-| OPEN-BP-015 | WS-05 | WS-05-Q03 | Phiếu thu/chi, bàn giao tiền, công nợ, tạm ứng, kế toán |
-| OPEN-BP-016 | WS-05 | WS-05-Q04 | Phiếu thu/chi, bàn giao tiền, công nợ, tạm ứng, kế toán |
-| OPEN-BP-017 | WS-06 | WS-06-Q07 | Nghiệm thu, bảo hành, khiếu nại, an toàn, làm lại |
-| OPEN-BP-018 | WS-06 | WS-06-Q08 | Nghiệm thu, bảo hành, khiếu nại, an toàn, làm lại |
-| OPEN-BP-019 | WS-06 | WS-06-Q09 | Nghiệm thu, bảo hành, khiếu nại, an toàn, làm lại |
-| OPEN-BR-001 | WS-02 | WS-02-Q01 | Hồ sơ khách, kênh tiếp nhận, khảo sát, báo giá, hợp đồng |
-| OPEN-BR-002 | WS-02 | WS-02-Q02 | Hồ sơ khách, kênh tiếp nhận, khảo sát, báo giá, hợp đồng |
-| OPEN-BR-003 | WS-02 | WS-02-Q03 | Hồ sơ khách, kênh tiếp nhận, khảo sát, báo giá, hợp đồng |
-| OPEN-BR-004 | WS-02 | WS-02-Q04 | Hồ sơ khách, kênh tiếp nhận, khảo sát, báo giá, hợp đồng |
-| OPEN-BR-005 | WS-02 | WS-02-Q05 | Hồ sơ khách, kênh tiếp nhận, khảo sát, báo giá, hợp đồng |
-| OPEN-BR-006 | WS-02 | WS-02-Q06 | Hồ sơ khách, kênh tiếp nhận, khảo sát, báo giá, hợp đồng |
-| OPEN-BR-007 | WS-02 | WS-02-Q07 | Hồ sơ khách, kênh tiếp nhận, khảo sát, báo giá, hợp đồng |
-| OPEN-BR-008 | WS-03 | WS-03-Q08 | Hồ sơ nhân sự, kỹ năng, ca, chấm công, payroll |
-| OPEN-BR-009 | WS-03 | WS-03-Q09 | Hồ sơ nhân sự, kỹ năng, ca, chấm công, payroll |
-| OPEN-BR-010 | WS-04 | WS-04-Q10 | Danh mục kho/vật tư, mua hàng, nhận hàng, cấp phát, kiểm kê |
-| OPEN-BR-011 | WS-04 | WS-04-Q01 | Danh mục kho/vật tư, mua hàng, nhận hàng, cấp phát, kiểm kê |
-| OPEN-BR-012 | WS-03 | WS-03-Q02 | Hồ sơ nhân sự, kỹ năng, ca, chấm công, payroll |
-| OPEN-BR-013 | WS-03 | WS-03-Q03 | Hồ sơ nhân sự, kỹ năng, ca, chấm công, payroll |
-| OPEN-BR-014 | WS-05 | WS-05-Q02 | Phiếu thu/chi, bàn giao tiền, công nợ, tạm ứng, kế toán |
-| OPEN-BR-015 | WS-05 | WS-05-Q03 | Phiếu thu/chi, bàn giao tiền, công nợ, tạm ứng, kế toán |
-| OPEN-BR-016 | WS-05 | WS-05-Q04 | Phiếu thu/chi, bàn giao tiền, công nợ, tạm ứng, kế toán |
-| OPEN-BR-017 | WS-05 | WS-05-Q05 | Phiếu thu/chi, bàn giao tiền, công nợ, tạm ứng, kế toán |
-| OPEN-BR-018 | WS-06 | WS-06-Q08 | Nghiệm thu, bảo hành, khiếu nại, an toàn, làm lại |
-| OPEN-BR-019 | WS-06 | WS-06-Q09 | Nghiệm thu, bảo hành, khiếu nại, an toàn, làm lại |
-| OPEN-BR-020 | WS-07 | WS-07-Q10 | Quy chế, phân quyền, phê duyệt, chứng từ, ý kiến chuyên môn |
-| OPEN-BR-021 | WS-08 | WS-08-Q09 | Kiến trúc hiện trạng, dữ liệu, tích hợp, bảo mật, vận hành |
-| OPEN-BR-022 | WS-08 | WS-08-Q10 | Kiến trúc hiện trạng, dữ liệu, tích hợp, bảo mật, vận hành |
-| OPEN-BR-023 | WS-08 | WS-08-Q11 | Kiến trúc hiện trạng, dữ liệu, tích hợp, bảo mật, vận hành |
-| OPEN-EXC-001 | WS-02 | WS-02-Q01 | Hồ sơ khách, kênh tiếp nhận, khảo sát, báo giá, hợp đồng |
-| OPEN-EXC-002 | WS-02 | WS-02-Q02 | Hồ sơ khách, kênh tiếp nhận, khảo sát, báo giá, hợp đồng |
-| OPEN-EXC-003 | WS-02 | WS-02-Q03 | Hồ sơ khách, kênh tiếp nhận, khảo sát, báo giá, hợp đồng |
-| OPEN-EXC-004 | WS-03 | WS-03-Q04 | Hồ sơ nhân sự, kỹ năng, ca, chấm công, payroll |
-| OPEN-EXC-005 | WS-03 | WS-03-Q05 | Hồ sơ nhân sự, kỹ năng, ca, chấm công, payroll |
-| OPEN-EXC-006 | WS-04 | WS-04-Q06 | Danh mục kho/vật tư, mua hàng, nhận hàng, cấp phát, kiểm kê |
-| OPEN-EXC-007 | WS-04 | WS-04-Q07 | Danh mục kho/vật tư, mua hàng, nhận hàng, cấp phát, kiểm kê |
+| OPEN-BP-007 | WS-03 | WS-03-Q04 | Hồ sơ nhân sự, kỹ năng, ca, chấm công, payroll |
+| OPEN-BP-008 | WS-03 | WS-03-Q01 | Hồ sơ nhân sự, kỹ năng, ca, chấm công, payroll |
+| OPEN-BP-009 | WS-04 | WS-04-Q01 | Danh mục kho/vật tư, mua hàng, nhận hàng, cấp phát, kiểm kê |
+| OPEN-BP-010 | WS-04 | WS-04-Q04 | Danh mục kho/vật tư, mua hàng, nhận hàng, cấp phát, kiểm kê |
+| OPEN-BP-011 | WS-04 | WS-04-Q05 | Danh mục kho/vật tư, mua hàng, nhận hàng, cấp phát, kiểm kê |
+| OPEN-BP-012 | WS-03 | WS-03-Q05 | Hồ sơ nhân sự, kỹ năng, ca, chấm công, payroll |
+| OPEN-BP-013 | WS-06 | WS-06-Q01 | Nghiệm thu, bảo hành, khiếu nại, an toàn, làm lại |
+| OPEN-BP-014 | WS-05 | WS-05-Q01 | Phiếu thu/chi, bàn giao tiền, công nợ, tạm ứng, kế toán |
+| OPEN-BP-015 | WS-05 | WS-05-Q02 | Phiếu thu/chi, bàn giao tiền, công nợ, tạm ứng, kế toán |
+| OPEN-BP-016 | WS-05 | WS-05-Q10 | Phiếu thu/chi, bàn giao tiền, công nợ, tạm ứng, kế toán |
+| OPEN-BP-017 | WS-06 | WS-06-Q03 | Nghiệm thu, bảo hành, khiếu nại, an toàn, làm lại |
+| OPEN-BP-018 | WS-06 | WS-06-Q06 | Nghiệm thu, bảo hành, khiếu nại, an toàn, làm lại |
+| OPEN-BP-019 | WS-07 | WS-07-Q06 | Quy chế, phân quyền, phê duyệt, chứng từ, ý kiến chuyên môn |
+| OPEN-BR-001 | WS-01 | WS-01-Q01 | Tổ chức, danh mục dịch vụ, quy mô, phân vùng |
+| OPEN-BR-002 | WS-02 | WS-02-Q01 | Hồ sơ khách, kênh tiếp nhận, khảo sát, báo giá, hợp đồng |
+| OPEN-BR-003 | WS-02 | WS-02-Q02 | Hồ sơ khách, kênh tiếp nhận, khảo sát, báo giá, hợp đồng |
+| OPEN-BR-004 | WS-02 | WS-02-Q03 | Hồ sơ khách, kênh tiếp nhận, khảo sát, báo giá, hợp đồng |
+| OPEN-BR-005 | WS-02 | WS-02-Q04 | Hồ sơ khách, kênh tiếp nhận, khảo sát, báo giá, hợp đồng |
+| OPEN-BR-006 | WS-02 | WS-02-Q05 | Hồ sơ khách, kênh tiếp nhận, khảo sát, báo giá, hợp đồng |
+| OPEN-BR-007 | WS-02 | WS-02-Q06 | Hồ sơ khách, kênh tiếp nhận, khảo sát, báo giá, hợp đồng |
+| OPEN-BR-008 | WS-01 | WS-01-Q02 | Tổ chức, danh mục dịch vụ, quy mô, phân vùng |
+| OPEN-BR-009 | WS-03 | WS-03-Q01 | Hồ sơ nhân sự, kỹ năng, ca, chấm công, payroll |
+| OPEN-BR-010 | WS-04 | WS-04-Q01 | Danh mục kho/vật tư, mua hàng, nhận hàng, cấp phát, kiểm kê |
+| OPEN-BR-011 | WS-04 | WS-04-Q04 | Danh mục kho/vật tư, mua hàng, nhận hàng, cấp phát, kiểm kê |
+| OPEN-BR-012 | WS-03 | WS-03-Q05 | Hồ sơ nhân sự, kỹ năng, ca, chấm công, payroll |
+| OPEN-BR-013 | WS-05 | WS-05-Q10 | Phiếu thu/chi, bàn giao tiền, công nợ, tạm ứng, kế toán |
+| OPEN-BR-014 | WS-05 | WS-05-Q01 | Phiếu thu/chi, bàn giao tiền, công nợ, tạm ứng, kế toán |
+| OPEN-BR-015 | WS-05 | WS-05-Q02 | Phiếu thu/chi, bàn giao tiền, công nợ, tạm ứng, kế toán |
+| OPEN-BR-016 | WS-05 | WS-05-Q06 | Phiếu thu/chi, bàn giao tiền, công nợ, tạm ứng, kế toán |
+| OPEN-BR-017 | WS-05 | WS-05-Q08 | Phiếu thu/chi, bàn giao tiền, công nợ, tạm ứng, kế toán |
+| OPEN-BR-018 | WS-06 | WS-06-Q01 | Nghiệm thu, bảo hành, khiếu nại, an toàn, làm lại |
+| OPEN-BR-019 | WS-06 | WS-06-Q03 | Nghiệm thu, bảo hành, khiếu nại, an toàn, làm lại |
+| OPEN-BR-020 | WS-07 | WS-07-Q02 | Quy chế, phân quyền, phê duyệt, chứng từ, ý kiến chuyên môn |
+| OPEN-BR-021 | WS-08 | WS-08-Q08 | Kiến trúc hiện trạng, dữ liệu, tích hợp, bảo mật, vận hành |
+| OPEN-BR-022 | WS-08 | WS-08-Q09 | Kiến trúc hiện trạng, dữ liệu, tích hợp, bảo mật, vận hành |
+| OPEN-BR-023 | WS-01 | WS-01-Q06 | Tổ chức, danh mục dịch vụ, quy mô, phân vùng |
+| OPEN-EXC-001 | WS-02 | WS-02-Q08 | Hồ sơ khách, kênh tiếp nhận, khảo sát, báo giá, hợp đồng |
+| OPEN-EXC-002 | WS-02 | WS-02-Q08 | Hồ sơ khách, kênh tiếp nhận, khảo sát, báo giá, hợp đồng |
+| OPEN-EXC-003 | WS-02 | WS-02-Q04 | Hồ sơ khách, kênh tiếp nhận, khảo sát, báo giá, hợp đồng |
+| OPEN-EXC-004 | WS-03 | WS-03-Q03 | Hồ sơ nhân sự, kỹ năng, ca, chấm công, payroll |
+| OPEN-EXC-005 | WS-03 | WS-03-Q01 | Hồ sơ nhân sự, kỹ năng, ca, chấm công, payroll |
+| OPEN-EXC-006 | WS-04 | WS-04-Q04 | Danh mục kho/vật tư, mua hàng, nhận hàng, cấp phát, kiểm kê |
+| OPEN-EXC-007 | WS-04 | WS-04-Q05 | Danh mục kho/vật tư, mua hàng, nhận hàng, cấp phát, kiểm kê |
 | OPEN-EXC-008 | WS-04 | WS-04-Q08 | Danh mục kho/vật tư, mua hàng, nhận hàng, cấp phát, kiểm kê |
-| OPEN-EXC-009 | WS-06 | WS-06-Q09 | Nghiệm thu, bảo hành, khiếu nại, an toàn, làm lại |
-| OPEN-EXC-010 | WS-06 | WS-06-Q10 | Nghiệm thu, bảo hành, khiếu nại, an toàn, làm lại |
-| OPEN-EXC-011 | WS-06 | WS-06-Q01 | Nghiệm thu, bảo hành, khiếu nại, an toàn, làm lại |
-| OPEN-EXC-012 | WS-06 | WS-06-Q02 | Nghiệm thu, bảo hành, khiếu nại, an toàn, làm lại |
-| OPEN-EXC-013 | WS-05 | WS-05-Q01 | Phiếu thu/chi, bàn giao tiền, công nợ, tạm ứng, kế toán |
-| OPEN-EXC-014 | WS-05 | WS-05-Q02 | Phiếu thu/chi, bàn giao tiền, công nợ, tạm ứng, kế toán |
-| OPEN-EXC-015 | WS-05 | WS-05-Q03 | Phiếu thu/chi, bàn giao tiền, công nợ, tạm ứng, kế toán |
-| OPEN-EXC-016 | WS-06 | WS-06-Q06 | Nghiệm thu, bảo hành, khiếu nại, an toàn, làm lại |
-| OPEN-EXC-017 | WS-06 | WS-06-Q07 | Nghiệm thu, bảo hành, khiếu nại, an toàn, làm lại |
+| OPEN-EXC-009 | WS-02 | WS-02-Q07 | Hồ sơ khách, kênh tiếp nhận, khảo sát, báo giá, hợp đồng |
+| OPEN-EXC-010 | WS-06 | WS-06-Q07 | Nghiệm thu, bảo hành, khiếu nại, an toàn, làm lại |
+| OPEN-EXC-011 | WS-06 | WS-06-Q02 | Nghiệm thu, bảo hành, khiếu nại, an toàn, làm lại |
+| OPEN-EXC-012 | WS-06 | WS-06-Q04 | Nghiệm thu, bảo hành, khiếu nại, an toàn, làm lại |
+| OPEN-EXC-013 | WS-05 | WS-05-Q02 | Phiếu thu/chi, bàn giao tiền, công nợ, tạm ứng, kế toán |
+| OPEN-EXC-014 | WS-05 | WS-05-Q05 | Phiếu thu/chi, bàn giao tiền, công nợ, tạm ứng, kế toán |
+| OPEN-EXC-015 | WS-05 | WS-05-Q06 | Phiếu thu/chi, bàn giao tiền, công nợ, tạm ứng, kế toán |
+| OPEN-EXC-016 | WS-06 | WS-06-Q03 | Nghiệm thu, bảo hành, khiếu nại, an toàn, làm lại |
+| OPEN-EXC-017 | WS-06 | WS-06-Q05 | Nghiệm thu, bảo hành, khiếu nại, an toàn, làm lại |
 | OPEN-EXC-018 | WS-08 | WS-08-Q06 | Kiến trúc hiện trạng, dữ liệu, tích hợp, bảo mật, vận hành |
-| OPEN-EXC-019 | WS-08 | WS-08-Q07 | Kiến trúc hiện trạng, dữ liệu, tích hợp, bảo mật, vận hành |
-| OPEN-EXC-020 | WS-08 | WS-08-Q08 | Kiến trúc hiện trạng, dữ liệu, tích hợp, bảo mật, vận hành |
-| OPEN-EXC-021 | WS-07 | WS-07-Q01 | Quy chế, phân quyền, phê duyệt, chứng từ, ý kiến chuyên môn |
+| OPEN-EXC-019 | WS-08 | WS-08-Q06 | Kiến trúc hiện trạng, dữ liệu, tích hợp, bảo mật, vận hành |
+| OPEN-EXC-020 | WS-08 | WS-08-Q09 | Kiến trúc hiện trạng, dữ liệu, tích hợp, bảo mật, vận hành |
+| OPEN-EXC-021 | WS-07 | WS-07-Q08 | Quy chế, phân quyền, phê duyệt, chứng từ, ý kiến chuyên môn |
 | OPEN-DOC-001 | WS-02 | WS-02-Q01 | Hồ sơ khách, kênh tiếp nhận, khảo sát, báo giá, hợp đồng |
 | OPEN-DOC-002 | WS-02 | WS-02-Q02 | Hồ sơ khách, kênh tiếp nhận, khảo sát, báo giá, hợp đồng |
 | OPEN-DOC-003 | WS-02 | WS-02-Q03 | Hồ sơ khách, kênh tiếp nhận, khảo sát, báo giá, hợp đồng |
 | OPEN-DOC-004 | WS-02 | WS-02-Q04 | Hồ sơ khách, kênh tiếp nhận, khảo sát, báo giá, hợp đồng |
 | OPEN-DOC-005 | WS-02 | WS-02-Q05 | Hồ sơ khách, kênh tiếp nhận, khảo sát, báo giá, hợp đồng |
-| OPEN-DOC-006 | WS-02 | WS-02-Q06 | Hồ sơ khách, kênh tiếp nhận, khảo sát, báo giá, hợp đồng |
-| OPEN-DOC-007 | WS-02 | WS-02-Q07 | Hồ sơ khách, kênh tiếp nhận, khảo sát, báo giá, hợp đồng |
-| OPEN-DOC-008 | WS-02 | WS-02-Q08 | Hồ sơ khách, kênh tiếp nhận, khảo sát, báo giá, hợp đồng |
-| OPEN-DOC-009 | WS-03 | WS-03-Q09 | Hồ sơ nhân sự, kỹ năng, ca, chấm công, payroll |
-| OPEN-DOC-010 | WS-04 | WS-04-Q10 | Danh mục kho/vật tư, mua hàng, nhận hàng, cấp phát, kiểm kê |
-| OPEN-DOC-011 | WS-04 | WS-04-Q01 | Danh mục kho/vật tư, mua hàng, nhận hàng, cấp phát, kiểm kê |
-| OPEN-DOC-012 | WS-04 | WS-04-Q02 | Danh mục kho/vật tư, mua hàng, nhận hàng, cấp phát, kiểm kê |
-| OPEN-DOC-013 | WS-06 | WS-06-Q03 | Nghiệm thu, bảo hành, khiếu nại, an toàn, làm lại |
+| OPEN-DOC-006 | WS-07 | WS-07-Q04 | Quy chế, phân quyền, phê duyệt, chứng từ, ý kiến chuyên môn |
+| OPEN-DOC-007 | WS-07 | WS-07-Q05 | Quy chế, phân quyền, phê duyệt, chứng từ, ý kiến chuyên môn |
+| OPEN-DOC-008 | WS-02 | WS-02-Q06 | Hồ sơ khách, kênh tiếp nhận, khảo sát, báo giá, hợp đồng |
+| OPEN-DOC-009 | WS-03 | WS-03-Q05 | Hồ sơ nhân sự, kỹ năng, ca, chấm công, payroll |
+| OPEN-DOC-010 | WS-04 | WS-04-Q04 | Danh mục kho/vật tư, mua hàng, nhận hàng, cấp phát, kiểm kê |
+| OPEN-DOC-011 | WS-04 | WS-04-Q06 | Danh mục kho/vật tư, mua hàng, nhận hàng, cấp phát, kiểm kê |
+| OPEN-DOC-012 | WS-04 | WS-04-Q09 | Danh mục kho/vật tư, mua hàng, nhận hàng, cấp phát, kiểm kê |
+| OPEN-DOC-013 | WS-06 | WS-06-Q01 | Nghiệm thu, bảo hành, khiếu nại, an toàn, làm lại |
 | OPEN-DOC-014 | WS-05 | WS-05-Q02 | Phiếu thu/chi, bàn giao tiền, công nợ, tạm ứng, kế toán |
-| OPEN-DOC-015 | WS-05 | WS-05-Q03 | Phiếu thu/chi, bàn giao tiền, công nợ, tạm ứng, kế toán |
-| OPEN-DOC-016 | WS-05 | WS-05-Q04 | Phiếu thu/chi, bàn giao tiền, công nợ, tạm ứng, kế toán |
-| OPEN-DOC-017 | WS-05 | WS-05-Q05 | Phiếu thu/chi, bàn giao tiền, công nợ, tạm ứng, kế toán |
-| OPEN-DOC-018 | WS-05 | WS-05-Q06 | Phiếu thu/chi, bàn giao tiền, công nợ, tạm ứng, kế toán |
-| OPEN-DOC-019 | WS-06 | WS-06-Q09 | Nghiệm thu, bảo hành, khiếu nại, an toàn, làm lại |
-| OPEN-DOC-020 | WS-06 | WS-06-Q10 | Nghiệm thu, bảo hành, khiếu nại, an toàn, làm lại |
-| OPEN-DOC-021 | WS-07 | WS-07-Q01 | Quy chế, phân quyền, phê duyệt, chứng từ, ý kiến chuyên môn |
-| OPEN-DOC-022 | WS-07 | WS-07-Q02 | Quy chế, phân quyền, phê duyệt, chứng từ, ý kiến chuyên môn |
-| OPEN-DOC-023 | WS-07 | WS-07-Q03 | Quy chế, phân quyền, phê duyệt, chứng từ, ý kiến chuyên môn |
+| OPEN-DOC-015 | WS-05 | WS-05-Q05 | Phiếu thu/chi, bàn giao tiền, công nợ, tạm ứng, kế toán |
+| OPEN-DOC-016 | WS-05 | WS-05-Q06 | Phiếu thu/chi, bàn giao tiền, công nợ, tạm ứng, kế toán |
+| OPEN-DOC-017 | WS-05 | WS-05-Q07 | Phiếu thu/chi, bàn giao tiền, công nợ, tạm ứng, kế toán |
+| OPEN-DOC-018 | WS-05 | WS-05-Q08 | Phiếu thu/chi, bàn giao tiền, công nợ, tạm ứng, kế toán |
+| OPEN-DOC-019 | WS-06 | WS-06-Q04 | Nghiệm thu, bảo hành, khiếu nại, an toàn, làm lại |
+| OPEN-DOC-020 | WS-07 | WS-07-Q08 | Quy chế, phân quyền, phê duyệt, chứng từ, ý kiến chuyên môn |
+| OPEN-DOC-021 | WS-07 | WS-07-Q06 | Quy chế, phân quyền, phê duyệt, chứng từ, ý kiến chuyên môn |
+| OPEN-DOC-022 | WS-07 | WS-07-Q04 | Quy chế, phân quyền, phê duyệt, chứng từ, ý kiến chuyên môn |
+| OPEN-DOC-023 | WS-07 | WS-07-Q07 | Quy chế, phân quyền, phê duyệt, chứng từ, ý kiến chuyên môn |
 | OPEN-APR-001 | WS-07 | WS-07-Q01 | Quy chế, phân quyền, phê duyệt, chứng từ, ý kiến chuyên môn |
-| OPEN-APR-002 | WS-07 | WS-07-Q02 | Quy chế, phân quyền, phê duyệt, chứng từ, ý kiến chuyên môn |
+| OPEN-APR-002 | WS-07 | WS-07-Q03 | Quy chế, phân quyền, phê duyệt, chứng từ, ý kiến chuyên môn |
 | OPEN-APR-003 | WS-07 | WS-07-Q03 | Quy chế, phân quyền, phê duyệt, chứng từ, ý kiến chuyên môn |
-| OPEN-APR-004 | WS-07 | WS-07-Q04 | Quy chế, phân quyền, phê duyệt, chứng từ, ý kiến chuyên môn |
-| OPEN-APR-005 | WS-04 | WS-04-Q05 | Danh mục kho/vật tư, mua hàng, nhận hàng, cấp phát, kiểm kê |
-| OPEN-APR-006 | WS-04 | WS-04-Q06 | Danh mục kho/vật tư, mua hàng, nhận hàng, cấp phát, kiểm kê |
+| OPEN-APR-004 | WS-07 | WS-07-Q05 | Quy chế, phân quyền, phê duyệt, chứng từ, ý kiến chuyên môn |
+| OPEN-APR-005 | WS-04 | WS-04-Q04 | Danh mục kho/vật tư, mua hàng, nhận hàng, cấp phát, kiểm kê |
+| OPEN-APR-006 | WS-04 | WS-04-Q05 | Danh mục kho/vật tư, mua hàng, nhận hàng, cấp phát, kiểm kê |
 | OPEN-APR-007 | WS-04 | WS-04-Q07 | Danh mục kho/vật tư, mua hàng, nhận hàng, cấp phát, kiểm kê |
-| OPEN-APR-008 | WS-03 | WS-03-Q08 | Hồ sơ nhân sự, kỹ năng, ca, chấm công, payroll |
-| OPEN-APR-009 | WS-05 | WS-05-Q09 | Phiếu thu/chi, bàn giao tiền, công nợ, tạm ứng, kế toán |
-| OPEN-APR-010 | WS-05 | WS-05-Q10 | Phiếu thu/chi, bàn giao tiền, công nợ, tạm ứng, kế toán |
-| OPEN-APR-011 | WS-05 | WS-05-Q11 | Phiếu thu/chi, bàn giao tiền, công nợ, tạm ứng, kế toán |
-| OPEN-APR-012 | WS-06 | WS-06-Q02 | Nghiệm thu, bảo hành, khiếu nại, an toàn, làm lại |
-| OPEN-APR-013 | WS-07 | WS-07-Q03 | Quy chế, phân quyền, phê duyệt, chứng từ, ý kiến chuyên môn |
-| OPEN-APR-014 | WS-07 | WS-07-Q04 | Quy chế, phân quyền, phê duyệt, chứng từ, ý kiến chuyên môn |
-| OPEN-APR-015 | WS-07 | WS-07-Q05 | Quy chế, phân quyền, phê duyệt, chứng từ, ý kiến chuyên môn |
-| OPEN-APR-016 | WS-07 | WS-07-Q06 | Quy chế, phân quyền, phê duyệt, chứng từ, ý kiến chuyên môn |
-| OPEN-APR-017 | WS-07 | WS-07-Q07 | Quy chế, phân quyền, phê duyệt, chứng từ, ý kiến chuyên môn |
+| OPEN-APR-008 | WS-03 | WS-03-Q05 | Hồ sơ nhân sự, kỹ năng, ca, chấm công, payroll |
+| OPEN-APR-009 | WS-05 | WS-05-Q06 | Phiếu thu/chi, bàn giao tiền, công nợ, tạm ứng, kế toán |
+| OPEN-APR-010 | WS-05 | WS-05-Q07 | Phiếu thu/chi, bàn giao tiền, công nợ, tạm ứng, kế toán |
+| OPEN-APR-011 | WS-05 | WS-05-Q05 | Phiếu thu/chi, bàn giao tiền, công nợ, tạm ứng, kế toán |
+| OPEN-APR-012 | WS-06 | WS-06-Q06 | Nghiệm thu, bảo hành, khiếu nại, an toàn, làm lại |
+| OPEN-APR-013 | WS-07 | WS-07-Q02 | Quy chế, phân quyền, phê duyệt, chứng từ, ý kiến chuyên môn |
+| OPEN-APR-014 | WS-07 | WS-07-Q08 | Quy chế, phân quyền, phê duyệt, chứng từ, ý kiến chuyên môn |
+| OPEN-APR-015 | WS-07 | WS-07-Q01 | Quy chế, phân quyền, phê duyệt, chứng từ, ý kiến chuyên môn |
+| OPEN-APR-016 | WS-07 | WS-07-Q09 | Quy chế, phân quyền, phê duyệt, chứng từ, ý kiến chuyên môn |
+| OPEN-APR-017 | WS-01 | WS-01-Q02 | Tổ chức, danh mục dịch vụ, quy mô, phân vùng |
 | OPEN-NFR-001 | WS-08 | WS-08-Q01 | Kiến trúc hiện trạng, dữ liệu, tích hợp, bảo mật, vận hành |
 | OPEN-NFR-002 | WS-08 | WS-08-Q02 | Kiến trúc hiện trạng, dữ liệu, tích hợp, bảo mật, vận hành |
 | OPEN-NFR-003 | WS-08 | WS-08-Q03 | Kiến trúc hiện trạng, dữ liệu, tích hợp, bảo mật, vận hành |
@@ -332,23 +330,22 @@ Mỗi mã bên dưới được gán ít nhất một câu hỏi GOV-02 và mộ
 | OPEN-NFR-005 | WS-08 | WS-08-Q05 | Kiến trúc hiện trạng, dữ liệu, tích hợp, bảo mật, vận hành |
 | OPEN-NFR-006 | WS-08 | WS-08-Q06 | Kiến trúc hiện trạng, dữ liệu, tích hợp, bảo mật, vận hành |
 | OPEN-NFR-007 | WS-08 | WS-08-Q07 | Kiến trúc hiện trạng, dữ liệu, tích hợp, bảo mật, vận hành |
-| OPEN-NFR-008 | WS-07 | WS-07-Q08 | Quy chế, phân quyền, phê duyệt, chứng từ, ý kiến chuyên môn |
-| OPEN-NFR-009 | WS-08 | WS-08-Q09 | Kiến trúc hiện trạng, dữ liệu, tích hợp, bảo mật, vận hành |
-| OPEN-NFR-010 | WS-08 | WS-08-Q10 | Kiến trúc hiện trạng, dữ liệu, tích hợp, bảo mật, vận hành |
-| OPEN-NFR-011 | WS-07 | WS-07-Q01 | Quy chế, phân quyền, phê duyệt, chứng từ, ý kiến chuyên môn |
-| OPEN-NFR-012 | WS-08 | WS-08-Q12 | Kiến trúc hiện trạng, dữ liệu, tích hợp, bảo mật, vận hành |
-| OPEN-NFR-013 | WS-07 | WS-07-Q03 | Quy chế, phân quyền, phê duyệt, chứng từ, ý kiến chuyên môn |
-| OPEN-TRACE-001 | WS-07 | WS-07-Q01 | Quy chế, phân quyền, phê duyệt, chứng từ, ý kiến chuyên môn |
-| OPEN-TRACE-002 | WS-07 | WS-07-Q02 | Quy chế, phân quyền, phê duyệt, chứng từ, ý kiến chuyên môn |
+| OPEN-NFR-008 | WS-08 | WS-08-Q09 | Kiến trúc hiện trạng, dữ liệu, tích hợp, bảo mật, vận hành |
+| OPEN-NFR-009 | WS-08 | WS-08-Q08 | Kiến trúc hiện trạng, dữ liệu, tích hợp, bảo mật, vận hành |
+| OPEN-NFR-010 | WS-08 | WS-08-Q05 | Kiến trúc hiện trạng, dữ liệu, tích hợp, bảo mật, vận hành |
+| OPEN-NFR-011 | WS-08 | WS-08-Q10 | Kiến trúc hiện trạng, dữ liệu, tích hợp, bảo mật, vận hành |
+| OPEN-NFR-012 | WS-08 | WS-08-Q11 | Kiến trúc hiện trạng, dữ liệu, tích hợp, bảo mật, vận hành |
+| OPEN-NFR-013 | WS-08 | WS-08-Q09 | Kiến trúc hiện trạng, dữ liệu, tích hợp, bảo mật, vận hành |
+| OPEN-TRACE-001 | WS-07 | WS-07-Q10 | Quy chế, phân quyền, phê duyệt, chứng từ, ý kiến chuyên môn |
+| OPEN-TRACE-002 | WS-07 | WS-07-Q10 | Quy chế, phân quyền, phê duyệt, chứng từ, ý kiến chuyên môn |
 | OPEN-TRACE-003 | WS-07 | WS-07-Q03 | Quy chế, phân quyền, phê duyệt, chứng từ, ý kiến chuyên môn |
-| OPEN-TRACE-004 | WS-07 | WS-07-Q04 | Quy chế, phân quyền, phê duyệt, chứng từ, ý kiến chuyên môn |
-| OPEN-TRACE-005 | WS-07 | WS-07-Q05 | Quy chế, phân quyền, phê duyệt, chứng từ, ý kiến chuyên môn |
-| OPEN-TRACE-006 | WS-08 | WS-08-Q06 | Kiến trúc hiện trạng, dữ liệu, tích hợp, bảo mật, vận hành |
-| OPEN-TRACE-007 | WS-08 | WS-08-Q07 | Kiến trúc hiện trạng, dữ liệu, tích hợp, bảo mật, vận hành |
-| OPEN-TRACE-008 | WS-08 | WS-08-Q08 | Kiến trúc hiện trạng, dữ liệu, tích hợp, bảo mật, vận hành |
-| OPEN-TRACE-009 | WS-08 | WS-08-Q09 | Kiến trúc hiện trạng, dữ liệu, tích hợp, bảo mật, vận hành |
-| OPEN-TRACE-010 | WS-08 | WS-08-Q10 | Kiến trúc hiện trạng, dữ liệu, tích hợp, bảo mật, vận hành |
-
+| OPEN-TRACE-004 | WS-04 | WS-04-Q02 | Danh mục kho/vật tư, mua hàng, nhận hàng, cấp phát, kiểm kê |
+| OPEN-TRACE-005 | WS-02 | WS-02-Q09 | Hồ sơ khách, kênh tiếp nhận, khảo sát, báo giá, hợp đồng |
+| OPEN-TRACE-006 | WS-08 | WS-08-Q01 | Kiến trúc hiện trạng, dữ liệu, tích hợp, bảo mật, vận hành |
+| OPEN-TRACE-007 | WS-08 | WS-08-Q08 | Kiến trúc hiện trạng, dữ liệu, tích hợp, bảo mật, vận hành |
+| OPEN-TRACE-008 | WS-08 | WS-08-Q06 | Kiến trúc hiện trạng, dữ liệu, tích hợp, bảo mật, vận hành |
+| OPEN-TRACE-009 | WS-08 | WS-08-Q12 | Kiến trúc hiện trạng, dữ liệu, tích hợp, bảo mật, vận hành |
+| OPEN-TRACE-010 | WS-08 | WS-08-Q09 | Kiến trúc hiện trạng, dữ liệu, tích hợp, bảo mật, vận hành |
 
 ## 6. Câu hỏi bổ sung từ RSH-01 (không thuộc tổng 153)
 
