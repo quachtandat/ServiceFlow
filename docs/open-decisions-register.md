@@ -2,7 +2,7 @@
 
 - Mã tài liệu: REG-OPEN-01
 - Tên hệ thống: ServiceFlow
-- Phiên bản: 0.2
+- Phiên bản: 0.3
 - Trạng thái: Sổ tổng hợp các quyết định chưa được xác nhận
 - Ngày lập: 24/12/2026
 - Phạm vi nguồn: BA-01 đến BA-09
@@ -254,6 +254,27 @@ Nguồn: [docs/09-requirements-traceability-matrix.md](docs/09-requirements-trac
 | OPEN-TRACE-009 | Mẫu test data, môi trường và quyền truy cập test chưa chuẩn bị | Toàn bộ TC/NTC | Chưa nêu trong tài liệu nguồn | OPEN |
 | OPEN-TRACE-010 | Chủ sở hữu dữ liệu và retention policy chưa xác nhận | NFR-004, NFR-019, NFR-023 | Chưa nêu trong tài liệu nguồn | OPEN |
 
+## RSH-01 — Câu hỏi mở về chi phí và năng lực đội kỹ thuật
+
+Các mục dưới đây được phát hiện trong nghiên cứu RSH-01 phiên bản 1.6. Đây là danh sách câu hỏi nghiên cứu bổ sung, **không nằm trong tổng 153 mục OPEN được trích xuất từ BA-01 đến BA-09** ở phần đầu tài liệu. Không tự động coi các mục này là quyết định đã được doanh nghiệp chấp thuận.
+
+| Mã | Nội dung cần quyết định/xác nhận | Ảnh hưởng | Bằng chứng/đầu ra cần có | Trạng thái |
+|---|---|---|---|---|
+| RSH-OPEN-001 | Khung lương, cấp bậc và kỹ năng cho từng nhóm kỹ thuật | HR, phân công, giá vốn | Khung chức danh, mô tả công việc, benchmark theo địa bàn | OPEN |
+| RSH-OPEN-002 | Khoản phụ cấp, thưởng và khoản trả có/không thuộc căn cứ đóng bảo hiểm | Payroll, kế toán, tuân thủ | Quy chế lương và rà soát nhân sự/kế toán | OPEN |
+| RSH-OPEN-003 | Địa bàn/vùng áp dụng lương tối thiểu và mức lương theo địa điểm làm việc | Payroll, chi nhánh | Danh sách địa điểm hoạt động và đối chiếu phụ lục Nghị định hiện hành | OPEN |
+| RSH-OPEN-004 | Số đội, số người/đội, cấp bậc và kỹ năng tối thiểu | Điều phối, năng lực phục vụ | Cơ cấu nhân sự và ma trận kỹ năng được duyệt | OPEN |
+| RSH-OPEN-005 | Chính sách xe công ty/xe cá nhân, định mức và cách hoàn trả di chuyển | Điều phối, tài chính, giá vốn | Quy chế phương tiện, hồ sơ km/nhiên liệu và chứng từ | OPEN |
+| RSH-OPEN-006 | Bộ công cụ, thiết bị đo và PPE cho từng nhóm công việc | Kho, an toàn, vận hành | Danh mục theo đánh giá rủi ro, tiêu chuẩn và báo giá | OPEN |
+| RSH-OPEN-007 | Yêu cầu huấn luyện, chứng chỉ, kiểm định và hiệu chuẩn theo công việc | An toàn, năng lực kỹ thuật | Ma trận công việc-nguy cơ-huấn luyện/kiểm định | OPEN |
+| RSH-OPEN-008 | Quy tắc phân loại giờ trực tiếp, di chuyển, chờ, đào tạo và giờ làm thêm | Chấm công, payroll, giá vốn | Quy chế chấm công, ví dụ tình huống và ý kiến nhân sự/pháp chế | OPEN |
+| RSH-OPEN-009 | Định mức thời gian và công suất bình thường theo nhóm dịch vụ | Lập lịch, báo giá, KPI | Dữ liệu timestamp pilot phân tầng theo dịch vụ/độ phức tạp | OPEN |
+| RSH-OPEN-010 | Quy tắc phân bổ chi phí tuyến đi phục vụ nhiều Work Order | Giá vốn, lợi nhuận | Phương pháp phân bổ được kế toán/phê duyệt | OPEN |
+| RSH-OPEN-011 | Cơ sở phân bổ chi phí chung và chi phí năng lực nhàn rỗi | Báo cáo lợi nhuận, quản trị đội | Chính sách costing, công suất bình thường và dữ liệu thực tế | OPEN |
+| RSH-OPEN-012 | Cách ghi nhận và quy thuộc chi phí bảo hành/làm lại | Chất lượng, giá vốn, đánh giá nhân sự | Quy tắc phân loại nguyên nhân và quy trình duyệt chi phí | OPEN |
+| RSH-OPEN-013 | Ngưỡng sử dụng năng lực, SLA và điều kiện nhận việc khẩn cấp/ngoài giờ | Điều phối, OT, chất lượng | Mục tiêu SLA, lịch trực, quy tắc ưu tiên và chính sách OT | OPEN |
+| RSH-OPEN-014 | Phạm vi công việc đội nội bộ đủ năng lực thực hiện và công việc phải chuyển đơn vị chuyên môn | Danh mục dịch vụ, an toàn, trách nhiệm | Ma trận dịch vụ-năng lực-chứng chỉ-thiết bị-rủi ro | OPEN |
+
 ## 5. Trường thông tin cần bổ sung khi doanh nghiệp ra quyết định
 
 Với mỗi mục, cần ghi thêm các trường sau trong lần cập nhật tiếp theo:
@@ -299,4 +320,4 @@ Chưa chuyển sang mô hình dữ liệu/thiết kế kỹ thuật cho đến k
 
 | Phiên bản | Ngày | Nội dung |
 |---|---|---|
-| 0.2 | 24/12/2026 | Chuẩn hóa sổ quyết định; trích xuất đúng các dòng OPEN từ BA-01 đến BA-09 và giữ nguyên mã nguồn |
+| 0.2 | 24/12/2026 | Chuẩn hóa sổ quyết định; trích xuất đúng các dòng OPEN từ BA-01 đến BA-09 và giữ nguyên mã nguồn |\n| 0.3 | 25/12/2026 | Bổ sung 14 câu hỏi mở từ nghiên cứu RSH-01 về chi phí lao động, phương tiện, PPE, năng lực phục vụ, phân bổ chi phí và chất lượng; tách riêng khỏi 153 mục BA-01 đến BA-09 |
