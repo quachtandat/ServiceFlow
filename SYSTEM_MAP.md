@@ -1,6 +1,6 @@
 # SYSTEM_MAP — Bản đồ tài liệu và hệ thống ServiceFlow
 
-- Phiên bản: 2.2
+- Phiên bản: 2.3
 - Cập nhật: 25/12/2026
 - Trạng thái repository: Đang xây dựng bộ tài liệu nghiệp vụ; chưa có source code ứng dụng.
 
@@ -183,6 +183,10 @@ Khi một nguồn thay đổi, phải rà soát các yêu cầu tham chiếu ngu
 ## 10.7. QA-BA-05 — Rà soát công thức giá vốn và lãi góp
 
 `docs/19-costing-and-contribution-formula-audit.md` ghi nhận 8 điểm rà soát COST-01–COST-08. GOV-03 §5.6–§5.10 đã làm rõ cost pool lao động, mẫu số, giờ-người, định giá vật tư, phân bổ chi phí chuyến, chi phí chung, lãi góp và chi phí hậu mãi; GOV-03 §6 tách direct-time share khỏi assignable-capacity utilization. RSH-01 §22.9 đã đồng bộ cách trình bày chi phí hậu mãi. Các công thức chưa được chạy trên dữ liệu pilot và cần kế toán/HR doanh nghiệp phê duyệt phương pháp.
+
+## 10.8. QA-BA-06 — Kiểm toán truy vết toàn bộ bộ tài liệu BA
+
+`docs/20-full-ba-traceability-audit.md` kiểm tra tính duy nhất và liên kết của 9 BP, 99 BR, 21 EXC, 42 DOC, 28 APR, 13 SOD, 62 FR, 25 NFR và 87 test case dự kiến. Đã chuẩn hóa trạng thái FR-011, FR-016, FR-027, FR-041 và FR-044; bỏ tham chiếu DEC-011 không tồn tại. Còn finding về 11 BR, 9 APR chưa có liên kết FR cụ thể, 13 SoD chưa được truy vết chi tiết và trạng thái một phần của BR-012. Kết luận: chưa đủ điều kiện baseline để bắt đầu BA-10; không có kiểm thử ứng dụng thực tế.
 
 ## 11. Ánh xạ quy trình sang phân hệ
 
