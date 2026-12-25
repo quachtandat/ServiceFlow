@@ -1,7 +1,7 @@
 # Nghiên cứu thị trường và mô hình vận hành dịch vụ kỹ thuật tại Việt Nam
 
 - Mã tài liệu: RSH-01
-- Phiên bản: 0.8
+- Phiên bản: 0.9
 - Ngày nghiên cứu: 25/12/2026
 - Trạng thái: Nghiên cứu bước đầu; chưa phải kết luận đại diện toàn ngành
 - Phạm vi: Dịch vụ kỹ thuật hiện trường, bảo trì nội bộ, bảo trì hệ thống/công trình; ưu tiên mô hình doanh nghiệp trực tiếp quản lý kỹ thuật viên
@@ -1292,7 +1292,190 @@ Kết quả dự kiến trước các khoản khác là 1.000.000 đồng. Đây
 
 Chưa có đủ dữ liệu công khai để chốt con số hoặc policy cho 20 nội dung này. Đưa vào Open Decisions Register để doanh nghiệp quyết định; không chuyển thành validation cứng.
 
-## 15. Danh mục nguồn đã sử dụng
+## 15. Nghiên cứu chuyên sâu: lập lịch, điều phối đội kỹ thuật và cam kết dịch vụ
+
+### 15.1. Mục tiêu điều phối
+
+Điều phối không chỉ là chọn kỹ thuật viên đang rảnh. Một lịch công việc khả thi cần đồng thời xem:
+- Kỹ năng/chứng chỉ và phạm vi công việc được phép thực hiện.
+- Lịch làm, ca, nghỉ, ngày phép và giới hạn giờ làm.
+- Thời lượng dự kiến và độ không chắc chắn của công việc.
+- Địa chỉ, khu vực phục vụ, thời gian di chuyển và thứ tự điểm đến.
+- Vật tư, công cụ, phương tiện và thiết bị cần có.
+- Số người cần cho công việc, yêu cầu phối hợp nhiều kỹ thuật viên.
+- Mức ưu tiên, thời hạn cam kết với khách và nghĩa vụ hợp đồng.
+- Công việc đang làm, thời gian chờ và lịch sử thay đổi.
+
+Không nên giao việc chỉ dựa trên khoảng cách gần nhất nếu người đó không đủ kỹ năng, không có vật tư/công cụ hoặc không thể đến trong khung giờ cam kết.
+
+### 15.2. Bằng chứng từ phần mềm FSM
+
+**Microsoft Dynamics 365 Field Service:**
+- Requirement của công việc có thể chứa thời lượng, khoảng ngày được phép xếp lịch, khung giờ khách mong muốn, vị trí làm việc, tọa độ, khu vực, kỹ năng/chứng chỉ, loại nguồn lực và mức ưu tiên.
+- Schedule Assistant đề xuất nguồn lực phù hợp dựa trên availability, skills, location, territory và các bộ lọc khác; có thể ước tính thời gian di chuyển.
+- Schedule Board giúp điều phối xem nguồn lực và booking, quản lý việc chưa phân công, phân công lại và theo dõi lịch.
+- Travel time/distance có thể hiển thị khi đủ dữ liệu vị trí và điều kiện cấu hình; tài liệu Microsoft nêu giới hạn hiện hành của tính toán tuyến và điều kiện dữ liệu.
+- Đây là benchmark sản phẩm; ServiceFlow không cần sao chép toàn bộ tính năng nâng cao ngay từ đầu.
+
+**Salesforce Field Service / ServiceNow / Oracle Field Service:**
+- Tài liệu sản phẩm mô tả tối ưu lịch dựa trên kỹ năng, vị trí, mức ưu tiên, SLA, thời gian di chuyển, overtime và các ràng buộc.
+- Tối ưu tự động chỉ hữu ích khi dữ liệu kỹ thuật viên, lịch, vị trí, thời lượng và trạng thái công việc đủ tin cậy. Nếu dữ liệu sai, tự động hóa có thể đưa ra lịch không khả thi.
+
+**Odoo Field Service:**
+- Có thể lập kế hoạch can thiệp hiện trường qua Planning, ghi nhận công việc bằng worksheet, theo dõi vật tư và thời gian, tạo báo cáo khách hàng có chữ ký và lập itinerary.
+- Worksheet template giúp chuẩn hóa công việc lặp lại và ghi nhận bằng chứng hoàn thành.
+
+### 15.3. Quy trình điều phối đề xuất
+
+1. Tiếp nhận yêu cầu và xác định mức khẩn cấp, địa chỉ, thiết bị, triệu chứng, khung giờ.
+2. Xác định loại dịch vụ/incident, kỹ năng, chứng chỉ, thời lượng và công cụ/vật tư cần thiết.
+3. Kiểm tra vùng phục vụ, lịch làm, ngày nghỉ và năng lực đội.
+4. Kiểm tra tồn vật tư/kho xe hoặc khả năng chuẩn bị trước giờ hẹn.
+5. Tìm các phương án nguồn lực phù hợp; xem cả thời gian di chuyển và công việc liền kề.
+6. Điều phối chọn phương án, xác nhận với khách và tạo booking.
+7. Gửi thông tin công việc cho đội; kỹ thuật viên xác nhận đã nhận.
+8. Theo dõi trạng thái di chuyển, đến nơi, bắt đầu, tạm dừng, hoàn thành.
+9. Khi trễ/hủy/khách vắng mặt/thiếu vật tư, điều phối cập nhật lịch và thông báo khách.
+10. Kết thúc công việc, đối chiếu giờ thực tế, vật tư, checklist và kết quả trước khi đóng.
+
+Trạng thái đề xuất: Unscheduled → Scheduled → Dispatched/Assigned → Traveling → On Site → In Progress → Paused/Waiting → Completed → Reviewed → Closed. Cần xác định rõ trạng thái nào là nghiệp vụ chính thức và điều kiện chuyển trạng thái; không để Completed đồng nghĩa tự động với khách đã nghiệm thu hoặc kế toán đã chốt.
+
+### 15.4. Ràng buộc phân công và năng lực
+
+Mỗi yêu cầu công việc cần có:
+- Skill/qualification bắt buộc.
+- Mức độ thành thạo tối thiểu nếu doanh nghiệp sử dụng.
+- Loại công việc được phép thực hiện.
+- Yêu cầu làm một người hay nhiều người.
+- Thiết bị/công cụ/xe cần có.
+- Khu vực phục vụ.
+- Thời lượng ước tính và thời gian dự phòng.
+- Ngày/khung giờ khách có thể tiếp nhận.
+- Mức ưu tiên và cam kết dịch vụ.
+
+Hồ sơ kỹ thuật viên cần có kỹ năng, chứng chỉ, cấp độ, ngày hết hạn chứng chỉ (nếu có), khu vực, ca làm, trạng thái sẵn sàng và giới hạn phân công. Không nên cho hệ thống tự giao công việc nguy hiểm hoặc đòi hỏi chứng chỉ nếu chưa kiểm tra điều kiện hợp lệ.
+
+Công việc cần nhiều người phải được mô hình hóa thành nhóm nguồn lực/booking phối hợp; không tạo nhiều Work Order độc lập nếu chúng thực chất là một lần thực hiện chung và cần nghiệm thu/chi phí chung.
+
+### 15.5. Thời gian di chuyển và năng suất đội
+
+Cần tách:
+- Thời gian di chuyển từ điểm xuất phát đến khách.
+- Thời gian di chuyển giữa các Work Order.
+- Thời gian làm việc trực tiếp.
+- Thời gian chuẩn bị, nhận/trả vật tư.
+- Thời gian chờ khách, chờ vật tư hoặc chờ điều phối.
+- Thời gian nghỉ và thời gian làm thêm.
+
+Lịch nên có buffer cho di chuyển, bàn giao, sự cố và thời lượng biến động. Không xếp kín 100% giờ làm dựa trên thời lượng định mức; việc đó dễ gây trễ dây chuyền và làm phát sinh overtime.
+
+Chỉ số quản trị nên theo dõi:
+- Tỷ lệ hoàn thành đúng hẹn.
+- Thời gian từ tiếp nhận đến phân công.
+- Thời gian từ phân công đến đến hiện trường.
+- Tỷ lệ lịch phải đổi/hủy.
+- Tỷ lệ công việc xử lý xong ngay lần đầu (first-time fix), với định nghĩa rõ.
+- Tỷ lệ công việc quay lại/bảo hành.
+- Giờ làm trực tiếp/giờ làm được trả lương, theo cách tính được doanh nghiệp duyệt.
+- Thời gian di chuyển trên tổng thời gian ca.
+- Tỷ lệ sử dụng năng lực theo giờ khả dụng, không lấy chỉ số này làm căn cứ duy nhất đánh giá nhân viên.
+
+### 15.6. SLA và mức độ ưu tiên
+
+SLA cần phân biệt:
+- Thời gian phản hồi: thời gian doanh nghiệp xác nhận/tiếp nhận yêu cầu.
+- Thời gian phân công: thời gian giao nguồn lực.
+- Thời gian đến hiện trường: thời điểm kỹ thuật viên có mặt.
+- Thời gian khắc phục: thời gian xử lý xong hoặc cung cấp giải pháp tạm thời.
+- Thời gian hoàn thành: thời điểm hoàn tất phạm vi cam kết.
+- Thời gian cập nhật khách: chu kỳ thông báo tiến độ.
+
+Không nên dùng một trường “SLA” duy nhất để đại diện tất cả mốc trên. Mỗi loại hợp đồng/dịch vụ có thể có bộ cam kết riêng, thời gian làm việc áp dụng, điều kiện tạm dừng đồng hồ và ngoại lệ.
+
+Ưu tiên công việc nên được xác định bằng tiêu chí minh bạch, ví dụ:
+- Nguy cơ an toàn/tài sản.
+- Thiết bị quan trọng hoặc dịch vụ thiết yếu.
+- Khách hàng/hợp đồng có SLA.
+- Mức độ ảnh hưởng và thời gian gián đoạn.
+- Thời hạn đã cam kết.
+- Công việc khẩn cấp được quản lý xác nhận.
+
+Không mặc định khách trả nhiều tiền luôn có quyền ưu tiên cao hơn sự cố an toàn. Các tiêu chí xung đột cần có quy tắc điều phối và người quyết định.
+
+### 15.7. Xử lý sự cố lịch và ngoại lệ
+
+| Tình huống | Xử lý nghiệp vụ đề xuất |
+|---|---|
+| Kỹ thuật viên nghỉ đột xuất | Khóa nguồn lực, tìm người thay có kỹ năng tương đương, thông báo khách |
+| Công việc kéo dài | Ghi thời gian thực tế, đánh giá lịch sau, thông báo khách và điều phối lại |
+| Thiếu vật tư | Ghi nhận thiếu hụt, giữ trạng thái chờ, yêu cầu cấp phát/mua, đặt lịch lại nếu cần |
+| Khách không có mặt | Ghi bằng chứng liên hệ/đến nơi, xử lý theo điều khoản đã thông báo |
+| Địa chỉ sai/không tiếp cận được | Xác minh lại địa chỉ, cập nhật tuyến và lịch |
+| Công việc khẩn cấp chen lịch | Ghi người duyệt, lý do và các booking bị ảnh hưởng |
+| Thời tiết/sự cố an toàn | Dừng/hoãn theo đánh giá an toàn và quy định doanh nghiệp |
+| Không đủ kỹ năng/chứng chỉ | Không phân công; chuyển người đủ năng lực hoặc đối tác hợp lệ nếu chính sách cho phép |
+| Khách đổi khung giờ | Lưu yêu cầu thay đổi và lịch cũ/mới, thông báo xác nhận |
+| Công việc nhiều người | Điều phối đủ nguồn lực cùng khung giờ và kiểm tra thiết bị hỗ trợ |
+
+Mọi thay đổi booking phải có người thao tác, thời điểm, lý do, trạng thái trước/sau và thông tin đã thông báo khách.
+
+### 15.8. An toàn lao động và điều kiện dừng việc
+
+Luật An toàn, vệ sinh lao động 2015 và quy định chuyên ngành có liên quan là cơ sở pháp lý phải rà soát theo loại công việc. Đối với điện, công việc cụ thể còn phải đối chiếu quy trình an toàn điện và quy định ngành điện đang có hiệu lực.
+
+Đề xuất kiểm soát:
+- Đánh giá nguy cơ trước khi thực hiện.
+- Xác định người đủ năng lực/chứng chỉ và phương tiện bảo vệ cần thiết.
+- Checklist cô lập nguồn năng lượng/điện khi áp dụng.
+- Ảnh hiện trường và ghi nhận điều kiện không an toàn.
+- Quyền dừng việc khi nguy cơ không được kiểm soát.
+- Báo quản lý và chỉ tiếp tục khi điều kiện an toàn được xác nhận.
+- Ghi nhận tai nạn/sự cố/near miss, người liên quan, biện pháp xử lý và báo cáo theo quy định.
+
+Không đưa checklist kỹ thuật an toàn cụ thể vào hệ thống như một tiêu chuẩn pháp lý nếu chưa được người phụ trách an toàn/chuyên gia ngành xác nhận theo loại thiết bị và công việc.
+
+### 15.9. Dữ liệu và chức năng cần có
+
+Các bản ghi nghiệp vụ:
+- Resource Availability: lịch làm, ca, ngày nghỉ, thời gian khóa.
+- Technician Qualification: kỹ năng, cấp độ, chứng chỉ và hiệu lực.
+- Service Territory: khu vực, quy tắc nhận việc.
+- Work Requirement: thời lượng, khung giờ, kỹ năng, vị trí, ưu tiên.
+- Booking/Assignment: kỹ thuật viên/đội, giờ bắt đầu-kết thúc dự kiến và thực tế.
+- Travel Segment: điểm đi/đến, thời lượng, quãng đường, nguồn ước tính và thực tế.
+- SLA Policy: mốc cam kết, lịch làm việc, ngoại lệ, tạm dừng.
+- Dispatch Event: đổi lịch, điều phối lại, lý do và người duyệt.
+- Field Checklist/Worksheet: kết quả, hình ảnh, chữ ký/xác nhận.
+- Safety Event: nguy cơ, dừng việc, sự cố, biện pháp và xác nhận an toàn.
+
+Các dữ liệu vị trí nhạy cảm của nhân viên cần giới hạn mục đích, thời gian lưu, quyền truy cập và thông báo minh bạch. Không theo dõi vị trí liên tục ngoài phạm vi cần thiết cho công việc nếu chưa có cơ sở pháp lý, chính sách và đánh giá bảo vệ dữ liệu phù hợp.
+
+### 15.10. Các quyết định cần doanh nghiệp xác nhận
+
+1. Khu vực phục vụ và cách chia khu vực/đội?
+2. Giờ làm, ca, ngày nghỉ và khả năng nhận việc ngoài giờ?
+3. Có đội trực khẩn cấp hay không?
+4. Những loại công việc nào yêu cầu chứng chỉ/kỹ năng cụ thể?
+5. Ai xác nhận kỹ năng và thời hạn chứng chỉ?
+6. Công việc nào cần hai người trở lên hoặc thiết bị hỗ trợ?
+7. Có cho phép một kỹ thuật viên nhận nhiều Work Order trong một ca không?
+8. Cách tính thời gian di chuyển vào giờ công và giá vốn?
+9. Có buffer lịch chuẩn theo loại dịch vụ/khu vực không?
+10. Các mốc SLA cần cam kết với từng nhóm khách hàng?
+11. Quy tắc dừng/tạm dừng SLA khi chờ khách, chờ vật tư hoặc bất khả kháng?
+12. Thứ tự ưu tiên khi nhiều công việc khẩn cấp cùng lúc?
+13. Ai được phép chen lịch, đổi lịch, hủy booking hoặc điều phối lại?
+14. Cách xử lý khách vắng mặt, đổi lịch và không thể tiếp cận hiện trường?
+15. Ai xác nhận công việc Completed, ai xác nhận nghiệm thu và ai đóng Work Order?
+16. Có thu thập vị trí nhân viên trong ca không, mục đích và thời gian lưu?
+17. Checklist an toàn nào áp dụng cho từng nhóm công việc?
+18. Quy trình báo cáo near miss/tai nạn và người có quyền dừng việc?
+19. Chỉ số năng suất/first-time fix/SLA nào được dùng để quản trị đội?
+20. Có cho phép tối ưu lịch tự động ở giai đoạn đầu hay chỉ đề xuất cho điều phối viên duyệt?
+
+Các câu hỏi này cần workshop với vận hành, điều phối, trưởng đội, nhân sự và phụ trách an toàn; không tự chốt ngưỡng SLA, tỷ lệ năng suất hoặc quy tắc định vị.
+
+## 16. Danh mục nguồn đã sử dụng
 
 1. Đồng Hồ Hải Triều — Tuyển dụng kỹ thuật viên điện/điện lạnh nội bộ: https://tuyendung.donghohaitrieu.com/ky-thuat-vien-dien-dien-lanh
 2. TopCV — Black Pearl, kỹ thuật điện nước Hải Phòng: https://www.topcv.vn/viec-lam/nhan-vien-ky-thuat-dien-nuoc/2235897.html
@@ -1341,7 +1524,19 @@ Chưa có đủ dữ liệu công khai để chốt con số hoặc policy cho 2
 42. Microsoft Learn — Dynamics 365 Field Service, Configure default settings and estimated/actual Work Order costs: https://learn.microsoft.com/en-us/dynamics365/field-service/configure-default-settings
 43. Odoo 20 — Project Profitability, doanh thu/chi phí liên kết dự án: https://www.odoo.com/documentation/20.0/applications/services/project/project_management/project_profitability.html
 
-## 16. Nhật ký thay đổi
+44. Microsoft Learn — Requirement types for scheduling: https://learn.microsoft.com/en-us/dynamics365/field-service/scheduling-requirement-types
+45. Microsoft Learn — Schedule assistant overview: https://learn.microsoft.com/en-us/dynamics365/field-service/schedule-assistant
+46. Microsoft Learn — Schedule board in Field Service: https://learn.microsoft.com/en-us/dynamics365/field-service/work-with-schedule-board
+47. Microsoft Learn — Schedule with travel time and distance: https://learn.microsoft.com/en-us/dynamics365/field-service/schedule-with-travel-time
+48. Microsoft Learn — Set up bookable resources, skills and territories: https://learn.microsoft.com/en-us/dynamics365/field-service/set-up-bookable-resources
+49. Microsoft Learn — Schedule a standard work order: https://learn.microsoft.com/en-us/dynamics365/field-service/scenario-normal-scheduling
+50. Odoo 20 — Field Service planning, worksheets, materials, time and customer report: https://www.odoo.com/documentation/20.0/applications/services/field_service/worksheet.html
+51. Odoo 19 — Field Service worksheets and reusable templates: https://www.odoo.com/documentation/19.0/applications/services/field_service/worksheets.html
+52. Salesforce Help — Scheduling policies in Field Service: https://help.salesforce.com/s/articleView?id=service.pfs_scheduling.htm&language=en_US
+53. ServiceNow — Optimizing scheduling and dispatching operations: https://www.servicenow.com/docs/r/field-service-management/optimizing-scheduling-and-dispatching-operations.html
+54. Quốc hội — Luật An toàn, vệ sinh lao động số 84/2015/QH13: https://vanban.chinhphu.vn/?pageid=27160&docid=180606
+
+## 17. Nhật ký thay đổi
 
 | Phiên bản | Ngày | Nội dung |
 |---|---|---|
@@ -1353,3 +1548,4 @@ Chưa có đủ dữ liệu công khai để chốt con số hoặc policy cho 2
 | 0.6 | 25/12/2026 | Bổ sung nghiên cứu thu tiền hiện trường, bàn giao tiền, chuyển khoản, thu trước, hóa đơn, công nợ, tạm ứng/hoàn ứng, thanh toán nhà cung cấp và kiểm soát dòng tiền |
 | 0.7 | 25/12/2026 | Bổ sung giá vốn và lợi nhuận theo Work Order, chi phí nhân công/vật tư/chi phí chung, sai lệch dự toán-thực tế, làm lại/bảo hành và yêu cầu dữ liệu quản trị |
 | 0.8 | 25/12/2026 | Bổ sung cơ chế định giá dịch vụ, bảng giá, báo giá, phí kiểm tra/di chuyển, phát sinh, giảm giá, hợp đồng định kỳ, benchmark FSM và quyết định cần doanh nghiệp xác nhận |
+| 0.9 | 25/12/2026 | Bổ sung lập lịch, điều phối, năng lực kỹ thuật viên, thời gian di chuyển, SLA, an toàn hiện trường, ngoại lệ và dữ liệu cần quản lý |
