@@ -1,7 +1,7 @@
 # Nghiên cứu thị trường và mô hình vận hành dịch vụ kỹ thuật tại Việt Nam
 
 - Mã tài liệu: RSH-01
-- Phiên bản: 1.0
+- Phiên bản: 1.1
 - Ngày nghiên cứu: 25/12/2026
 - Trạng thái: Nghiên cứu bước đầu; chưa phải kết luận đại diện toàn ngành
 - Phạm vi: Dịch vụ kỹ thuật hiện trường, bảo trì nội bộ, bảo trì hệ thống/công trình; ưu tiên mô hình doanh nghiệp trực tiếp quản lý kỹ thuật viên
@@ -1668,7 +1668,206 @@ Các đối tượng nghiệp vụ:
 
 Các câu hỏi này cần được xác nhận với vận hành, kỹ thuật, chăm sóc khách hàng và người phụ trách bảo vệ dữ liệu. Không tự tạo thời hạn bảo hành, SLA khiếu nại hoặc retention period.
 
-## 17. Danh mục nguồn đã sử dụng
+## 17. Nghiên cứu chuyên sâu: KPI, báo cáo quản trị, tích hợp và an toàn hệ thống
+
+### 17.1. Nguyên tắc xây dựng hệ thống chỉ số
+
+KPI phải phục vụ quyết định quản trị, không phải chỉ để có dashboard. Mỗi chỉ số cần định nghĩa:
+- Mục tiêu quản trị và người sử dụng.
+- Công thức, tử số, mẫu số và điều kiện loại trừ.
+- Nguồn dữ liệu, thời điểm chốt và tần suất cập nhật.
+- Phạm vi theo đội, khu vực, loại dịch vụ, khách hàng hoặc kỳ.
+- Người chịu trách nhiệm về chất lượng dữ liệu.
+- Giới hạn diễn giải và nguy cơ tạo hành vi sai lệch.
+
+Không so sánh hai đội/nhân viên nếu khác nhau đáng kể về loại việc, độ phức tạp, khu vực, nguồn lực, thời gian chờ và điều kiện phục vụ mà chưa chuẩn hóa cách phân tích.
+
+### 17.2. Benchmark KPI từ phần mềm FSM
+
+ServiceNow Field Service Performance Analytics mô tả các chỉ số:
+- Open Work Orders.
+- Mean Time to Resolve.
+- Productive Time.
+- Agent Utilization.
+- Closed Work Orders.
+- New vs. Closed Work Orders theo tuần.
+- Planned vs. Actual Duration.
+- Weekly Duration Variance.
+
+Tài liệu tổng quan FSM của ServiceNow cũng nêu nhóm KPI như first-time fix, mean time to repair, technician utilization, travel time, SLA compliance, backlog, cost per Work Order và customer satisfaction.
+
+Odoo Project Profitability kết hợp timesheet, vật tư, purchase order/vendor bill, chi phí nhân viên, chi phí đã duyệt, hóa đơn và subscription để xem doanh thu/chi phí theo project/analytic account.
+
+Đây là benchmark cách tổ chức chỉ số và liên kết dữ liệu, không phải ngưỡng chuẩn cho doanh nghiệp Việt Nam. Không dùng các con số trung bình do vendor hoặc bên tư vấn nêu nếu không có phương pháp và mẫu khảo sát kiểm chứng.
+
+### 17.3. Bộ KPI đề xuất theo nhóm quản trị
+
+| Nhóm | Chỉ số có thể xây dựng | Câu hỏi quản trị |
+|---|---|---|
+| Tiếp nhận/CRM | Yêu cầu mới, tỷ lệ đủ thông tin, tỷ lệ chuyển thành khảo sát/báo giá, tỷ lệ chấp thuận | Nguồn khách nào tạo công việc phù hợp? |
+| Báo giá | Thời gian lập báo giá, tỷ lệ duyệt, tỷ lệ khách chấp thuận, tỷ lệ phát sinh | Báo giá có chính xác và cạnh tranh không? |
+| Điều phối | Thời gian phân công, đúng hẹn, đổi lịch, backlog | Năng lực có đáp ứng nhu cầu? |
+| Kỹ thuật | First-time fix, thời lượng thực tế/dự toán, tỷ lệ checklist đủ | Chất lượng và năng suất có cải thiện? |
+| Vật tư | Độ chính xác tồn, hoàn trả, thiếu vật tư, chênh lệch | Vật tư có sẵn đúng lúc và được kiểm soát? |
+| Tài chính | Doanh thu ghi nhận, tiền thu, công nợ, thời gian thu tiền, chi phí Work Order | Dòng tiền và giá vốn đang ở đâu? |
+| Lợi nhuận | Lãi đóng góp, chi phí chung phân bổ, kết quả sau phân bổ | Loại dịch vụ/khách hàng/đội nào có hiệu quả? |
+| Bảo hành/chất lượng | Tỷ lệ quay lại, chi phí làm lại, khiếu nại, thời gian xử lý | Lỗi nào gây tổn thất lặp lại? |
+| Nhân sự | Giờ làm, overtime, vắng mặt, năng lực/chứng chỉ hết hạn | Nguồn lực có đủ và tuân thủ? |
+| Khách hàng | Hài lòng, tái sử dụng, khiếu nại, phản hồi | Trải nghiệm khách hàng thay đổi ra sao? |
+
+### 17.4. Định nghĩa KPI để tránh hiểu sai
+
+**Tỷ lệ hoàn thành đúng hẹn**
+= số Work Order hoàn thành trong khung giờ/ngày cam kết ÷ số Work Order đủ điều kiện đo. Cần định nghĩa cách xử lý khách đổi lịch, hoãn do doanh nghiệp, bất khả kháng và chờ khách.
+
+**First-time fix rate**
+= số Work Order sự cố đủ điều kiện được xử lý dứt điểm trong lần đến đầu tiên ÷ tổng Work Order sự cố đủ điều kiện. Cần xác định cửa sổ theo dõi để nhận diện quay lại cùng lỗi.
+
+**Mean Time to Resolve**
+= tổng thời gian xử lý theo định nghĩa ÷ số Work Order đã giải quyết. Phải thống nhất thời điểm bắt đầu/kết thúc và có tính thời gian chờ hay không; nên báo cáo riêng thời gian chờ và thời gian làm trực tiếp.
+
+**Technician utilization**
+= thời gian được định nghĩa là thời gian làm việc hữu ích/khả dụng ÷ thời gian khả dụng theo quy tắc đã duyệt. Không mặc định chỉ thời gian tại hiện trường mới là hữu ích; di chuyển, chuẩn bị, bàn giao và đào tạo có thể cần phân loại riêng.
+
+**SLA compliance**
+= số cam kết đạt đúng mốc SLA ÷ số cam kết đủ điều kiện. Nên tính riêng response, arrival, restore/resolve và completion.
+
+**Cost per Work Order**
+= tổng chi phí thuộc phạm vi đo ÷ số Work Order đủ điều kiện. Cần nêu rõ có bao gồm chi phí chung, bảo hành, Work Order miễn phí và công việc nội bộ không.
+
+**Backlog**
+= số Work Order đang mở tại thời điểm chốt, phân nhóm theo tuổi nợ, ưu tiên, khu vực và nguyên nhân chờ.
+
+**Tỷ lệ khiếu nại/bảo hành**
+Cần xác định mẫu số là số Work Order, số lượt dịch vụ, số thiết bị hay doanh thu; không đổi mẫu số giữa các kỳ khi so sánh.
+
+### 17.5. Dashboard theo vai trò
+
+- Ban giám đốc: doanh thu, lãi đóng góp, công nợ, dòng tiền, hiệu quả loại dịch vụ/khu vực, rủi ro và SLA trọng yếu.
+- Quản lý vận hành: backlog, năng lực đội, lịch, trễ hẹn, Work Order chờ, vật tư thiếu và sự cố.
+- Điều phối: việc chưa phân công, lịch hôm nay, kỹ năng, vị trí, thời gian di chuyển, thay đổi và việc khẩn cấp.
+- Trưởng đội: tiến độ, giờ công, checklist, chất lượng, vật tư, đào tạo và công việc cần hỗ trợ.
+- Kỹ thuật viên: lịch cá nhân, hướng dẫn, khách/thiết bị, checklist, vật tư được cấp, giờ công và cập nhật trạng thái.
+- Kho/mua hàng: tồn khả dụng, vật tư giữ chỗ, yêu cầu cấp, hàng đang mua, thiếu hụt và hoàn trả.
+- Kế toán: hóa đơn, khoản thu, công nợ, tạm ứng, hoàn ứng, chi phí chờ duyệt, thanh toán NCC và đối soát.
+- Chăm sóc khách hàng: lịch sử liên hệ, báo giá, hẹn, khiếu nại, bảo hành và phản hồi.
+
+Dashboard phải áp dụng cùng mô hình phân quyền dữ liệu; không phải người nào xem được dashboard cũng được xem toàn bộ hồ sơ khách hàng hoặc lương nhân viên.
+
+### 17.6. Tích hợp hệ thống cần xem xét
+
+Các nhóm tích hợp tiềm năng:
+- Kế toán/ERP: khách hàng, hóa đơn, công nợ, thanh toán, vật tư, mua hàng, giá vốn.
+- Hóa đơn điện tử: dữ liệu lập hóa đơn, trạng thái phát hành/điều chỉnh và mã tra cứu.
+- Ngân hàng/cổng thanh toán: thông báo giao dịch, xác nhận tiền vào, hoàn tiền; cần kiểm soát đối soát và chống ghi nhận trùng.
+- Bản đồ/geocoding: địa chỉ, tọa độ, quãng đường và thời gian di chuyển.
+- SMS/email/Zalo hoặc nền tảng nhắn tin: thông báo lịch, báo giá, xác nhận và khảo sát; phải quản lý sự đồng ý/kênh liên hệ và lưu bằng chứng.
+- CRM/website/call center: nguồn lead, yêu cầu, chiến dịch, lịch sử chăm sóc.
+- HRM/chấm công: nhân sự, ca làm, ngày nghỉ, kỹ năng, bảng lương; chia sẻ dữ liệu theo quyền.
+- Nhà cung cấp: catalog, báo giá, PO, tình trạng giao hàng và hóa đơn.
+- Lưu trữ tài liệu: hợp đồng, ảnh, biên bản, checklist và hồ sơ nghiệm thu.
+
+Không nên tích hợp tất cả ngay giai đoạn đầu. Ưu tiên nguồn dữ liệu gốc và quy trình cần thiết, sau đó mới tự động hóa các trao đổi có giá trị rõ ràng.
+
+### 17.7. Nguyên tắc tích hợp và đối soát
+
+Mỗi tích hợp cần xác định:
+- Hệ thống nào là nguồn dữ liệu gốc cho từng đối tượng.
+- Hệ thống nào được phép tạo/sửa dữ liệu.
+- Mã định danh chung và quy tắc mapping.
+- Tần suất đồng bộ: realtime, theo lô hoặc thủ công.
+- Xử lý lỗi, retry, timeout và dữ liệu đến trễ.
+- Idempotency/chống ghi nhận trùng.
+- Đối soát số lượng và giá trị giữa hai hệ thống.
+- Nhật ký request/response đã loại bỏ dữ liệu nhạy cảm.
+- Quyền API, quản lý secret và thu hồi token.
+- Cơ chế tạm ngừng tích hợp khi dữ liệu bất thường.
+
+Không cho phép một thông báo chuyển khoản chưa được ngân hàng xác nhận tự động biến thành khoản thu đã đối soát. Không cho phép đồng bộ lỗi âm thầm làm mất chứng từ hoặc tạo hóa đơn/phiếu thu trùng.
+
+### 17.8. An toàn thông tin và vận hành hệ thống
+
+NIST Cybersecurity Basics khuyến nghị doanh nghiệp nhỏ coi an ninh mạng là hoạt động quản trị rủi ro liên tục; các biện pháp nền tảng gồm MFA, mật khẩu mạnh/duy nhất, tài khoản người dùng tiêu chuẩn thay vì quyền quản trị, sao lưu và kiểm thử khôi phục, cập nhật phần mềm, kiểm kê tài sản CNTT, đào tạo chống phishing/ransomware và danh sách liên hệ ứng cứu.
+
+Đối với ServiceFlow, các kiểm soát cần đánh giá:
+- MFA cho quản trị viên, kế toán, người có quyền tài chính và tài khoản cloud.
+- RBAC + data scope; mặc định từ chối nếu chưa cấp quyền.
+- Phân tách môi trường development/staging/production.
+- Secret không lưu trong source code hoặc tài liệu công khai.
+- Mã hóa dữ liệu khi truyền và khi lưu theo mức độ nhạy cảm.
+- Audit log không cho người thao tác tự sửa/xóa.
+- Sao lưu định kỳ, bản sao tách biệt và diễn tập khôi phục.
+- Giám sát lỗi, truy cập bất thường, xuất dữ liệu và thay đổi quyền.
+- Quy trình xử lý sự cố, thông báo nội bộ, khoanh vùng và khôi phục.
+- Quản lý nhà cung cấp, tài khoản tích hợp và quyền truy cập hỗ trợ.
+- Cập nhật dependency, thiết bị di động và hệ điều hành.
+
+Chưa có căn cứ để chốt RTO/RPO, thời gian lưu log, tần suất sao lưu, mức uptime hoặc tiêu chuẩn chứng nhận. Các con số này phải được xác định dựa trên mức độ quan trọng, chi phí và khả năng vận hành.
+
+### 17.9. Chất lượng dữ liệu và quản trị danh mục
+
+Các danh mục chuẩn cần có owner:
+- Loại dịch vụ, loại Work Order và incident.
+- Vật tư, đơn vị tính, nhóm hàng và kho.
+- Kỹ năng, cấp bậc, chứng chỉ và khu vực.
+- Trạng thái, lý do chờ, lý do hủy, nguyên nhân làm lại.
+- Khách hàng, địa điểm, tài sản và nhà cung cấp.
+- Price list, thuế, policy và phiên bản hiệu lực.
+- Cost pool, tiêu thức phân bổ và mã chi phí.
+- SLA, ưu tiên và quy tắc ngoại lệ.
+
+Dữ liệu danh mục phải có quy trình tạo, duyệt, ngừng hiệu lực và lịch sử. Không xóa mã đã được dùng trong giao dịch; thay đổi cần bảo toàn báo cáo lịch sử.
+
+### 17.10. Lộ trình triển khai theo mức trưởng thành
+
+**Giai đoạn 1 — Kiểm soát vận hành cơ bản**
+- Tiếp nhận, báo giá, Work Order, lịch, phân công, trạng thái, nghiệm thu.
+- Khách hàng, địa điểm, thiết bị ở mức tối thiểu.
+- Vật tư cấp phát/sử dụng/hoàn trả.
+- Thu tiền và chứng từ ở mức có đối soát.
+- Phân quyền, nhật ký và báo cáo công việc.
+
+**Giai đoạn 2 — Kiểm soát tài chính và chất lượng**
+- Dự toán/actual cost, giờ công, lợi nhuận Work Order.
+- Công nợ, tạm ứng/hoàn ứng, mua hàng và thanh toán.
+- Bảo hành, khiếu nại, lịch sử tài sản.
+- KPI điều phối, SLA và chất lượng.
+
+**Giai đoạn 3 — Tự động hóa và tối ưu**
+- Tích hợp kế toán/ngân hàng/hóa đơn/map/CRM.
+- Lập lịch có đề xuất tự động.
+- Dự báo nhu cầu kỹ thuật viên/vật tư.
+- Bảo trì phòng ngừa và cảnh báo.
+- Phân tích xu hướng lỗi, hiệu quả đội và lợi nhuận.
+
+Đây là lộ trình khuyến nghị theo phụ thuộc nghiệp vụ, không phải cam kết tiến độ hay quyết định đầu tư đã được doanh nghiệp thông qua.
+
+### 17.11. Các quyết định cần doanh nghiệp xác nhận
+
+1. Ban giám đốc cần xem những chỉ số nào hằng ngày/tuần/tháng?
+2. Bộ phận nào chịu trách nhiệm định nghĩa và xác nhận từng KPI?
+3. Có quy tắc thống nhất cho FTF, SLA, utilization, cost per Work Order và backlog không?
+4. Có hệ thống kế toán/ERP/HRM/CRM/ngân hàng/hóa đơn điện tử nào đang sử dụng?
+5. Hệ thống nào là nguồn dữ liệu gốc cho khách hàng, vật tư, nhân sự, hóa đơn và công nợ?
+6. Những dữ liệu nào cần đồng bộ realtime, theo lô hoặc nhập thủ công?
+7. Ai chịu trách nhiệm đối soát khi hai hệ thống chênh lệch?
+8. Có yêu cầu API/webhook từ nhà cung cấp nào không?
+9. Kênh thông báo khách hàng nào được phép dùng và ai quản lý nội dung?
+10. Mức độ sẵn sàng khi mất mạng tại hiện trường; dữ liệu nào phải hỗ trợ offline?
+11. Mục tiêu uptime, RTO, RPO và thời gian hỗ trợ sự cố?
+12. Tần suất sao lưu và ai chịu trách nhiệm kiểm thử khôi phục?
+13. Có yêu cầu MFA bắt buộc cho những vai trò nào?
+14. Thời hạn lưu audit log, hồ sơ khách hàng, ảnh hiện trường và dữ liệu vị trí?
+15. Ai là owner của từng danh mục chuẩn?
+16. Những báo cáo nào cần xuất Excel/PDF và ai được phép xuất?
+17. Có giới hạn dữ liệu cá nhân/chi phí/lương theo từng cấp quản lý?
+18. Ngân sách và năng lực đội kỹ thuật nội bộ dành cho tích hợp/vận hành?
+19. Có yêu cầu bảo mật hoặc tiêu chuẩn ngành/khách hàng doanh nghiệp nào?
+20. Lộ trình triển khai giai đoạn 1–3 có phù hợp nguồn lực và ưu tiên kinh doanh?
+
+Các quyết định này cần workshop với ban giám đốc, vận hành, kế toán, nhân sự và người phụ trách CNTT/bảo vệ dữ liệu. Không tự gán ngưỡng KPI, uptime hoặc RTO/RPO.
+
+## 18. Danh mục nguồn đã sử dụng
 
 1. Đồng Hồ Hải Triều — Tuyển dụng kỹ thuật viên điện/điện lạnh nội bộ: https://tuyendung.donghohaitrieu.com/ky-thuat-vien-dien-dien-lanh
 2. TopCV — Black Pearl, kỹ thuật điện nước Hải Phòng: https://www.topcv.vn/viec-lam/nhan-vien-ky-thuat-dien-nuoc/2235897.html
@@ -1738,7 +1937,15 @@ Các câu hỏi này cần được xác nhận với vận hành, kỹ thuật,
 61. Chính phủ — Luật Bảo vệ dữ liệu cá nhân 91/2025/QH15: https://chinhphu.vn/?docid=214590&pageid=27160&typegroupid=3
 62. Chính phủ — Luật Bảo vệ quyền lợi người tiêu dùng 19/2023/QH15, bản Công báo: https://datafiles.chinhphu.vn/cpp/files/vbpq/2023/7/luat19_2023.pdf
 
-## 18. Nhật ký thay đổi
+63. ServiceNow — What is Field Service Management? Capabilities, KPIs and integrations: https://www.servicenow.com/products/field-service-management/what-is-fsm.html
+64. ServiceNow — Field Service Performance Analytics dashboard and KPI definitions: https://www.servicenow.com/docs/r/field-service-management/field-service-performance-analytics.html
+65. Odoo 20 — Field Service capabilities and Planning integration: https://www.odoo.com/documentation/20.0/applications/services/fsm.html
+66. Odoo 19 — Project Profitability dashboard and linked revenues/costs: https://www.odoo.com/documentation/19.0/applications/services/project/project_management/project_profitability.html
+67. NIST — Cybersecurity Basics for Small Business: https://www.nist.gov/itl/smallbusinesscyber/cybersecurity-basics
+68. NIST — Cybersecurity Framework 1.1 Quick Start Guide: https://www.nist.gov/cyberframework/csf-11-quick-start-guide
+69. ServiceNow — Field Service Management Success Map: https://www.servicenow.com/content/dam/servicenow-assets/public/en-us/doc-type/success/success-map/field-service-management.pdf
+
+## 19. Nhật ký thay đổi
 
 | Phiên bản | Ngày | Nội dung |
 |---|---|---|
@@ -1752,3 +1959,4 @@ Các câu hỏi này cần được xác nhận với vận hành, kỹ thuật,
 | 0.8 | 25/12/2026 | Bổ sung cơ chế định giá dịch vụ, bảng giá, báo giá, phí kiểm tra/di chuyển, phát sinh, giảm giá, hợp đồng định kỳ, benchmark FSM và quyết định cần doanh nghiệp xác nhận |
 | 0.9 | 25/12/2026 | Bổ sung lập lịch, điều phối, năng lực kỹ thuật viên, thời gian di chuyển, SLA, an toàn hiện trường, ngoại lệ và dữ liệu cần quản lý |
 | 1.0 | 25/12/2026 | Bổ sung quản lý tài sản khách hàng, lịch sử thiết bị, bảo trì phòng ngừa/khắc phục, nghiệm thu, chất lượng, khiếu nại và bảo vệ dữ liệu cá nhân |
+| 1.1 | 25/12/2026 | Bổ sung KPI, dashboard, tích hợp ERP/CRM/ngân hàng/bản đồ, đối soát, an toàn thông tin, quản trị dữ liệu và lộ trình trưởng thành |
