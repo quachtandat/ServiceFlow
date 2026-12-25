@@ -31,6 +31,7 @@ ServiceFlow là hệ thống quản lý hoạt động cung cấp dịch vụ k�
 | 17 | [GOV-06 — Phương pháp tổng hợp bằng chứng, xác nhận quyết định và truy vết tác động](docs/17-evidence-decision-traceability-method.md) | Chuỗi Evidence → Finding → Decision → BA/FR/NFR → Test; chuẩn hóa trạng thái quyết định; chưa có quyết định khảo sát thực tế |
 | 18 | [QA-BA-04 — Rà soát phương pháp bằng chứng và truy vết quyết định](docs/18-evidence-decision-traceability-audit.md) | Kiểm tra 153 OPEN, 22 RSH-OPEN, 87 test dự kiến và trạng thái quyết định; chưa phải xác nhận nghiệp vụ |
 | 19 | [QA-BA-05 — Rà soát công thức giá vốn, phân bổ chi phí và lãi góp](docs/19-costing-and-contribution-formula-audit.md) | Rà soát logic đơn giá lao động, vật tư, chi phí chung, chi phí hậu mãi, VAT và điểm hòa vốn; chưa có dữ liệu pilot/kế toán duyệt |
+| 20 | [QA-BA-06 — Kiểm toán truy vết toàn bộ bộ tài liệu BA](docs/20-full-ba-traceability-audit.md) | Kiểm tra 99 BR, 21 EXC, 42 DOC, 28 APR, 13 SoD, 62 FR, 25 NFR và 87 test dự kiến; đã sửa trạng thái 5 FR, còn finding truy vết chi tiết |
 | BA-10 | Mô hình dữ liệu và thiết kế kỹ thuật | Chưa bắt đầu; chỉ thực hiện sau khi rà soát các tài liệu nghiệp vụ |
 
 ## Sổ quyết định và kế hoạch xác nhận
@@ -56,6 +57,8 @@ ServiceFlow là hệ thống quản lý hoạt động cung cấp dịch vụ k�
 [QA-BA-04 — Rà soát phương pháp bằng chứng và truy vết quyết định](docs/18-evidence-decision-traceability-audit.md) ghi nhận 153/153 mã OPEN được phân tuyến trong GOV-02, 22 RSH-OPEN theo dõi riêng và 87 test case dự kiến chưa chạy. Điểm không thống nhất trạng thái GOV-01 đã được sửa ở cấp tài liệu.
 
 [QA-BA-05 — Rà soát công thức giá vốn, phân bổ chi phí và lãi góp](docs/19-costing-and-contribution-formula-audit.md) ghi nhận các điểm cần làm rõ về đơn giá lao động, mẫu số công suất, giờ-người, định giá vật tư, phân bổ chuyến dùng chung, chi phí hậu mãi và cơ sở VAT. GOV-03 và RSH-01 đã được cập nhật ở mức phương pháp; chưa có dữ liệu pilot và chưa có xác nhận kế toán/HR của doanh nghiệp.
+
+[QA-BA-06 — Kiểm toán truy vết toàn bộ bộ tài liệu BA](docs/20-full-ba-traceability-audit.md) kiểm tra tính duy nhất của mã, liên kết BP/BR/EXC/DOC/APR/SoD/FR/NFR và test case. Đã sửa tham chiếu DEC-011 không tồn tại và hạ trạng thái 5 FR chưa đủ bằng chứng; còn 11 BR, 9 APR và 13 SoD cần truy vết chi tiết hơn. Kết luận: chưa đủ điều kiện baseline để bắt đầu BA-10; không có kiểm thử ứng dụng thực tế.
 
 ## Nguyên tắc phát triển
 
