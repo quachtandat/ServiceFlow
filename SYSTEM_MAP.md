@@ -1,6 +1,6 @@
 # SYSTEM_MAP — Bản đồ tài liệu và hệ thống ServiceFlow
 
-- Phiên bản: 1.4
+- Phiên bản: 1.5
 - Cập nhật: 25/12/2026
 - Trạng thái repository: Đang xây dựng bộ tài liệu nghiệp vụ; chưa có source code ứng dụng.
 
@@ -27,6 +27,7 @@ Khi source code được tạo, phải cập nhật bản đồ này cùng mỗi
 | Rà soát tính nhất quán BA | `docs/10-document-consistency-audit.md` | Kiểm tra mã định danh, truy vết, trạng thái xác nhận và điều kiện trước BA-10 |
 | Open Decisions Register | `docs/open-decisions-register.md` | Tập trung 153 mục OPEN từ BA-01 đến BA-09, theo dõi quyết định, người xác nhận, phạm vi và tài liệu cần cập nhật |
 | Decision Workshop Plan | `docs/decision-workshop-plan.md` | Phân tuyến 153 quyết định thành 8 phiên xác nhận, bằng chứng cần thu thập, mẫu biên bản và cổng trước BA-10 |
+| GOV-02 — Discovery Kit | `docs/11-as-is-to-be-discovery-kit.md` | Bộ câu hỏi 8 workshop, process walk-through AS-IS, mẫu TO-BE, Evidence Register, Decision Log và ma trận truy vết 153 mã OPEN đến QID; 22 RSH-OPEN theo dõi riêng |
 | Nghiên cứu ngành và thị trường | `docs/research/01-vietnam-field-service-market-and-operating-model.md` | Bằng chứng công khai về mô hình vận hành, tuyển dụng/lương đăng tuyển, benchmark FSM, kho vật tư, dòng tiền, giá vốn/chi phí Work Order, định giá/báo giá, điều phối/SLA, tài sản khách hàng/chất lượng dịch vụ, KPI/tích hợp/an toàn thông tin, đối tác/hoa hồng/nhà thầu phụ, benchmark thị trường/giá dịch vụ, mô hình cạnh tranh và căn cứ pháp lý-kế toán; phân biệt quan sát với đề xuất và khoảng trống |
 | Bản đồ hệ thống | `SYSTEM_MAP.md` | Bắt đầu mọi công việc sửa chức năng hoặc cập nhật kiến trúc |
 
