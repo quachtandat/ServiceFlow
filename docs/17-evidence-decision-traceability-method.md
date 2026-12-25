@@ -200,19 +200,16 @@ Không được bỏ qua D4. Nhóm BA không tự chuyển một mục sang DECI
 
 ## 7. Chuẩn hóa trạng thái giữa các tài liệu
 
-Đối chiếu hiện trạng:
-- Open Decisions Register dùng OPEN, ASSIGNED, IN_REVIEW, DECIDED, DEFERRED, REJECTED, SUPERSEDED.
-- GOV-01 mẫu quyết định đang dùng OPEN / IN REVIEW / CONFIRMED / DEFERRED / REJECTED.
-- Đây là khác biệt thuật ngữ cần xử lý để tránh báo cáo trạng thái không nhất quán.
+Đối chiếu ban đầu phát hiện GOV-01 dùng CONFIRMED trong khi Open Decisions Register dùng DECIDED. Để loại bỏ khác biệt thuật ngữ trong bộ tài liệu, GOV-01 đã được cập nhật theo cùng bộ trạng thái chuẩn của Open Decisions Register.
 
-Quy ước thống nhất đề xuất cho repository:
-- Dùng bộ trạng thái chuẩn của Open Decisions Register: OPEN, ASSIGNED, IN_REVIEW, DECIDED, DEFERRED, REJECTED, SUPERSEDED.
-- DECIDED là trạng thái của mục quyết định đã được người có thẩm quyền xác nhận; không dùng CONFIRMED làm trạng thái song song.
-- “CONFIRMED” chỉ được dùng như mô tả mức xác nhận của một quy tắc/yêu cầu trong tài liệu BA, hoặc một cờ chất lượng riêng nếu có định nghĩa rõ; không thay thế trạng thái quản lý OPEN.
+Quy ước trạng thái hiện hành trong repository:
+- OPEN, ASSIGNED, IN_REVIEW, DECIDED, DEFERRED, REJECTED, SUPERSEDED.
+- DECIDED là trạng thái của mục quyết định đã được người có thẩm quyền xác nhận và có bằng chứng phù hợp.
+- CONFIRMED có thể tiếp tục được dùng làm mức xác nhận của một quy tắc/yêu cầu trong tài liệu BA, nhưng không phải trạng thái quản lý OPEN.
 - ACCEPTED trong Finding Register chỉ là nhóm phân tích chấp nhận phát hiện; không đồng nghĩa DECIDED.
 - Chuyển trạng thái phải có lịch sử, người thực hiện, thời điểm, lý do và Evidence ID.
 
-Đây là đề xuất chuẩn hóa tài liệu dự án, chưa phải quyết định chính sách của doanh nghiệp. Trước khi ban hành chính thức, người quản trị BA/đại diện doanh nghiệp cần duyệt quy ước.
+Việc chuẩn hóa này chỉ đồng bộ thuật ngữ quản trị tài liệu của dự án. Nó không thay thế quyết định nghiệp vụ hoặc chính sách của doanh nghiệp; doanh nghiệp vẫn phải phê duyệt nội dung và người có thẩm quyền khi sử dụng chính thức.
 
 ## 8. Ma trận truy vết tác động
 
