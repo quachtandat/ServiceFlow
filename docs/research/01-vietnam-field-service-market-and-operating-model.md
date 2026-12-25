@@ -168,9 +168,10 @@ Bổ sung các điều luật liên quan đến thiết kế bảng lương:
 - Điều 96: hình thức trả lương theo thời gian, sản phẩm hoặc khoán do hai bên thỏa thuận.
 - Điều 97: kỳ hạn trả lương khác nhau theo hình thức hưởng lương; lương tháng trả một tháng một lần hoặc nửa tháng một lần; lương sản phẩm/khoán theo thỏa thuận.
 - Điều 103: chế độ nâng lương, nâng bậc, phụ cấp, trợ cấp và chế độ khuyến khích được thỏa thuận trong hợp đồng lao động, thỏa ước lao động tập thể hoặc quy định của người sử dụng lao động.
+- Điều 102: khấu trừ tiền lương chỉ được thực hiện trong trường hợp luật quy định về bồi thường thiệt hại do làm hư hỏng dụng cụ, thiết bị, tài sản; người lao động phải được biết lý do và mức khấu trừ hằng tháng không vượt quá 30% tiền lương thực trả sau các khoản bảo hiểm bắt buộc và thuế theo điều luật.
 - Điều 104: thưởng căn cứ vào kết quả sản xuất, kinh doanh và mức độ hoàn thành công việc; quy chế thưởng do người sử dụng lao động quyết định và công bố công khai theo điều luật.
 
-Khi triển khai bảng công/lương, cần có dữ liệu gốc đủ để kế toán/nhân sự tính đúng: giờ làm bình thường, giờ làm thêm theo ngày loại, giờ ban đêm, ngày nghỉ/lễ, ca, thời gian nghỉ và căn cứ phê duyệt. Không tự áp một hệ số lương duy nhất cho mọi loại giờ. Cần chuyên gia nhân sự/kế toán/pháp chế rà soát quy định hiện hành và các văn bản hướng dẫn trước khi cấu hình công thức.
+Khi triển khai bảng công/lương, cần có dữ liệu gốc đủ để kế toán/nhân sự tính đúng: giờ làm bình thường, giờ làm thêm theo ngày loại, giờ ban đêm, ngày nghỉ/lễ, ca, thời gian nghỉ và căn cứ phê duyệt. Không tự áp một hệ số lương duy nhất cho mọi loại giờ. Không thiết kế tính năng tự động trừ lương khi thiếu tiền mặt, vật tư hoặc công cụ chỉ dựa trên chênh lệch; phải xác minh căn cứ, trách nhiệm và điều kiện pháp luật, ghi nhận lý do và kiểm soát giới hạn khấu trừ. Cần chuyên gia nhân sự/kế toán/pháp chế rà soát quy định hiện hành và các văn bản hướng dẫn trước khi cấu hình công thức.
 
 ## 7. Đối chiếu với các quyết định ServiceFlow đã chốt
 
@@ -234,3 +235,4 @@ Các vòng nghiên cứu tiếp theo cần ưu tiên:
 |---|---|---|
 | 0.1 | 25/12/2026 | Tạo bản nghiên cứu bước đầu về mô hình vận hành, ví dụ tuyển dụng, benchmark FSM, kho vật tư và căn cứ lao động |
 | 0.2 | 25/12/2026 | Bổ sung dữ liệu lương JobOKO 2026–2027, phương pháp và giới hạn đại diện; bổ sung hình thức trả lương, kỳ hạn, bảng kê và quy định thưởng/phụ cấp |
+| 0.3 | 25/12/2026 | Bổ sung Điều 102 về giới hạn khấu trừ tiền lương và nguyên tắc không tự động khấu trừ chênh lệch tiền/vật tư |
