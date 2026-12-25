@@ -1,7 +1,7 @@
 # GOV-02 — Bộ công cụ khảo sát AS-IS/TO-BE và xác nhận nghiệp vụ
 
 - Mã tài liệu: GOV-02
-- Phiên bản: 0.1
+- Phiên bản: 0.2
 - Ngày lập: 25/12/2026
 - Trạng thái: Bộ công cụ chuẩn bị phỏng vấn; chưa phải kết quả khảo sát hoặc quyết định đã được doanh nghiệp xác nhận
 - Phạm vi: 153 mã OPEN từ BA-01 đến BA-09; 22 câu hỏi bổ sung RSH-OPEN được theo dõi riêng
@@ -460,3 +460,4 @@ Không dùng trạng thái DECIDED nếu chỉ mới có đề xuất, lời nó
 | Phiên bản | Ngày | Nội dung |
 |---|---|---|
 | 0.1 | 25/12/2026 | Tạo bộ câu hỏi, biểu mẫu AS-IS/TO-BE, Evidence Register và ma trận truy vết 153 mục OPEN |
+| 0.2 | 25/12/2026 | Hiệu chỉnh ánh xạ từng mã OPEN theo nội dung quyết định, không chỉ phân bổ tuần tự theo mã |
