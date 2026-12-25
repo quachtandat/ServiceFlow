@@ -26,6 +26,7 @@ ServiceFlow là hệ thống quản lý hoạt động cung cấp dịch vụ k�
 | 12 | [GOV-03 — Kế hoạch khảo sát thực địa và Pilot Validation](docs/12-field-pilot-validation-plan.md) | Kế hoạch đo dữ liệu WO, thời gian, vật tư, giá vốn, lãi góp, chất lượng và cổng đánh giá; chưa có pilot thực tế |
 | 13 | [QA-BA-02 — Rà soát mức sẵn sàng pilot](docs/13-pilot-readiness-audit.md) | Rà soát cấu trúc GOV-03, tính nhất quán, blocker và điều kiện trước pilot; chưa phải kết quả pilot |
 | 14 | [GOV-04 — Bộ biểu mẫu ghi nhận dữ liệu vận hành và tài chính](docs/14-operational-and-financial-data-capture-forms.md) | Biểu mẫu thu thập WO, thời gian, vật tư, thu tiền, bàn giao tiền, ngân hàng, tạm ứng, mua hàng, công nợ, giá vốn và bằng chứng; chưa được doanh nghiệp ban hành |
+| 15 | [QA-BA-03 — Rà soát bộ biểu mẫu GOV-04](docs/15-data-capture-forms-audit.md) | Rà soát cấu trúc, nhóm biểu mẫu, nguyên tắc kiểm soát và điều kiện sử dụng; chưa có kiểm thử người dùng hoặc dữ liệu thực tế |
 | BA-10 | Mô hình dữ liệu và thiết kế kỹ thuật | Chưa bắt đầu; chỉ thực hiện sau khi rà soát các tài liệu nghiệp vụ |
 
 ## Sổ quyết định và kế hoạch xác nhận
@@ -41,6 +42,8 @@ ServiceFlow là hệ thống quản lý hoạt động cung cấp dịch vụ k�
 [QA-BA-02 — Rà soát mức sẵn sàng pilot](docs/13-pilot-readiness-audit.md) xác nhận GOV-03 đủ cấu trúc để chuẩn bị, nhưng chưa đủ điều kiện triển khai thực tế do chưa có phạm vi/phê duyệt, dữ liệu, phương pháp costing và tiêu chí pilot được duyệt. AUD-010 vẫn là blocker trước BA-10.
 
 [GOV-04 — Bộ biểu mẫu ghi nhận dữ liệu vận hành và tài chính](docs/14-operational-and-financial-data-capture-forms.md) cung cấp Evidence Register, hồ sơ WO, version báo giá, nhật ký thời gian, vòng đời vật tư, khoản phải thu/thu tiền, bàn giao tiền mặt, đối soát ngân hàng, tạm ứng, mua hàng, công nợ NCC, costing, bảo hành, sai lệch và correction log. Đây là mẫu khảo sát đề xuất, không thay thế chứng từ hoặc quy trình nội bộ và chưa được doanh nghiệp phê duyệt.
+
+[QA-BA-03 — Rà soát bộ biểu mẫu GOV-04](docs/15-data-capture-forms-audit.md) xác nhận tài liệu đủ cấu trúc ở mức chuẩn bị khảo sát; chưa được doanh nghiệp phê duyệt, chưa thử với người dùng và chưa có dữ liệu thực tế để kiểm chứng.
 
 ## Nguyên tắc phát triển
 
