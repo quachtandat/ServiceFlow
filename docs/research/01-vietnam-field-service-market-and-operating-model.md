@@ -1,7 +1,7 @@
 # Nghiên cứu thị trường và mô hình vận hành dịch vụ kỹ thuật tại Việt Nam
 
 - Mã tài liệu: RSH-01
-- Phiên bản: 0.9
+- Phiên bản: 1.0
 - Ngày nghiên cứu: 25/12/2026
 - Trạng thái: Nghiên cứu bước đầu; chưa phải kết luận đại diện toàn ngành
 - Phạm vi: Dịch vụ kỹ thuật hiện trường, bảo trì nội bộ, bảo trì hệ thống/công trình; ưu tiên mô hình doanh nghiệp trực tiếp quản lý kỹ thuật viên
@@ -1475,7 +1475,200 @@ Các dữ liệu vị trí nhạy cảm của nhân viên cần giới hạn m�
 
 Các câu hỏi này cần workshop với vận hành, điều phối, trưởng đội, nhân sự và phụ trách an toàn; không tự chốt ngưỡng SLA, tỷ lệ năng suất hoặc quy tắc định vị.
 
-## 16. Danh mục nguồn đã sử dụng
+## 16. Nghiên cứu chuyên sâu: quản lý tài sản khách hàng, lịch sử dịch vụ và chất lượng
+
+### 16.1. Vì sao phải quản lý tài sản/thiết bị riêng
+
+Khách hàng, địa điểm và thiết bị là ba đối tượng khác nhau:
+- Một khách hàng có thể có nhiều người liên hệ, địa điểm và hợp đồng.
+- Một địa điểm có thể chứa nhiều thiết bị, khu vực hoặc hệ thống con.
+- Một thiết bị có thể phát sinh nhiều lần kiểm tra, sửa chữa, bảo trì, thay thế linh kiện và bảo hành.
+- Một hợp đồng có thể bao phủ nhiều địa điểm/thiết bị và có phạm vi dịch vụ khác nhau.
+
+Nếu chỉ lưu tên khách hàng và nội dung Work Order dạng văn bản, doanh nghiệp khó xác định thiết bị nào thường hỏng, lần trước đã thay gì, còn bảo hành không, lần tiếp theo cần chuẩn bị vật tư nào.
+
+### 16.2. Benchmark từ phần mềm FSM/ERP
+
+**Microsoft Dynamics 365 Field Service:**
+- Customer asset gắn với khách hàng và địa điểm vật lý.
+- Asset có thể lưu mã nhận dạng, vị trí, thông tin thiết bị, ngày lắp đặt, thời hạn bảo hành và lịch sử dịch vụ.
+- Functional location cho phép mô hình hóa địa điểm nhiều cấp như khuôn viên → tòa nhà → tầng → phòng → thiết bị.
+- Lịch sử dịch vụ được xây dựng từ Work Order/incident liên quan đến tài sản; có thể dùng để xem sửa chữa, kiểm tra, thử nghiệm và vấn đề đã gặp.
+- Đây là benchmark dữ liệu phù hợp cho doanh nghiệp bảo trì nhiều thiết bị tại nhiều địa điểm.
+
+**Odoo Maintenance:**
+- Phân biệt bảo trì phòng ngừa (preventive) và bảo trì khắc phục (corrective).
+- Maintenance request được tạo để lập lịch và theo dõi quá trình bảo trì thiết bị/work center.
+- Mô hình này gợi ý ServiceFlow cần phân biệt lịch bảo trì định kỳ với yêu cầu xử lý sự cố, dù cả hai có thể tạo Work Order thực thi.
+
+### 16.3. Danh mục tài sản khách hàng
+
+Các trường dữ liệu nên xem xét:
+- Asset ID nội bộ và mã thiết bị của khách.
+- Khách hàng sở hữu/sử dụng và người liên hệ.
+- Địa điểm, khu vực, tầng/phòng, vị trí lắp đặt.
+- Loại thiết bị, hãng, model, serial number.
+- Ngày mua, ngày lắp đặt, ngày đưa vào sử dụng nếu biết.
+- Nhà cung cấp/lắp đặt ban đầu nếu có.
+- Thông số kỹ thuật cần cho công việc.
+- Trạng thái hoạt động, ngừng sử dụng, thanh lý hoặc không còn phục vụ.
+- Thời hạn và điều kiện bảo hành; bên chịu trách nhiệm bảo hành.
+- Tài liệu hướng dẫn, sơ đồ, ảnh, biên bản lắp đặt và chứng từ liên quan.
+- Lịch sử Work Order, lỗi, kiểm tra, linh kiện thay, khuyến nghị và xác nhận khách.
+
+Không bắt buộc khách phải cung cấp mọi trường khi tiếp nhận lần đầu. Phải phân biệt dữ liệu đã xác minh, dữ liệu do khách khai báo và dữ liệu chưa biết.
+
+### 16.4. Lịch sử thiết bị và vòng đời dịch vụ
+
+Lịch sử cần giữ theo thời gian:
+1. Tiếp nhận/lắp đặt ban đầu.
+2. Kiểm tra hiện trạng và thông số nền.
+3. Bảo trì định kỳ.
+4. Sự cố và chẩn đoán.
+5. Báo giá, chấp thuận và sửa chữa.
+6. Thay thế linh kiện/vật tư.
+7. Kiểm tra sau sửa, chạy thử và nghiệm thu.
+8. Bảo hành, khiếu nại và làm lại.
+9. Khuyến nghị thay thế/nâng cấp.
+10. Ngừng sử dụng/thanh lý/chuyển địa điểm.
+
+Không ghi đè kết quả kiểm tra cũ. Một Work Order mới phải bổ sung một sự kiện lịch sử; thay đổi serial, vị trí, trạng thái hoặc chủ sở hữu cần có lịch sử hiệu lực.
+
+### 16.5. Bảo trì phòng ngừa và bảo trì khắc phục
+
+**Preventive Maintenance:**
+- Lịch theo thời gian (tháng/quý/năm) hoặc theo chu kỳ sử dụng nếu có dữ liệu đo.
+- Tạo danh sách hạng mục/checklist theo loại thiết bị.
+- Chuẩn bị kỹ thuật viên, vật tư, công cụ và khung giờ.
+- Ghi nhận kết quả kiểm tra, thông số, bất thường và khuyến nghị.
+- Lập lịch tiếp theo hoặc tạo Work Order khắc phục nếu phát hiện lỗi.
+
+**Corrective Maintenance:**
+- Bắt đầu từ sự cố/yêu cầu khách.
+- Phân loại triệu chứng, mức độ ảnh hưởng và nguy cơ.
+- Chẩn đoán nguyên nhân, phương án, vật tư và báo giá.
+- Thực hiện, kiểm tra sau sửa, nghiệm thu và cập nhật lịch sử.
+
+Hai luồng có thể dùng chung Work Order để thực thi nhưng khác nguồn phát sinh, ưu tiên, quy tắc SLA, checklist và cách tính chi phí.
+
+### 16.6. Kiểm soát chất lượng và nghiệm thu
+
+Checklist chất lượng cần được thiết kế theo loại dịch vụ/thiết bị, không dùng một checklist chung cho mọi công việc. Mỗi hạng mục có thể gồm:
+- Nội dung cần kiểm tra.
+- Kết quả đạt/không đạt/không áp dụng.
+- Giá trị đo và đơn vị (nếu có).
+- Ảnh trước/sau.
+- Ghi chú bất thường.
+- Người thực hiện và người xác nhận.
+- Thời điểm ghi nhận.
+- Yêu cầu xử lý nếu không đạt.
+
+Điều kiện hoàn thành kỹ thuật không đồng nghĩa khách đã nghiệm thu. Cần tách:
+- Kỹ thuật viên báo hoàn thành.
+- Trưởng đội/giám sát rà soát chất lượng.
+- Khách hàng xác nhận nghiệm thu hoặc ghi nhận ý kiến.
+- Kế toán đối soát chi phí/doanh thu và hồ sơ tài chính.
+- Quản lý đóng Work Order theo quyền.
+
+Nếu khách không ký trực tiếp, phải xác định kênh xác nhận thay thế hợp lệ và lưu bằng chứng; không tự coi im lặng là đồng ý nếu chưa có căn cứ thỏa thuận/pháp lý.
+
+### 16.7. First-time fix và chất lượng dịch vụ
+
+First-time fix (FTF) là chỉ số vận hành thường dùng để theo dõi khả năng xử lý sự cố trong lần đến đầu tiên. Tuy nhiên, cần định nghĩa thống nhất:
+- Mẫu số là Work Order sự cố đủ điều kiện nào?
+- “Hoàn thành lần đầu” tính theo lần đến hiện trường hay lần thực hiện?
+- Có loại trừ trường hợp cần linh kiện đặt hàng, khách đổi yêu cầu, lỗi mới phát sinh hoặc sự cố không liên quan không?
+- Khoảng thời gian theo dõi để xác định quay lại?
+- Có tính Work Order bảo hành/làm lại vào mẫu số hoặc tử số không?
+
+Không dùng FTF đơn lẻ để kết luận kỹ thuật viên tốt/kém. Phải xem độ phức tạp, tuổi thiết bị, phụ tùng sẵn có, chất lượng thông tin tiếp nhận và quyết định của khách.
+
+Chỉ số chất lượng có thể gồm:
+- Tỷ lệ nghiệm thu ngay lần đầu.
+- Tỷ lệ quay lại cùng lỗi trong khoảng theo dõi.
+- Tỷ lệ bảo hành/làm lại.
+- Tỷ lệ checklist đầy đủ.
+- Tỷ lệ khiếu nại theo nhóm nguyên nhân.
+- Thời gian xử lý khiếu nại.
+- Mức hài lòng khách hàng theo mẫu khảo sát có phương pháp rõ ràng.
+
+### 16.8. Khiếu nại và khắc phục dịch vụ không đúng cam kết
+
+Điều 36 Luật Bảo vệ quyền lợi người tiêu dùng 19/2023/QH15 quy định khi dịch vụ không đúng nội dung đã cam kết, doanh nghiệp phải thỏa thuận biện pháp khắc phục như cung cấp lại dịch vụ, tiếp tục không thu tiền/giảm giá phần đã cung cấp, chấm dứt và hoàn tiền hoặc biện pháp khác; doanh nghiệp chịu chi phí khắc phục theo điều luật.
+
+Hệ thống cần giữ:
+- Nội dung khách phản ánh và thời điểm tiếp nhận.
+- Hợp đồng/báo giá/phạm vi cam kết liên quan.
+- Bằng chứng thực hiện, ảnh, checklist, trao đổi.
+- Phân loại mức độ và ảnh hưởng.
+- Nguyên nhân đã xác minh/chưa xác minh.
+- Phương án khắc phục, người duyệt và khách chấp thuận.
+- Chi phí khắc phục, giảm giá/hoàn tiền và chứng từ.
+- Kết quả, xác nhận khách và lý do đóng.
+
+Không mặc định mọi khiếu nại đều là lỗi nhân viên hoặc lỗi doanh nghiệp; cần quy trình xác minh khách quan và cho các bên liên quan giải trình.
+
+### 16.9. Bảo vệ dữ liệu cá nhân trong CRM và dịch vụ hiện trường
+
+Luật Bảo vệ dữ liệu cá nhân 91/2025/QH15 có hiệu lực 01/01/2026. ServiceFlow có thể xử lý dữ liệu cá nhân của khách hàng, người liên hệ, nhân viên và người đại diện, bao gồm số điện thoại, địa chỉ, lịch sử liên hệ, hình ảnh hiện trường và dữ liệu vị trí nếu triển khai.
+
+Các nguyên tắc thiết kế cần rà soát với chuyên gia pháp lý/bảo vệ dữ liệu:
+- Xác định mục đích và cơ sở xử lý cho từng nhóm dữ liệu.
+- Chỉ thu thập trường cần thiết cho tiếp nhận, cung cấp dịch vụ, bảo hành và nghĩa vụ pháp luật.
+- Thông báo rõ cho chủ thể dữ liệu theo quy định.
+- Quản lý quyền truy cập theo vai trò và phạm vi công việc.
+- Hạn chế ảnh hiện trường có người, giấy tờ, tài sản cá nhân hoặc thông tin không liên quan.
+- Có thời hạn lưu và quy trình xử lý yêu cầu truy cập/chỉnh sửa/xóa khi pháp luật cho phép.
+- Ghi nhật ký truy cập, xuất dữ liệu và thay đổi hồ sơ.
+- Quản lý nhà cung cấp/cloud và việc chia sẻ dữ liệu.
+- Tách dữ liệu cần lưu vì nghĩa vụ pháp lý/hợp đồng khỏi dữ liệu có thể xóa theo yêu cầu hợp lệ.
+
+Không kết luận rằng chỉ cần khách bấm “đồng ý” là mọi hoạt động xử lý dữ liệu đều hợp pháp. Cơ sở xử lý, thông báo, đồng ý, ngoại lệ, lưu trữ và quyền chủ thể phải được phân tích theo từng mục đích và quy định hiện hành.
+
+### 16.10. Dữ liệu và chức năng đề xuất
+
+Các đối tượng nghiệp vụ:
+- Customer Asset: thiết bị/tài sản của khách.
+- Functional Location: cấu trúc vị trí nhiều cấp.
+- Asset Ownership/Usage: chủ sở hữu, đơn vị sử dụng và hiệu lực.
+- Asset Warranty: thời hạn, điều kiện, bên chịu trách nhiệm.
+- Asset Service Event: lịch sử kiểm tra, sửa chữa, thay thế và khuyến nghị.
+- Preventive Maintenance Plan: chu kỳ, checklist, ngày đến hạn.
+- Maintenance Schedule: lịch dự kiến và trạng thái thực hiện.
+- Inspection Template/Result: checklist và kết quả.
+- Quality Review: người rà soát, tiêu chí, lỗi phát hiện.
+- Customer Acceptance: phương thức, người xác nhận, thời điểm và bằng chứng.
+- Complaint/Corrective Action: khiếu nại, nguyên nhân, hành động và kết quả.
+- Data Processing Record: mục đích, loại dữ liệu, cơ sở xử lý, thời hạn lưu, người phụ trách và bên nhận dữ liệu.
+
+Đây là danh sách khái niệm nghiệp vụ, chưa phải ERD hay schema database.
+
+### 16.11. Các quyết định cần doanh nghiệp xác nhận
+
+1. Doanh nghiệp quản lý thiết bị khách hàng đến mức nào: chỉ tên/model hay hồ sơ vòng đời đầy đủ?
+2. Ai chịu trách nhiệm tạo và xác minh Asset ID/serial?
+3. Một thiết bị có thể chuyển địa điểm/chủ sở hữu; ai được cập nhật?
+4. Có lưu sơ đồ nhiều cấp tòa nhà/tầng/phòng/khu vực không?
+5. Những trường kỹ thuật nào bắt buộc theo loại thiết bị?
+6. Có quản lý thời hạn bảo hành của thiết bị và bảo hành công việc riêng không?
+7. Chu kỳ bảo trì theo lịch hay theo số giờ vận hành/chỉ số đo?
+8. Ai tạo, duyệt và thay đổi kế hoạch bảo trì?
+9. Checklist kỹ thuật nào áp dụng cho từng nhóm thiết bị?
+10. Thông số nào phải đo/lưu và ngưỡng đạt do ai phê duyệt?
+11. Ai rà soát chất lượng trước khi gửi khách nghiệm thu?
+12. Kênh nghiệm thu điện tử/chữ ký/ảnh nào được doanh nghiệp công nhận?
+13. Định nghĩa FTF, thời gian theo dõi quay lại và cách loại trừ?
+14. Thời hạn và điều kiện tiếp nhận khiếu nại?
+15. Cấp quản lý nào duyệt sửa chữa miễn phí, giảm giá hoặc hoàn tiền?
+16. Cách phân loại lỗi kỹ thuật, lỗi vật tư, lỗi quy trình, khách sử dụng sai và nguyên nhân chưa rõ?
+17. Nhóm dữ liệu cá nhân nào thực sự cần thu thập trong CRM/ứng dụng kỹ thuật viên?
+18. Cơ sở xử lý, thông báo, quyền truy cập/chỉnh sửa/xóa và thời hạn lưu dữ liệu?
+19. Có dùng ảnh/vị trí thiết bị/nhân viên không; mục đích, quyền truy cập và thời gian lưu?
+20. Nhà cung cấp cloud, bản đồ, nhắn tin và dịch vụ bên ngoài nào sẽ được nhận/xử lý dữ liệu?
+
+Các câu hỏi này cần được xác nhận với vận hành, kỹ thuật, chăm sóc khách hàng và người phụ trách bảo vệ dữ liệu. Không tự tạo thời hạn bảo hành, SLA khiếu nại hoặc retention period.
+
+## 17. Danh mục nguồn đã sử dụng
 
 1. Đồng Hồ Hải Triều — Tuyển dụng kỹ thuật viên điện/điện lạnh nội bộ: https://tuyendung.donghohaitrieu.com/ky-thuat-vien-dien-dien-lanh
 2. TopCV — Black Pearl, kỹ thuật điện nước Hải Phòng: https://www.topcv.vn/viec-lam/nhan-vien-ky-thuat-dien-nuoc/2235897.html
@@ -1536,7 +1729,16 @@ Các câu hỏi này cần workshop với vận hành, điều phối, trưởng
 53. ServiceNow — Optimizing scheduling and dispatching operations: https://www.servicenow.com/docs/r/field-service-management/optimizing-scheduling-and-dispatching-operations.html
 54. Quốc hội — Luật An toàn, vệ sinh lao động số 84/2015/QH13: https://vanban.chinhphu.vn/?pageid=27160&docid=180606
 
-## 17. Nhật ký thay đổi
+55. Microsoft Learn — Manage service assets business process: https://learn.microsoft.com/en-us/dynamics365/guidance/business-processes/service-to-cash-manage-service-assets
+56. Microsoft Learn — Functional locations in Field Service: https://learn.microsoft.com/en-us/dynamics365/field-service/functional-locations
+57. Microsoft Learn — Build a service history for assets: https://learn.microsoft.com/en-us/dynamics365/field-service/service-history
+58. Odoo — Maintenance requests, preventive and corrective maintenance: https://www.odoo.com/documentation/master/applications/inventory_and_mrp/maintenance/maintenance_requests.html
+59. Công báo Chính phủ — Luật Bảo vệ dữ liệu cá nhân 91/2025/QH15, hiệu lực 01/01/2026: https://congbao.chinhphu.vn/van-ban/luat-so-91-2025-qh15-45578/57730.htm
+60. Bộ Công an — Luật Bảo vệ dữ liệu cá nhân, thông tin hiệu lực và quyền dữ liệu cơ bản: https://bocongan.gov.vn/chinh-sach-phap-luat/co-so-du-lieu-van-ban/luat-bao-ve-du-lieu-ca-nhan-1753688803
+61. Chính phủ — Luật Bảo vệ dữ liệu cá nhân 91/2025/QH15: https://chinhphu.vn/?docid=214590&pageid=27160&typegroupid=3
+62. Chính phủ — Luật Bảo vệ quyền lợi người tiêu dùng 19/2023/QH15, bản Công báo: https://datafiles.chinhphu.vn/cpp/files/vbpq/2023/7/luat19_2023.pdf
+
+## 18. Nhật ký thay đổi
 
 | Phiên bản | Ngày | Nội dung |
 |---|---|---|
@@ -1549,3 +1751,4 @@ Các câu hỏi này cần workshop với vận hành, điều phối, trưởng
 | 0.7 | 25/12/2026 | Bổ sung giá vốn và lợi nhuận theo Work Order, chi phí nhân công/vật tư/chi phí chung, sai lệch dự toán-thực tế, làm lại/bảo hành và yêu cầu dữ liệu quản trị |
 | 0.8 | 25/12/2026 | Bổ sung cơ chế định giá dịch vụ, bảng giá, báo giá, phí kiểm tra/di chuyển, phát sinh, giảm giá, hợp đồng định kỳ, benchmark FSM và quyết định cần doanh nghiệp xác nhận |
 | 0.9 | 25/12/2026 | Bổ sung lập lịch, điều phối, năng lực kỹ thuật viên, thời gian di chuyển, SLA, an toàn hiện trường, ngoại lệ và dữ liệu cần quản lý |
+| 1.0 | 25/12/2026 | Bổ sung quản lý tài sản khách hàng, lịch sử thiết bị, bảo trì phòng ngừa/khắc phục, nghiệm thu, chất lượng, khiếu nại và bảo vệ dữ liệu cá nhân |
