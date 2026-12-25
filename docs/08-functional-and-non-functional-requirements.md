@@ -70,12 +70,12 @@ Yêu cầu PROPOSED/PENDING không được biến thành validation hoặc hàn
 |---|---|---|---|---|---|
 | FR-009 | Hệ thống cho phép lập phiếu khảo sát và biên bản hiện trạng. | MUST | PROPOSED | BP-02, DOC-007 | Phiếu liên kết yêu cầu, địa điểm, người khảo sát, nội dung và bằng chứng. |
 | FR-010 | Hệ thống hỗ trợ lập báo giá theo hạng mục, số lượng, đơn giá, điều khoản và tổng giá trị. | MUST | PROPOSED | BR-010 đến BR-019, DOC-008 | Báo giá có mã, version, người lập và trạng thái; không phát hành khi thiếu dữ liệu bắt buộc theo policy. |
-| FR-011 | Hệ thống quản lý nhiều phiên bản báo giá và giữ nguyên phiên bản đã gửi/chấp thuận. | MUST | CONFIRMED | DEC-011, BR-013 đến BR-019 | Mỗi version truy xuất được; xác nhận khách gắn đúng version; version mới không ghi đè version cũ. |
+| FR-011 | Hệ thống quản lý nhiều phiên bản báo giá và giữ nguyên phiên bản đã gửi/chấp thuận. | MUST | PROPOSED | BR-013 đến BR-019 | Mỗi version truy xuất được; xác nhận khách gắn đúng version; version mới không ghi đè version cũ. |
 | FR-012 | Hệ thống hỗ trợ luồng kiểm tra và phê duyệt báo giá theo Approval Matrix. | MUST | PROPOSED | BA-07, APR-002, APR-003 | Chỉ người có quyền duyệt mới được phê duyệt; lưu quyết định, thời điểm, lý do và version. |
 | FR-013 | Hệ thống lưu bằng chứng khách chấp thuận hoặc từ chối báo giá. | MUST | PROPOSED | BR-015, DOC-009 | Bằng chứng gắn với người xác nhận, thời điểm, nội dung và version được xác nhận. |
 | FR-014 | Hệ thống quản lý hợp đồng, phụ lục và liên kết với báo giá/Work Order. | SHOULD | PENDING | BR-015, BR-020, DOC-010 | Truy xuất được các phiên bản và quan hệ; chỉ người được ủy quyền mới phát hành/ký theo policy. |
 | FR-015 | Hệ thống cho phép ghi nhận phí kiểm tra theo điều kiện đã thông báo và khách đồng ý. | MUST | CONFIRMED | DEC-001, BR-011, BR-012 | Không tạo khoản phải thu nếu thiếu căn cứ policy áp dụng, thông báo trước hoặc bằng chứng khách đồng ý. |
-| FR-016 | Hệ thống hỗ trợ lập báo giá bổ sung khi có phát sinh ngoài phạm vi. | MUST | CONFIRMED | DEC-011, EXC-009, DOC-027 | Phần phát sinh có version và chấp thuận nội bộ/khách trước khi chuyển trạng thái được phép thực hiện. |
+| FR-016 | Hệ thống hỗ trợ lập báo giá bổ sung khi có phát sinh ngoài phạm vi. | MUST | PROPOSED | EXC-009, DOC-027 | Phần phát sinh có version và chấp thuận nội bộ/khách trước khi chuyển trạng thái được phép thực hiện. |
 
 ### 3.3. WO — Work Order và điều phối
 
@@ -96,7 +96,7 @@ Yêu cầu PROPOSED/PENDING không được biến thành validation hoặc hàn
 |---|---|---|---|---|---|
 | FR-025 | Hệ thống quản lý hồ sơ nhân viên, đội, kỹ năng và trạng thái làm việc ở mức phục vụ vận hành. | SHOULD | PENDING | BA-01, BA-02 | Dữ liệu hiển thị theo quyền; danh mục và trường nhân sự phải được xác nhận. |
 | FR-026 | Hệ thống ghi nhận giờ công thực tế theo nhân viên và Work Order. | MUST | CONFIRMED | DEC-005, BR-040, DOC-015 | Có mốc thời gian và người xác nhận; phân biệt dữ liệu thực tế với định mức. |
-| FR-027 | Hệ thống lưu standard hours riêng với actual hours. | MUST | CONFIRMED | DEC-005, BR-041, BR-043 | Báo cáo không gộp hai loại dữ liệu; chênh lệch có thể kèm lý do. |
+| FR-027 | Hệ thống lưu standard hours riêng với actual hours. | MUST | PENDING | DEC-005, BR-041, BR-043 | Báo cáo không gộp hai loại dữ liệu; chênh lệch có thể kèm lý do. |
 | FR-028 | Hệ thống hỗ trợ ghi nhận lý do chênh lệch thời gian. | SHOULD | PROPOSED | BR-043, EXC-004, EXC-017 | Người dùng có thể chọn/ghi lý do; không tự kết luận nhân viên làm chậm hoặc vi phạm. |
 | FR-029 | Hệ thống hỗ trợ quy trình kiểm tra và xác nhận giờ công. | MUST | PROPOSED | BA-07, APR-015 | Có người ghi, người xác nhận và lịch sử điều chỉnh; role không đủ quyền không thể sửa dữ liệu đã xác nhận. |
 | FR-030 | Hệ thống hỗ trợ tập hợp chi phí nhân công theo thời gian thực tế và định mức đã được duyệt. | SHOULD | PENDING | DEC-004, BR-042, BR-048 | Báo cáo thể hiện phương pháp và dữ liệu đầu vào; không tự tính lương chính thức khi chưa có policy. |
@@ -120,10 +120,10 @@ Yêu cầu PROPOSED/PENDING không được biến thành validation hoặc hàn
 | Mã | Yêu cầu chức năng | Ưu tiên | Trạng thái | Nguồn | Điều kiện chấp nhận |
 |---|---|---|---|---|---|
 | FR-040 | Hệ thống ghi nhận khoản phải thu từ báo giá/hợp đồng/nghiệm thu đã được xác nhận. | MUST | PROPOSED | BR-050 đến BR-055, DOC-031 | Có căn cứ, mốc thanh toán, số đã thu và số còn phải thu. |
-| FR-041 | Hệ thống hỗ trợ thu trước một phần và thu sau nghiệm thu. | MUST | CONFIRMED | DEC-002, BR-050 đến BR-054 | Khoản thu trước và khoản phải thu sau nghiệm thu được theo dõi đúng bản chất; hỗ trợ nhiều lần thu. |
+| FR-041 | Hệ thống hỗ trợ thu trước một phần và thu sau nghiệm thu. | MUST | PENDING | DEC-002, BR-050 đến BR-054 | Khoản thu trước và khoản phải thu sau nghiệm thu được theo dõi đúng bản chất; hỗ trợ nhiều lần thu. |
 | FR-042 | Hệ thống theo dõi khoản khách trả trước độc lập với doanh thu. | MUST | CONFIRMED | DEC-008, BR-051, BR-066 | Không tự động ghi nhận tiền trả trước là doanh thu; liên kết khách/Work Order và lịch sử phân bổ. |
 | FR-043 | Hệ thống hỗ trợ ghi nhận tiền mặt, chuyển khoản và trạng thái chờ xác nhận. | MUST | PROPOSED | BP-08, DOC-032 | Chuyển khoản chưa có xác nhận giữ trạng thái chờ; không đánh dấu đã thu chỉ dựa trên ảnh do người dùng tải lên nếu chưa có quy trình xác minh. |
-| FR-044 | Hệ thống quản lý bàn giao và đối soát tiền mặt kỹ thuật viên thu tại hiện trường theo khu vực/ca. | MUST | CONFIRMED | DEC-003, BR-056 đến BR-058, DOC-033 | Ghi người thu, người giao, người nhận, ca/khu vực, số tiền và chênh lệch; policy giá trị/thời hạn phải cấu hình sau khi duyệt. |
+| FR-044 | Hệ thống quản lý bàn giao và đối soát tiền mặt kỹ thuật viên thu tại hiện trường theo khu vực/ca. | MUST | PENDING | DEC-003, BR-056 đến BR-058, DOC-033 | Ghi người thu, người giao, người nhận, ca/khu vực, số tiền và chênh lệch; policy giá trị/thời hạn phải cấu hình sau khi duyệt. |
 | FR-045 | Hệ thống quản lý công nợ khách hàng và lịch sử thanh toán nhiều lần. | MUST | PROPOSED | BR-052 đến BR-055, DOC-034 | Số dư được tính từ các giao dịch liên kết; khoản tranh chấp được đánh dấu riêng. |
 | FR-046 | Hệ thống quản lý đề nghị tạm ứng và quyết toán tạm ứng. | SHOULD | PROPOSED | BR-059, BR-060, DOC-035, DOC-036 | Theo dõi người nhận, mục đích, số tiền, chứng từ chi, phần hoàn và phần còn phải xử lý. |
 | FR-047 | Hệ thống quản lý hồ sơ thanh toán nhà cung cấp. | SHOULD | PROPOSED | BR-036 đến BR-039, DOC-037 | Đối chiếu PO, nhận hàng, chứng từ NCC và trạng thái thanh toán. |
