@@ -2452,7 +2452,258 @@ Chưa ấn định cỡ mẫu đại diện vì chưa xác định địa bàn, 
 
 Các nội dung trên tiếp tục nằm trong nhóm OPEN/PROPOSED cho tới khi doanh nghiệp xác nhận và có bằng chứng phù hợp.
 
-## 22. Danh mục nguồn đã sử dụng
+## 22. Chi phí vận hành đội kỹ thuật nội bộ và năng lực phục vụ
+
+## 22. Chi phí vận hành đội kỹ thuật nội bộ và năng lực phục vụ
+
+### 22.1. Nguyên tắc tính chi phí
+
+Không dùng lương niêm yết trên tin tuyển dụng làm toàn bộ chi phí kỹ thuật viên. Chi phí vận hành phải được phân thành:
+
+1. **Chi phí nhân sự cố định:** lương theo hợp đồng, phụ cấp có tính chất thường xuyên, khoản đóng bảo hiểm thuộc trách nhiệm doanh nghiệp, chi phí quản lý trực tiếp.
+2. **Chi phí nhân sự biến đổi:** làm thêm giờ, làm đêm, thưởng theo chính sách, công tác phí và khoản chi theo điều kiện phát sinh.
+3. **Chi phí phương tiện và di chuyển:** khấu hao/thuê xe, nhiên liệu, bảo dưỡng, sửa chữa, gửi xe, cầu đường, bảo hiểm phương tiện và thời gian di chuyển.
+4. **Chi phí công cụ và thiết bị:** dụng cụ nghề, máy đo, thiết bị chuyên dùng, hiệu chuẩn/kiểm định khi thuộc diện áp dụng, sửa chữa, thay thế và khấu hao.
+5. **Chi phí an toàn và đào tạo:** PPE, huấn luyện an toàn, đào tạo kỹ thuật, khám sức khỏe theo yêu cầu, sơ cứu và phương án ứng cứu.
+6. **Chi phí điều phối và hỗ trợ:** điều phối, kho, mua hàng, chăm sóc khách hàng, phần mềm, điện thoại, văn phòng và quản lý.
+7. **Chi phí chất lượng:** bảo hành, quay lại xử lý, làm lại, hư hỏng do lỗi thao tác và thời gian xử lý khiếu nại.
+8. **Chi phí năng lực chưa sử dụng:** giờ trả lương nhưng không tạo ra giờ công trực tiếp cho Work Order do thiếu nhu cầu, chờ khách, chờ vật tư, thời tiết, hủy lịch, đào tạo hoặc công việc nội bộ.
+
+Phải tách chi phí tiền mặt đã chi, chi phí kế toán (ví dụ khấu hao), chi phí phân bổ quản trị và khoản thuế/bảo hiểm được khấu trừ hoặc ghi nhận theo quy định. Không cộng trùng một khoản vào nhiều nhóm.
+
+### 22.2. Bằng chứng về mức lương tuyển dụng
+
+Báo cáo thị trường tuyển dụng JobOKO 2026–2027 (dữ liệu tuyển dụng 2026) công bố dải trung vị tối thiểu/tối đa theo kinh nghiệm đối với một số vị trí kỹ thuật:
+
+| Vị trí | Dưới 1 năm | 1–3 năm | 3–5 năm | Trên 5 năm |
+|---|---:|---:|---:|---:|
+| Kỹ thuật điện lạnh | 9–14 triệu | 10–15 triệu | 15–22 triệu | 16,5–25 triệu |
+| Kỹ thuật tòa nhà | 8,5–11 triệu | 10–12,5 triệu | 12–15 triệu | 17,482–21 triệu |
+| Kỹ thuật bảo trì điện | 9–13 triệu | 10–15 triệu | 13–17 triệu | 15–20 triệu |
+| Kỹ thuật bảo trì cơ khí | 10–15 triệu | 11–15 triệu | 13–20 triệu | 18–23 triệu |
+
+Đây là các cặp trung vị của khoảng lương đăng tuyển (P50-Min/P50-Max), không phải trung bình lương, không phải khảo sát lương thực nhận, không phải chi phí lao động toàn phần và không phải mức lương riêng cho một tỉnh/thành. Báo cáo có thể gộp nhiều địa bàn, quy mô doanh nghiệp và loại công việc.
+
+Một tin tuyển dụng HVAC trong nhà máy thực phẩm tại Bà Rịa–Vũng Tàu đăng tháng 10/2026 đưa mức 10–12 triệu đồng/tháng, yêu cầu ít nhất một năm kinh nghiệm HVAC công nghiệp, đọc bản vẽ và tuân thủ LOTO. Một tin khác cho vị trí điện lạnh công nghiệp đăng cùng thời điểm đưa mức 10–13 triệu đồng, yêu cầu ba năm kinh nghiệm và kiến thức HVAC/thiết bị đo. Đây là hai tin tuyển dụng đơn lẻ, không đại diện thị trường. Chúng cho thấy chức danh gần giống nhau nhưng phạm vi công việc, ngành, yêu cầu kỹ thuật và ngôn ngữ có thể làm mức lương khác nhau.
+
+**Kết luận sử dụng:** JobOKO dùng làm benchmark ban đầu để lập giả định ngân sách; phải thu thập tin tuyển dụng cùng địa bàn, cùng nhóm kỹ năng và cùng cấp bậc trước khi duyệt khung lương của doanh nghiệp.
+
+### 22.3. Bảo hiểm và mức lương tối thiểu
+
+BHXH Việt Nam thông tin tỷ lệ đóng bảo hiểm bắt buộc cơ bản từ 01/07/2025 đối với lao động Việt Nam thuộc diện áp dụng:
+- Người sử dụng lao động: tổng 21,5% tiền lương làm căn cứ đóng, gồm BHXH 17,5%, BHYT 3% và BHTN 1%.
+- Người lao động: 10,5%, gồm BHXH 8%, BHYT 1,5% và BHTN 1%.
+
+Không cộng phần 10,5% của người lao động thành chi phí doanh nghiệp; đó là phần khấu trừ từ tiền lương người lao động theo quy định. Cần xác định đúng đối tượng tham gia, tiền lương làm căn cứ đóng, mức trần/sàn và các trường hợp đặc thù với bộ phận nhân sự/kế toán trước khi cấu hình bảng lương.
+
+Nghị định 399/2026/NĐ-CP có hiệu lực từ 01/01/2027, thay thế Nghị định 293/2025/NĐ-CP. Mức tối thiểu tháng từ 01/01/2027:
+- Vùng I: 5.700.000 đồng.
+- Vùng II: 5.080.000 đồng.
+- Vùng III: 4.450.000 đồng.
+- Vùng IV: 4.040.000 đồng.
+
+Mức tối thiểu giờ tương ứng: 27.400; 24.400; 21.400; 19.400 đồng/giờ. Doanh nghiệp phải xác định vùng theo địa bàn hoạt động và phụ lục của nghị định, không suy ra vùng chỉ từ nơi cư trú của người lao động. Lương tối thiểu là ngưỡng pháp lý, không phải mức lương tuyển dụng hợp lý cho kỹ thuật viên có tay nghề.
+
+### 22.4. Ví dụ tính chi phí lương toàn phần — kịch bản minh họa
+
+Giả sử tiền lương làm căn cứ đóng bảo hiểm bằng đúng mức lương tháng được dùng trong ví dụ và người lao động thuộc trường hợp áp dụng tỷ lệ 21,5%:
+
+| Lương tháng giả định | Phần đóng doanh nghiệp 21,5% | Chi phí lương + phần đóng doanh nghiệp |
+|---:|---:|---:|
+| 9.000.000 | 1.935.000 | 10.935.000 |
+| 10.000.000 | 2.150.000 | 12.150.000 |
+| 12.000.000 | 2.580.000 | 14.580.000 |
+| 15.000.000 | 3.225.000 | 18.225.000 |
+| 20.000.000 | 4.300.000 | 24.300.000 |
+
+Đây chỉ là phép tính minh họa theo giả định tiền lương đóng bảo hiểm bằng lương tháng. Không bao gồm làm thêm, phụ cấp, thưởng, tuyển dụng, đào tạo, PPE, công cụ, xe, nhiên liệu, quản lý, nghỉ phép, bảo hành hoặc giờ nhàn rỗi. Không mặc định mọi khoản phụ cấp đều nằm trong hoặc ngoài căn cứ đóng bảo hiểm; cần áp dụng quy định hiện hành cho từng khoản.
+
+Công thức ngân sách nhân sự cơ bản:
+
+**Chi phí lao động doanh nghiệp = lương và khoản trả thuộc trách nhiệm doanh nghiệp + khoản đóng bảo hiểm phía doanh nghiệp + chi phí nhân sự khác.**
+
+Đơn giá giờ lao động toàn phần nên tính từ tổng chi phí lao động kỳ chia cho tổng giờ năng lực thực tế được xác định nhất quán. Không chia cho giờ làm trực tiếp của một vài Work Order rồi gọi đó là đơn giá lương cơ bản.
+
+### 22.5. Làm thêm giờ và tổ chức thời gian
+
+Bộ luật Lao động 2019 quy định tiền lương làm thêm tối thiểu:
+- Ngày làm việc bình thường: 150%.
+- Ngày nghỉ hằng tuần: 200%.
+- Ngày nghỉ lễ, tết/ngày nghỉ hưởng lương: 300% (theo điều kiện luật định).
+- Làm việc ban đêm: trả thêm ít nhất 30%; làm thêm vào ban đêm còn có khoản trả thêm theo quy định.
+
+Làm thêm giờ phải đáp ứng điều kiện về sự đồng ý của người lao động và giới hạn giờ làm thêm theo luật, trừ trường hợp đặc biệt. Không thiết kế lịch điều phối dựa trên giả định kỹ thuật viên có thể tăng ca vô hạn. Cần đối chiếu Điều 98, 107 Bộ luật Lao động và Nghị định 145/2020/NĐ-CP khi xây dựng bảng lương.
+
+Trong hệ thống cần lưu riêng:
+- Ca/lịch làm việc bình thường và ngày nghỉ.
+- Giờ bắt đầu/kết thúc thực tế.
+- Giờ làm việc trực tiếp tại khách.
+- Giờ di chuyển.
+- Giờ chờ khách, chờ vật tư, chờ điều phối.
+- Giờ đào tạo, họp, nhận/trả vật tư và công việc nội bộ.
+- Giờ làm thêm theo ngày thường/ngày nghỉ/ngày lễ và giờ ban đêm.
+- Người phê duyệt, căn cứ và bằng chứng điều chỉnh chấm công.
+
+Không tự động xem toàn bộ thời gian di chuyển là giờ làm thêm hoặc thời gian chờ là thời gian nghỉ. Phân loại thời gian làm việc phải được nhân sự/pháp chế rà soát theo lịch, chỉ đạo, mức độ kiểm soát và quy định áp dụng.
+
+### 22.6. Phương tiện và chi phí di chuyển
+
+Không tìm thấy một định mức kilomet hoặc chi phí nhiên liệu thống nhất áp dụng bắt buộc cho mọi doanh nghiệp dịch vụ kỹ thuật. Mức hoàn trả xe cá nhân, xe công ty và cách quyết toán cần theo chính sách doanh nghiệp, hồ sơ chứng từ và quy định thuế/kế toán hiện hành.
+
+Ngày 24/12/2026, giá bán lẻ tối đa được công bố sau kỳ điều chỉnh là khoảng 17.903 đồng/lít E5 RON 92, 18.631 đồng/lít E10 RON 95-III và 22.357 đồng/lít dầu diesel 0,05S. Đây là ảnh chụp giá tại một thời điểm, không phải giá nhiên liệu bình quân tháng/năm và không phải giá mua thực tế của đội xe.
+
+Công thức quản trị chi phí nhiên liệu:
+
+**Chi phí nhiên liệu chuyến đi = số km thực tế × mức tiêu hao thực tế của phương tiện / 100 × giá nhiên liệu thực trả.**
+
+Cần ghi nhận:
+- Mã phương tiện, loại nhiên liệu và người sử dụng.
+- Km đầu/cuối chuyến, tuyến và Work Order liên quan.
+- Lít nhiên liệu, hóa đơn/phiếu cấp nhiên liệu, ngày và giá.
+- Km chạy rỗng, di chuyển giữa các Work Order và di chuyển cá nhân (nếu có).
+- Phí gửi xe, cầu đường, sửa chữa và bảo dưỡng.
+- Chính sách sử dụng xe công ty hay xe cá nhân, mức phê duyệt và đối soát.
+
+Không phân bổ toàn bộ chi phí chuyến đi cho Work Order đầu tiên nếu một tuyến phục vụ nhiều khách. Có thể phân bổ theo km, thời gian hoặc quy tắc tuyến đã được doanh nghiệp phê duyệt; cần lưu cả phương pháp và dữ liệu gốc để đối soát.
+
+### 22.7. Công cụ, thiết bị đo và vật tư an toàn
+
+Luật An toàn, vệ sinh lao động 84/2015/QH13 quy định trách nhiệm người sử dụng lao động trong bảo đảm an toàn, vệ sinh lao động, huấn luyện, trang bị phương tiện bảo vệ cá nhân và kiểm soát yếu tố nguy hiểm. Nghị định 44/2016/NĐ-CP quy định chi tiết về huấn luyện và kiểm định kỹ thuật an toàn. Phải xác định nhóm huấn luyện và danh mục thiết bị có yêu cầu nghiêm ngặt theo đúng công việc thực tế; không mặc định mọi kỹ thuật viên đều thuộc cùng nhóm hoặc mọi dụng cụ đều phải kiểm định.
+
+Giá bán công khai có thể dùng để tham khảo lập danh mục, không phải báo giá mua sắm cuối cùng. Ví dụ, một nhà cung cấp PPE công khai giày bảo hộ khoảng 670.000–1.200.000 đồng/đôi và găng tay khoảng 110.000–300.000 đồng/đôi tùy mẫu. Một nhà cung cấp khác công bố mức tham khảo cho mũ, giày, kính, găng tay và dây đai. Các mức này khác nhau theo tiêu chuẩn, thương hiệu, vật liệu và điều kiện sử dụng; không dùng một bộ PPE chung cho mọi công việc.
+
+Danh mục kiểm kê đề xuất:
+- Bộ dụng cụ điện, cơ khí, HVAC theo phạm vi dịch vụ.
+- Thiết bị đo điện, áp suất, nhiệt độ, rò rỉ và thiết bị chuyên dùng.
+- Dụng cụ nâng/đỡ, thang, thiết bị làm việc trên cao nếu có.
+- PPE theo đánh giá rủi ro: mũ, kính, giày, găng, áo phản quang, bảo vệ hô hấp/thính giác, dây đai và thiết bị phù hợp.
+- Thiết bị sơ cứu, cảnh báo và cô lập nguồn năng lượng khi quy trình công việc yêu cầu.
+
+Mỗi tài sản cần có mã, người/đội nhận, ngày cấp, giá trị, tình trạng, lịch kiểm tra/bảo dưỡng/hiệu chuẩn, ngày hết hạn hoặc thời điểm thay thế, chi phí sửa chữa và lịch sử mất/hỏng. Vật tư tiêu hao PPE phải tách với công cụ có thể tái sử dụng và thiết bị tài sản.
+
+### 22.8. Năng lực phục vụ: không dùng một con số Work Order/ngày cho mọi dịch vụ
+
+Năng lực phục vụ phụ thuộc vào loại công việc, kỹ năng, số người/đội, khoảng cách, điều kiện công trình, vật tư, thời gian chờ và mức độ phát sinh. Một ca vệ sinh thiết bị đơn giản không thể dùng cùng định mức với chẩn đoán chiller, xử lý sự cố điện hoặc bảo trì nhà xưởng.
+
+Cấu trúc thời gian cần đo cho mỗi Work Order:
+- Triage/tiếp nhận và khảo sát.
+- Chuẩn bị dụng cụ, vật tư và di chuyển đến nơi.
+- Chờ quyền vào công trình/khách hàng/điều kiện an toàn.
+- Thi công trực tiếp.
+- Chạy thử, kiểm tra, vệ sinh và nghiệm thu.
+- Hoàn thiện chứng từ, bàn giao vật tư thừa và di chuyển sang việc tiếp theo.
+- Làm lại/bảo hành nếu có.
+
+Các công thức quản trị đề xuất:
+
+**Giờ năng lực theo lịch = tổng giờ làm việc theo lịch của các nhân sự được phân công.**
+
+**Giờ có thể phân công = giờ năng lực theo lịch − nghỉ/đào tạo/họp/công việc nội bộ đã lên lịch − các khoảng không khả dụng.**
+
+**Tỷ lệ sử dụng giờ trực tiếp = giờ lao động trực tiếp gắn với Work Order / giờ có thể phân công.**
+
+**Tỷ lệ hoàn thành đúng hẹn = Work Order hoàn thành trong khung cam kết / Work Order đến hạn trong kỳ.**
+
+**Số Work Order hoàn thành = số Work Order đạt điều kiện đóng trong kỳ; phải phân tầng theo nhóm dịch vụ, độ phức tạp và số nhân sự.**
+
+Tỷ lệ sử dụng cao không tự động đồng nghĩa hiệu quả cao: lịch quá kín có thể tăng trễ hẹn, làm thêm, lỗi chất lượng và bảo hành. Phải theo dõi đồng thời chất lượng, an toàn, đúng hẹn và chi phí.
+
+### 22.9. Đơn giá lao động và giá vốn theo Work Order
+
+Mô hình phân bổ đề xuất:
+
+**Chi phí lao động trực tiếp của Work Order = tổng (giờ lao động trực tiếp của từng nhân sự × đơn giá giờ lao động toàn phần tương ứng).**
+
+Nếu hai kỹ thuật viên làm cùng một việc trong 2 giờ, phải ghi 4 giờ-người, không phải 2 giờ. Nếu một người làm 2 giờ và người còn lại làm 30 phút thì ghi nhận riêng theo từng người.
+
+**Chi phí trực tiếp Work Order = chi phí lao động trực tiếp + vật tư đã sử dụng + di chuyển được phân bổ + chi phí thuê thiết bị/nhà cung cấp trực tiếp + khoản trực tiếp khác.**
+
+**Giá vốn quản trị Work Order = chi phí trực tiếp + phần chi phí chung được phân bổ theo quy tắc đã duyệt + chi phí bảo hành/làm lại được quy thuộc.**
+
+Cần phân biệt:
+- Vật tư xuất kho nhưng chưa sử dụng.
+- Vật tư đã sử dụng thực tế.
+- Vật tư hoàn trả.
+- Vật tư hỏng/thu hồi.
+- Giờ làm trực tiếp và giờ chờ/di chuyển.
+- Chi phí bảo hành phát sinh từ công việc nào.
+- Chi phí quản lý chung không thể quy thuộc trực tiếp.
+
+Không đưa vật tư xuất kho nhưng hoàn trả vào chi phí tiêu hao. Không tính khoản thu của khách là lợi nhuận. Không lấy doanh thu chia số giờ làm việc để kết luận năng suất nếu chưa trừ vật tư, di chuyển, làm lại và chi phí phục vụ.
+
+### 22.10. Phân bổ chi phí năng lực nhàn rỗi và chi phí chung
+
+Đề xuất tách hai lớp báo cáo:
+1. **Lãi góp theo Work Order:** doanh thu thuần/giá trị dịch vụ được ghi nhận theo chính sách kế toán trừ chi phí trực tiếp liên quan.
+2. **Kết quả đội/khu vực:** tổng lãi góp trừ chi phí nhân sự sẵn sàng, quản lý, phương tiện, kho và các chi phí chung khác.
+
+Khi nhu cầu thấp, không nên đẩy toàn bộ chi phí cố định của đội vào vài Work Order rồi kết luận từng Work Order đều không có lãi. Cần báo cáo riêng công suất sử dụng, chi phí năng lực chưa dùng và kết quả ở mức đội/kỳ.
+
+Có thể dùng giờ năng lực thực tế có thể cung cấp làm cơ sở phân bổ quản trị, nhưng phải xác định công suất bình thường, giờ đào tạo/nghỉ, thời gian không thể bán và cách xử lý biến động mùa vụ. Kế toán phải rà soát cách ghi nhận giá vốn và chi phí chung theo chế độ kế toán áp dụng; mô hình quản trị không thay thế quy định kế toán.
+
+### 22.11. Bộ dữ liệu cần thu trong pilot
+
+| Nhóm dữ liệu | Trường dữ liệu tối thiểu | Mục đích |
+|---|---|---|
+| Nhân sự | Mã nhân viên, cấp bậc, kỹ năng, lương, căn cứ đóng bảo hiểm, phụ cấp, lịch/ca | Tính chi phí nhân sự và điều kiện phân công |
+| Chấm công | Giờ lịch, giờ trực tiếp, di chuyển, chờ, đào tạo, nghỉ, OT | Xác định năng lực và chi phí thời gian |
+| Work Order | Loại dịch vụ, độ phức tạp, số người, địa bàn, thời gian các bước | Xây dựng định mức từ dữ liệu |
+| Phương tiện | Mã xe, km, nhiên liệu, chi phí bảo dưỡng, phí tuyến | Tính chi phí di chuyển |
+| Công cụ/PPE | Mã tài sản, giá mua, người giữ, tuổi thọ, bảo dưỡng, thay thế | Tính chi phí sử dụng và kiểm soát an toàn |
+| Vật tư | Xuất, nhận, sử dụng, hoàn trả, hỏng, thu hồi | Tính tiêu hao thực tế |
+| Chất lượng | Đúng hẹn, nghiệm thu, khiếu nại, bảo hành, làm lại, nguyên nhân | Đo chi phí chất lượng |
+| Tài chính | Giá báo, giá duyệt, khoản thu, công nợ, chi phí trực tiếp, phân bổ | Tính lãi góp và kết quả đội |
+
+Mỗi bản ghi cần timestamp, actor, nguồn chứng từ và liên kết Work Order. Không tự điền thời gian chuẩn khi chưa đo; có thể ghi thời gian dự kiến và thời gian thực tế thành hai trường riêng.
+
+### 22.12. Thiết kế thử nghiệm năng lực và chi phí
+
+Giai đoạn đầu nên thu thập dữ liệu liên tục qua nhiều tuần và phân tầng theo nhóm dịch vụ, địa bàn, đội và mức độ phức tạp. Chưa ấn định số tuần hoặc cỡ mẫu cố định vì chưa biết quy mô đội, số lượng Work Order và tính mùa vụ của doanh nghiệp.
+
+Phương pháp:
+1. Lấy lịch làm việc, bảng lương, bảng bảo hiểm và chứng từ chi phí làm dữ liệu gốc.
+2. Theo dõi từng Work Order bằng timestamp thực tế, không chỉ nhập tổng số giờ cuối ngày.
+3. Đối soát nhiên liệu/km, cấp phát/hoàn trả vật tư và lịch sử công cụ.
+4. Ghi rõ nguyên nhân chờ, trễ, làm lại, hủy và không hoàn thành.
+5. Phân tích trung vị, phân vị và phân bố thời gian theo loại dịch vụ; không chỉ dùng số trung bình.
+6. So sánh các đội có cùng phạm vi, kỹ năng và điều kiện làm việc.
+7. Sau khi có đủ dữ liệu, doanh nghiệp mới phê duyệt định mức thời gian, năng lực nhận việc và ngưỡng chi phí.
+
+Mỗi lần kiểm thử vận hành cần ghi số đội/người tham gia, số Work Order, khoảng thời gian, số lần thử, loại dịch vụ, điều kiện và kết quả. Không ghi đây là kiểm thử phần mềm vì repo hiện chưa có ứng dụng triển khai.
+
+### 22.13. Các quyết định và khoảng trống chưa thể kết luận
+
+- Khung lương, cấp bậc, phụ cấp, thưởng và chính sách OT.
+- Địa bàn áp dụng mức lương tối thiểu và vùng bảo hiểm.
+- Tiền lương làm căn cứ đóng bảo hiểm cho từng loại hợp đồng/khoản trả.
+- Số đội, số người/đội, kỹ năng và phạm vi công việc.
+- Dùng xe công ty hay xe cá nhân; mức hoàn trả, định mức nhiên liệu.
+- Bộ dụng cụ/PPE theo từng nhóm công việc và tiêu chuẩn kỹ thuật.
+- Chính sách đào tạo, chứng chỉ, hiệu chuẩn và kiểm định.
+- Thời gian chuẩn từng dịch vụ, thời gian di chuyển, thời gian chờ.
+- Công suất bình thường và tỷ lệ sử dụng mục tiêu.
+- Cơ sở phân bổ chi phí chung, năng lực nhàn rỗi và bảo hành.
+- SLA, giờ phục vụ, quy tắc điều phối và chính sách tăng ca.
+- Phạm vi dịch vụ đủ năng lực thực hiện nội bộ và công việc phải chuyển đơn vị chuyên môn.
+
+Các nội dung này tiếp tục ở trạng thái OPEN/PROPOSED. Không dùng các ví dụ tuyển dụng, giá nhiên liệu một ngày hay bảng giá PPE để biến thành ngân sách được duyệt.
+
+## 23. Danh mục nguồn đã sử dụng
+
+106. BHXH Việt Nam — Mức đóng BHXH bắt buộc của người lao động và người sử dụng lao động từ 01/07/2025, tỷ lệ người sử dụng lao động 21,5% và người lao động 10,5%: https://baohiemxahoi.gov.vn/tintuc/Pages/chinh-sach-ho-tro-nguoi-lao-dong-tu-quy-bhtn.aspx?CateID=0&ItemID=24900&OtItem=date
+107. Chính phủ — Nghị định 399/2026/NĐ-CP quy định mức lương tối thiểu, hiệu lực 01/01/2027: https://vanban.chinhphu.vn/?classid=0&docid=220166&pageid=27160
+108. Chính phủ — Danh mục địa bàn áp dụng mức lương tối thiểu tại 34 tỉnh, thành phố từ 01/01/2027: https://xaydungchinhsach.chinhphu.vn/danh-muc-dia-ban-ap-dung-muc-luong-toi-thieu-tu-01-01-2027-119261103153601628.htm
+109. Chính phủ — Bộ luật Lao động 45/2019/QH14: https://vanban.chinhphu.vn/?docid=198540&lang=vi&pageid=27160
+110. Chính phủ — Hướng dẫn căn cứ và cách tính tiền lương làm thêm giờ theo Bộ luật Lao động, Nghị định 145/2020/NĐ-CP: https://cms.baochinhphu.vn/can-cu-tinh-tien-luong-lam-them-gio-102261117150954364.htm
+111. Quốc hội — Luật An toàn, vệ sinh lao động 84/2015/QH13: https://vanban.chinhphu.vn/?classid=1&docid=180606&pageid=27160
+112. Chính phủ — Nghị định 44/2016/NĐ-CP về kiểm định kỹ thuật an toàn, huấn luyện an toàn vệ sinh lao động: https://vanban.chinhphu.vn/?docid=185117&pageid=27160
+113. DTiNews — Giá bán lẻ xăng dầu điều chỉnh từ 15 giờ ngày 24/12/2026, dẫn giá xăng E5/E10 và dầu diesel: https://dtinews.dantri.com.vn/vietnam-today/vietnam-raises-retail-fuel-prices-across-the-board-20261224150042949.htm
+114. Rydoo — Vietnam Mileage, mô tả các phương pháp hoàn trả chi phí sử dụng xe cá nhân; nguồn tham khảo thương mại, không phải văn bản pháp luật: https://www.rydoo.com/compliance/vietnam/vietnam-mileage/
+115. RGF HR Agent — HVAC Technician - Food Industry, tin tuyển dụng tháng 10/2026, mức 10–12 triệu đồng và yêu cầu công việc HVAC công nghiệp: https://www.rgf-hragent.asia/en/vietnam/hvac-technician-food-industry-SDG-124073
+116. RGF HR Agent — Industrial Refrigeration Technician, tin tuyển dụng tháng 10/2026, mức 10–13 triệu đồng và yêu cầu kỹ thuật điện lạnh công nghiệp: https://www.rgf-hragent.asia/en/vietnam/industrial-refrigeration-technician-ky-thuat-vien-dien-lanh-foods-SDG-109429
+117. Takumi Safety Vietnam — Danh mục giày và găng tay bảo hộ, giá bán công khai để tham khảo, không phải dự toán mua sắm: https://takumisafety.com.vn/en/
+118. An Toàn Nam Việt — Bảng giá tham khảo huấn luyện an toàn lao động theo nhóm, mức giá thay đổi theo số lượng và điều kiện: https://en.antoannamviet.com/chung-chi-huan-luyen-an-toan-lao-dong/
+119. Nam Phương — Bảng giá tham khảo phụ kiện bảo hộ lao động kỹ sư, cần đối chiếu tiêu chuẩn và báo giá thực tế: https://dongphucnamphuong.com/phu-kien-bao-ho-lao-dong-ky-su/
 
 1. Đồng Hồ Hải Triều — Tuyển dụng kỹ thuật viên điện/điện lạnh nội bộ: https://tuyendung.donghohaitrieu.com/ky-thuat-vien-dien-dien-lanh
 2. TopCV — Black Pearl, kỹ thuật điện nước Hải Phòng: https://www.topcv.vn/viec-lam/nhan-vien-ky-thuat-dien-nuoc/2235897.html
@@ -2570,7 +2821,7 @@ Các nội dung trên tiếp tục nằm trong nhóm OPEN/PROPOSED cho tới khi
 104. Knight Frank Vietnam — Q4 2025 Market Report, nguồn dữ liệu thị trường văn phòng TP.HCM: https://www.knightfrankvietnam.com.vn/media/ohjcizce/kfvn-q4-2025-market-report_en.pdf
 105. VnEconomy — Creating a complex ecosystem, dẫn dữ liệu Cơ quan đầu tư nước ngoài về khu công nghiệp và lao động đến cuối 2025: https://en.vneconomy.vn/creating-a-complex-ecosystem.htm
 
-## 23. Nhật ký thay đổi
+## 24. Nhật ký thay đổi
 
 | Phiên bản | Ngày | Nội dung |
 |---|---|---|
@@ -2588,4 +2839,4 @@ Các nội dung trên tiếp tục nằm trong nhóm OPEN/PROPOSED cho tới khi
 | 1.2 | 25/12/2026 | Bổ sung nghiên cứu nhánh đối tác giới thiệu khách, đối soát hoa hồng và nhà thầu phụ; tách rõ với đội kỹ thuật nội bộ |
 | 1.3 | 25/12/2026 | Bổ sung số liệu thị trường thiết bị gia dụng có giới hạn phạm vi, benchmark giá dịch vụ công khai tại Việt Nam, dữ liệu lương JobOKO 2026 và khoảng trống khảo sát thực địa |
 | 1.4 | 25/12/2026 | Bổ sung so sánh mô hình đội nội bộ, nền tảng partner, trung tâm ủy quyền, hợp đồng bảo trì B2B và benchmark bảo hành dịch vụ |
-| 1.5 | 25/12/2026 | Bổ sung phân khúc hộ gia đình/căn hộ, cửa hàng/văn phòng, tòa nhà và nhà xưởng; so sánh B2C/B2B, mùa vụ, giả thuyết hành vi mua, đề xuất pilot và kế hoạch khảo sát thực địa |
+| 1.5 | 25/12/2026 | Bổ sung phân khúc hộ gia đình/căn hộ, cửa hàng/văn phòng, tòa nhà và nhà xưởng; so sánh B2C/B2B, mùa vụ, giả thuyết hành vi mua, đề xuất pilot và kế hoạch khảo sát thực địa |\n| 1.6 | 25/12/2026 | Bổ sung benchmark lương, bảo hiểm, lương tối thiểu 2027, OT, phương tiện, PPE, mô hình giá vốn Work Order, năng lực phục vụ và kế hoạch đo pilot |
