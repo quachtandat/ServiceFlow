@@ -1,6 +1,6 @@
 # SYSTEM_MAP — Bản đồ tài liệu và hệ thống ServiceFlow
 
-- Phiên bản: 2.0
+- Phiên bản: 2.1
 - Cập nhật: 25/12/2026
 - Trạng thái repository: Đang xây dựng bộ tài liệu nghiệp vụ; chưa có source code ứng dụng.
 
@@ -171,6 +171,14 @@ Khi một nguồn thay đổi, phải rà soát các yêu cầu tham chiếu ngu
 ## 10.4. GOV-05 — Quy trình thực hiện khảo sát và ghi nhận hiện trường
 
 `docs/16-field-discovery-execution-runbook.md` mô tả cổng G0, checklist chuẩn bị, Observation Log, Process Walk-through, gap giữa quy trình mô tả và thực tế, checklist WO, đối soát cuối phiên, escalation, session close-out và final close-out. Dùng cùng GOV-01–GOV-04; chưa có đợt khảo sát thực tế và không tự đặt lịch, cỡ mẫu hoặc người phụ trách.
+
+## 10.5. GOV-06 — Phương pháp tổng hợp bằng chứng và truy vết quyết định
+
+`docs/17-evidence-decision-traceability-method.md` định nghĩa phân loại Evidence, Finding Register, xử lý mâu thuẫn/dữ liệu thiếu, cổng quyết định D0–D6, Decision Evidence Pack, Impact Assessment và cách cập nhật BA-08/BA-09. Quy ước trạng thái quản trị dùng OPEN, ASSIGNED, IN_REVIEW, DECIDED, DEFERRED, REJECTED, SUPERSEDED.
+
+## 10.6. QA-BA-04 — Rà soát bằng chứng và truy vết quyết định
+
+`docs/18-evidence-decision-traceability-audit.md` ghi nhận 153 mã OPEN duy nhất được phân tuyến 153/153 trong GOV-02 qua 8 workshop; 22 RSH-OPEN được theo dõi riêng; BA-09 có 62 TC và 25 NTC dự kiến, chưa chạy. Phát hiện khác biệt CONFIRMED/DECIDED giữa GOV-01 và Open Decisions Register đã được khắc phục ở cấp tài liệu.
 
 ## 11. Ánh xạ quy trình sang phân hệ
 
