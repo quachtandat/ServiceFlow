@@ -21,6 +21,7 @@ ServiceFlow là hệ thống quản lý hoạt động cung cấp dịch vụ k�
 | 07 | [RACI Matrix và Approval Matrix](docs/07-raci-and-approval-matrix.md) | Bản nháp RACI, 28 điểm phê duyệt và 13 nhóm SoD; hạn mức chờ xác nhận |
 | 08 | [Functional Requirements và Non-functional Requirements](docs/08-functional-and-non-functional-requirements.md) | Bản nháp 62 FR và 25 NFR; các policy/chỉ tiêu còn chờ xác nhận |
 | 09 | [Requirements Traceability Matrix](docs/09-requirements-traceability-matrix.md) | Bản nháp truy vết 62 FR, 25 NFR và test case dự kiến; chưa có test thực thi |
+| 10 | [Rà soát tính nhất quán bộ tài liệu BA](docs/10-document-consistency-audit.md) | Rà soát cấu trúc và truy vết; chưa phải xác nhận nghiệp vụ |
 | 10 | Mô hình dữ liệu và thiết kế kỹ thuật | Chưa bắt đầu; chỉ thực hiện sau khi rà soát các tài liệu nghiệp vụ |
 
 ## Sổ quyết định và kế hoạch xác nhận
