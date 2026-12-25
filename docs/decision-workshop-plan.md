@@ -74,10 +74,10 @@ Mỗi quyết định được ghi nhận tối thiểu theo mẫu:
 | Thẩm quyền | Căn cứ cho thấy người xác nhận có quyền quyết định |
 | Ngày và bằng chứng | Ngày, biên bản, quy chế, biểu mẫu hoặc dữ liệu đã ẩn danh |
 | Tác động | BA/BP/BR/EXC/DOC/Role/FR/NFR bị ảnh hưởng |
-| Trạng thái | OPEN / IN REVIEW / CONFIRMED / DEFERRED / REJECTED |
+| Trạng thái | OPEN / ASSIGNED / IN_REVIEW / DECIDED / DEFERRED / REJECTED / SUPERSEDED |
 | Hành động cập nhật | File cần sửa, người thực hiện do doanh nghiệp chỉ định |
 
-CONFIRMED chỉ dùng khi nội dung, người có thẩm quyền và bằng chứng/biên bản đã đủ. DEFERRED phải có lý do và tác động; không coi DEFERRED là đã giải quyết.
+DECIDED chỉ dùng khi nội dung, người có thẩm quyền và bằng chứng/biên bản đã đủ. ASSIGNED và IN_REVIEW chưa phải quyết định đã đóng. DEFERRED phải có lý do và tác động; không coi DEFERRED là đã giải quyết. REJECTED và SUPERSEDED phải giữ lý do, người quyết định và liên kết lịch sử.
 
 ## 6. Cổng kiểm soát trước BA-10
 
