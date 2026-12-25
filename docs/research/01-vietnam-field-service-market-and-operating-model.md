@@ -2689,22 +2689,6 @@ Mỗi lần kiểm thử vận hành cần ghi số đội/người tham gia, s�
 Các nội dung này tiếp tục ở trạng thái OPEN/PROPOSED. Không dùng các ví dụ tuyển dụng, giá nhiên liệu một ngày hay bảng giá PPE để biến thành ngân sách được duyệt.
 
 ## 23. Danh mục nguồn đã sử dụng
-
-106. BHXH Việt Nam — Mức đóng BHXH bắt buộc của người lao động và người sử dụng lao động từ 01/07/2025, tỷ lệ người sử dụng lao động 21,5% và người lao động 10,5%: https://baohiemxahoi.gov.vn/tintuc/Pages/chinh-sach-ho-tro-nguoi-lao-dong-tu-quy-bhtn.aspx?CateID=0&ItemID=24900&OtItem=date
-107. Chính phủ — Nghị định 399/2026/NĐ-CP quy định mức lương tối thiểu, hiệu lực 01/01/2027: https://vanban.chinhphu.vn/?classid=0&docid=220166&pageid=27160
-108. Chính phủ — Danh mục địa bàn áp dụng mức lương tối thiểu tại 34 tỉnh, thành phố từ 01/01/2027: https://xaydungchinhsach.chinhphu.vn/danh-muc-dia-ban-ap-dung-muc-luong-toi-thieu-tu-01-01-2027-119261103153601628.htm
-109. Chính phủ — Bộ luật Lao động 45/2019/QH14: https://vanban.chinhphu.vn/?docid=198540&lang=vi&pageid=27160
-110. Chính phủ — Hướng dẫn căn cứ và cách tính tiền lương làm thêm giờ theo Bộ luật Lao động, Nghị định 145/2020/NĐ-CP: https://cms.baochinhphu.vn/can-cu-tinh-tien-luong-lam-them-gio-102261117150954364.htm
-111. Quốc hội — Luật An toàn, vệ sinh lao động 84/2015/QH13: https://vanban.chinhphu.vn/?classid=1&docid=180606&pageid=27160
-112. Chính phủ — Nghị định 44/2016/NĐ-CP về kiểm định kỹ thuật an toàn, huấn luyện an toàn vệ sinh lao động: https://vanban.chinhphu.vn/?docid=185117&pageid=27160
-113. DTiNews — Giá bán lẻ xăng dầu điều chỉnh từ 15 giờ ngày 24/12/2026, dẫn giá xăng E5/E10 và dầu diesel: https://dtinews.dantri.com.vn/vietnam-today/vietnam-raises-retail-fuel-prices-across-the-board-20261224150042949.htm
-114. Rydoo — Vietnam Mileage, mô tả các phương pháp hoàn trả chi phí sử dụng xe cá nhân; nguồn tham khảo thương mại, không phải văn bản pháp luật: https://www.rydoo.com/compliance/vietnam/vietnam-mileage/
-115. RGF HR Agent — HVAC Technician - Food Industry, tin tuyển dụng tháng 10/2026, mức 10–12 triệu đồng và yêu cầu công việc HVAC công nghiệp: https://www.rgf-hragent.asia/en/vietnam/hvac-technician-food-industry-SDG-124073
-116. RGF HR Agent — Industrial Refrigeration Technician, tin tuyển dụng tháng 10/2026, mức 10–13 triệu đồng và yêu cầu kỹ thuật điện lạnh công nghiệp: https://www.rgf-hragent.asia/en/vietnam/industrial-refrigeration-technician-ky-thuat-vien-dien-lanh-foods-SDG-109429
-117. Takumi Safety Vietnam — Danh mục giày và găng tay bảo hộ, giá bán công khai để tham khảo, không phải dự toán mua sắm: https://takumisafety.com.vn/en/
-118. An Toàn Nam Việt — Bảng giá tham khảo huấn luyện an toàn lao động theo nhóm, mức giá thay đổi theo số lượng và điều kiện: https://en.antoannamviet.com/chung-chi-huan-luyen-an-toan-lao-dong/
-119. Nam Phương — Bảng giá tham khảo phụ kiện bảo hộ lao động kỹ sư, cần đối chiếu tiêu chuẩn và báo giá thực tế: https://dongphucnamphuong.com/phu-kien-bao-ho-lao-dong-ky-su/
-
 1. Đồng Hồ Hải Triều — Tuyển dụng kỹ thuật viên điện/điện lạnh nội bộ: https://tuyendung.donghohaitrieu.com/ky-thuat-vien-dien-dien-lanh
 2. TopCV — Black Pearl, kỹ thuật điện nước Hải Phòng: https://www.topcv.vn/viec-lam/nhan-vien-ky-thuat-dien-nuoc/2235897.html
 3. TopCV — IMP, kỹ thuật viên bảo trì điện: https://www.topcv.vn/viec-lam/ky-thuat-vien-bao-tri-dien/2317445.html
@@ -2821,6 +2805,21 @@ Các nội dung này tiếp tục ở trạng thái OPEN/PROPOSED. Không dùng 
 104. Knight Frank Vietnam — Q4 2025 Market Report, nguồn dữ liệu thị trường văn phòng TP.HCM: https://www.knightfrankvietnam.com.vn/media/ohjcizce/kfvn-q4-2025-market-report_en.pdf
 105. VnEconomy — Creating a complex ecosystem, dẫn dữ liệu Cơ quan đầu tư nước ngoài về khu công nghiệp và lao động đến cuối 2025: https://en.vneconomy.vn/creating-a-complex-ecosystem.htm
 
+106. BHXH Việt Nam — Mức đóng BHXH bắt buộc của người lao động và người sử dụng lao động từ 01/07/2025, tỷ lệ người sử dụng lao động 21,5% và người lao động 10,5%: https://baohiemxahoi.gov.vn/tintuc/Pages/chinh-sach-ho-tro-nguoi-lao-dong-tu-quy-bhtn.aspx?CateID=0&ItemID=24900&OtItem=date
+107. Chính phủ — Nghị định 399/2026/NĐ-CP quy định mức lương tối thiểu, hiệu lực 01/01/2027: https://vanban.chinhphu.vn/?classid=0&docid=220166&pageid=27160
+108. Chính phủ — Danh mục địa bàn áp dụng mức lương tối thiểu tại 34 tỉnh, thành phố từ 01/01/2027: https://xaydungchinhsach.chinhphu.vn/danh-muc-dia-ban-ap-dung-muc-luong-toi-thieu-tu-01-01-2027-119261103153601628.htm
+109. Chính phủ — Bộ luật Lao động 45/2019/QH14: https://vanban.chinhphu.vn/?docid=198540&lang=vi&pageid=27160
+110. Chính phủ — Hướng dẫn căn cứ và cách tính tiền lương làm thêm giờ theo Bộ luật Lao động, Nghị định 145/2020/NĐ-CP: https://cms.baochinhphu.vn/can-cu-tinh-tien-luong-lam-them-gio-102261117150954364.htm
+111. Quốc hội — Luật An toàn, vệ sinh lao động 84/2015/QH13: https://vanban.chinhphu.vn/?classid=1&docid=180606&pageid=27160
+112. Chính phủ — Nghị định 44/2016/NĐ-CP về kiểm định kỹ thuật an toàn, huấn luyện an toàn vệ sinh lao động: https://vanban.chinhphu.vn/?docid=185117&pageid=27160
+113. DTiNews — Giá bán lẻ xăng dầu điều chỉnh từ 15 giờ ngày 24/12/2026, dẫn giá xăng E5/E10 và dầu diesel: https://dtinews.dantri.com.vn/vietnam-today/vietnam-raises-retail-fuel-prices-across-the-board-20261224150042949.htm
+114. Rydoo — Vietnam Mileage, mô tả các phương pháp hoàn trả chi phí sử dụng xe cá nhân; nguồn tham khảo thương mại, không phải văn bản pháp luật: https://www.rydoo.com/compliance/vietnam/vietnam-mileage/
+115. RGF HR Agent — HVAC Technician - Food Industry, tin tuyển dụng tháng 10/2026, mức 10–12 triệu đồng và yêu cầu công việc HVAC công nghiệp: https://www.rgf-hragent.asia/en/vietnam/hvac-technician-food-industry-SDG-124073
+116. RGF HR Agent — Industrial Refrigeration Technician, tin tuyển dụng tháng 10/2026, mức 10–13 triệu đồng và yêu cầu kỹ thuật điện lạnh công nghiệp: https://www.rgf-hragent.asia/en/vietnam/industrial-refrigeration-technician-ky-thuat-vien-dien-lanh-foods-SDG-109429
+117. Takumi Safety Vietnam — Danh mục giày và găng tay bảo hộ, giá bán công khai để tham khảo, không phải dự toán mua sắm: https://takumisafety.com.vn/en/
+118. An Toàn Nam Việt — Bảng giá tham khảo huấn luyện an toàn lao động theo nhóm, mức giá thay đổi theo số lượng và điều kiện: https://en.antoannamviet.com/chung-chi-huan-luyen-an-toan-lao-dong/
+119. Nam Phương — Bảng giá tham khảo phụ kiện bảo hộ lao động kỹ sư, cần đối chiếu tiêu chuẩn và báo giá thực tế: https://dongphucnamphuong.com/phu-kien-bao-ho-lao-dong-ky-su/
+
 ## 24. Nhật ký thay đổi
 
 | Phiên bản | Ngày | Nội dung |
@@ -2839,4 +2838,5 @@ Các nội dung này tiếp tục ở trạng thái OPEN/PROPOSED. Không dùng 
 | 1.2 | 25/12/2026 | Bổ sung nghiên cứu nhánh đối tác giới thiệu khách, đối soát hoa hồng và nhà thầu phụ; tách rõ với đội kỹ thuật nội bộ |
 | 1.3 | 25/12/2026 | Bổ sung số liệu thị trường thiết bị gia dụng có giới hạn phạm vi, benchmark giá dịch vụ công khai tại Việt Nam, dữ liệu lương JobOKO 2026 và khoảng trống khảo sát thực địa |
 | 1.4 | 25/12/2026 | Bổ sung so sánh mô hình đội nội bộ, nền tảng partner, trung tâm ủy quyền, hợp đồng bảo trì B2B và benchmark bảo hành dịch vụ |
-| 1.5 | 25/12/2026 | Bổ sung phân khúc hộ gia đình/căn hộ, cửa hàng/văn phòng, tòa nhà và nhà xưởng; so sánh B2C/B2B, mùa vụ, giả thuyết hành vi mua, đề xuất pilot và kế hoạch khảo sát thực địa |\n| 1.6 | 25/12/2026 | Bổ sung benchmark lương, bảo hiểm, lương tối thiểu 2027, OT, phương tiện, PPE, mô hình giá vốn Work Order, năng lực phục vụ và kế hoạch đo pilot |
+| 1.5 | 25/12/2026 | Bổ sung phân khúc hộ gia đình/căn hộ, cửa hàng/văn phòng, tòa nhà và nhà xưởng; so sánh B2C/B2B, mùa vụ, giả thuyết hành vi mua, đề xuất pilot và kế hoạch khảo sát thực địa |
+| 1.6 | 25/12/2026 | Bổ sung benchmark lương, bảo hiểm, lương tối thiểu 2027, OT, phương tiện, PPE, mô hình giá vốn Work Order, năng lực phục vụ và kế hoạch đo pilot |
