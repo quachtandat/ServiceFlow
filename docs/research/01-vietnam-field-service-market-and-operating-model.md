@@ -1,7 +1,7 @@
 # Nghiên cứu thị trường và mô hình vận hành dịch vụ kỹ thuật tại Việt Nam
 
 - Mã tài liệu: RSH-01
-- Phiên bản: 1.2
+- Phiên bản: 1.3
 - Ngày nghiên cứu: 25/12/2026
 - Trạng thái: Nghiên cứu bước đầu; chưa phải kết luận đại diện toàn ngành
 - Phạm vi: Dịch vụ kỹ thuật hiện trường, bảo trì nội bộ, bảo trì hệ thống/công trình; ưu tiên mô hình doanh nghiệp trực tiếp quản lý kỹ thuật viên
@@ -2037,7 +2037,122 @@ Luồng kiểm soát đề xuất:
 
 Do mô hình chính là đội nội bộ, các mục trên phải được đánh dấu là luồng mở rộng/để sau nếu doanh nghiệp chưa triển khai. Không đưa commission hay subcontractor payroll vào mô hình lương nhân viên nội bộ.
 
-## 19. Danh mục nguồn đã sử dụng
+## 19. Nghiên cứu thị trường và benchmark giá dịch vụ công khai tại Việt Nam
+
+### 19.1. Quy mô thị trường: chỉ sử dụng đúng phạm vi nguồn đo lường
+
+Vietnam News ngày 08/05/2026 dẫn dữ liệu Euromonitor cho biết thị trường dịch vụ chăm sóc thiết bị gia dụng tại Việt Nam, gồm sửa chữa, bảo trì và servicing, ước tính 7,07 triệu USD năm 2025, tăng 7,6% so với năm trước và dự báo khoảng 12,27 triệu USD vào năm 2028. Bài viết cũng dẫn nhận định nhu cầu có tính mùa vụ, cạnh tranh gồm thợ độc lập, nền tảng dịch vụ và doanh nghiệp mở rộng hậu mãi.
+
+**Giới hạn rất quan trọng:**
+- Đây là một phân khúc “home care equipment service”, không phải toàn bộ thị trường dịch vụ kỹ thuật tại nhà, HVAC thương mại, M&E, bảo trì nhà máy, sửa chữa công trình hoặc tổng thị trường field service.
+- Nguồn công khai hiện truy cập được là bài báo dẫn Euromonitor, chưa có bảng dữ liệu gốc/phương pháp phân khúc của Euromonitor để kiểm tra độc lập.
+- Không được dùng 7,07 triệu USD như TAM/SAM của ServiceFlow hoặc suy rộng thành quy mô toàn ngành.
+- Dự báo 2028 là dự báo của nguồn tại thời điểm bài báo, không phải kết quả đã xảy ra.
+- Chưa đủ dữ liệu công khai để tính quy mô thị trường mục tiêu ServiceFlow theo địa bàn, nhóm dịch vụ, số hộ/cơ sở, tần suất sử dụng và giá trị chi tiêu.
+
+### 19.2. Ví dụ bảng giá công khai — dịch vụ điều hòa
+
+Các mức dưới đây là giá niêm yết trên website tại thời điểm truy cập/nghiên cứu, không phải báo giá đã xác nhận qua giao dịch thực tế. Khác biệt về địa bàn, công suất, phạm vi vệ sinh, VAT, thời điểm cao điểm và điều kiện công trình làm các mức giá không hoàn toàn so sánh ngang nhau.
+
+| Đơn vị/nguồn | Hạng mục công khai | Giá công khai | Ghi chú phạm vi |
+|---|---|---:|---|
+| HCARE | Vệ sinh máy treo tường 1–1.5HP | 130.000đ/bộ | Có kiểm tra gas, không bao gồm nạp gas; website ghi VAT đã gồm |
+| HCARE | Vệ sinh máy treo tường 2–2.5HP | 200.000đ/bộ | Có kiểm tra gas, không bao gồm nạp gas |
+| HCARE | Vệ sinh máy âm trần/tủ đứng | 400.000đ/bộ | Giá theo nhóm thiết bị |
+| bTaskee | Vệ sinh máy treo tường dưới 2HP | Từ 216.000đ/lần | Giá “from”, không phải mức áp dụng mọi trường hợp |
+| bTaskee | Vệ sinh máy treo tường từ 2HP | Từ 245.000đ/lần | Phân nhóm theo công suất |
+| bTaskee | Vệ sinh cassette dưới 3HP | Từ 432.000đ/lần | Loại máy khác nên không so trực tiếp với máy treo tường |
+| FixME | Vệ sinh máy treo tường | 200.000đ/bộ | Nêu rõ giá có thể đổi theo khu vực, cuối tuần, giờ cao điểm và ngày lễ |
+| FixME | Vệ sinh cassette | 450.000đ/bộ | Giá hướng dẫn công khai |
+| Calibee | Vệ sinh tiêu chuẩn máy treo tường | 250.000đ/bộ | Trang giá ghi giá chưa gồm VAT |
+| Calibee | Vệ sinh cassette | 450.000–550.000đ/bộ | Tùy công suất và đường ống |
+| Calibee | Vệ sinh ống gió | 750.000–850.000đ/bộ | Phạm vi thiết bị khác |
+
+Nguồn cho bảng: HCARE, bTaskee, FixME và Calibee (danh mục nguồn 84–87). Giá HCARE hiển thị VAT đã gồm; Calibee ghi giá chưa gồm VAT; FixME ghi rõ có thể thay đổi theo thời điểm/địa bàn. Cần kiểm tra lại trước khi sử dụng làm bảng giá cạnh tranh.
+
+### 19.3. Ví dụ bảng giá sửa chữa điện/nước và lắp đặt
+
+HCARE công khai một số đơn giá:
+- Thay ổ cắm/công tắc: 80.000đ/điểm, chưa gồm thiết bị.
+- Thay/lắp đèn: 80.000đ/bộ, chưa gồm đèn.
+- Thay aptomat: 180.000đ/cái, chưa gồm thiết bị.
+- Kiểm tra và dò chập điện tối đa 1 giờ: 300.000đ/lần; lỗi âm tường báo giá sau kiểm tra.
+- Sửa vòi nước rò: 100.000đ/bộ.
+- Thay vòi lavabo/bếp/vòi sen: 150.000đ/bộ, chưa gồm vòi.
+- Thông tắc lavabo/bồn rửa: 350.000đ/lần; trường hợp nặng phải tháo ống được báo giá trước.
+- Thông tắc bồn cầu: 550.000đ/lần.
+
+Eworkee công khai ví dụ giá lắp đặt:
+- Lắp máy giặt: 145.000đ.
+- Lắp bình nước nóng trực tiếp: 145.000đ.
+- Lắp bình gián tiếp dưới 30 lít: 160.000đ.
+- Lắp quạt trần thông thường: 220.000đ.
+
+Các bảng giá này thường tách tiền công khỏi vật tư/thiết bị, hoặc nêu điều kiện giới hạn phạm vi. Đây là bằng chứng quan trọng cho thiết kế báo giá: phải thể hiện rõ đơn giá nhân công, vật tư chưa bao gồm, giới hạn thời lượng/phạm vi, phí phát sinh và điều kiện khảo sát.
+
+### 19.4. Benchmark tiền công không đồng nghĩa với giá bán
+
+Không được lấy giá bán một lần vệ sinh điều hòa (ví dụ 200.000đ) trừ lương tháng chia cho số ngày làm để kết luận lợi nhuận. Giá bán phải bù đủ:
+- Tiền lương và các khoản doanh nghiệp chịu theo quy định.
+- Thời gian di chuyển, chuẩn bị, nhận/trả vật tư và thời gian không có việc.
+- Vật tư tiêu hao, hóa chất, khăn/bạt, bảo hộ và dụng cụ.
+- Phương tiện, nhiên liệu, gửi xe, khấu hao/bảo trì phương tiện.
+- Chi phí điều phối, chăm sóc khách hàng, bán hàng, quản lý và văn phòng.
+- Thuế, phí thanh toán, chiết khấu/nền tảng nếu có.
+- Bảo hành, làm lại, khiếu nại và rủi ro mùa vụ.
+- Lợi nhuận mục tiêu và dự phòng biến động.
+
+Một dịch vụ giá thấp có thể có lãi nếu có mật độ đơn cao, tuyến đường ngắn, quy trình chuẩn và tỷ lệ làm lại thấp; nhưng có thể lỗ nếu mỗi đơn chỉ một thiết bị, xa khu vực, thời gian chờ dài hoặc phải quay lại. Đây là suy luận unit economics từ cấu trúc chi phí, không phải số liệu lợi nhuận thực tế của các doanh nghiệp được nêu.
+
+### 19.5. Dữ liệu lương kỹ thuật 2026–2027 từ JobOKO
+
+Báo cáo JobOKO 2026–2027 cho biết phân tích 594.993 tin tuyển dụng trong 10 tháng đầu năm 2026, kết hợp khảo sát 1.012 quản lý/chuyên viên nhân sự và 1.380 người lao động. Báo cáo lưu ý dữ liệu nền tảng chủ yếu phản ánh nhu cầu tuyển dụng lao động có bằng cấp/chuyên môn và khối doanh nghiệp ngoài nhà nước.
+
+Bảng lương theo vị trí và số năm kinh nghiệm cho thấy các khoảng trung vị tối thiểu/tối đa như sau:
+
+| Vị trí | Dưới 1 năm | 1–3 năm | 3–5 năm | Trên 5 năm |
+|---|---:|---:|---:|---:|
+| Nhân viên kỹ thuật điện lạnh | 9–14 triệu | 10–15 triệu | 15–22 triệu | 16,5–25 triệu |
+| Nhân viên kỹ thuật tòa nhà | 8,5–11 triệu | 10–12,5 triệu | 12–15 triệu | 17,48–21 triệu |
+| Nhân viên bảo trì điện | 9–13 triệu | 10–15 triệu | 13–17 triệu | 15–20 triệu |
+| Nhân viên bảo trì cơ khí | 10–15 triệu | 11–15 triệu | 13–20 triệu | 18–23 triệu |
+
+Đơn vị: đồng/tháng. Đây là các cặp P50-Min/P50-Max theo cách định nghĩa của báo cáo, không phải một khoảng lương chuẩn pháp lý, cũng không phải mức lương trung bình đã kiểm chứng tại Hải Phòng. Không được dùng trực tiếp làm bảng lương ServiceFlow khi chưa phân tích địa bàn, kỹ năng, phụ cấp, overtime, thưởng, bảo hiểm và mô tả công việc.
+
+### 19.6. Cách sử dụng benchmark giá cho ServiceFlow
+
+Đề xuất xây dựng bộ dữ liệu benchmark có cấu trúc, không chép nguyên bảng giá đối thủ:
+- Dịch vụ chuẩn hóa và đơn vị tính.
+- Loại thiết bị, công suất, model hoặc điều kiện hiện trường.
+- Phạm vi công việc bao gồm/không bao gồm.
+- Số người và thời lượng chuẩn.
+- Vật tư/thiết bị khách tự mua hay doanh nghiệp cung cấp.
+- Phí kiểm tra, phí di chuyển, phí ngoài giờ/khu vực xa.
+- Điều kiện VAT và thời hạn hiệu lực giá.
+- Chính sách bảo hành và phạm vi bảo hành.
+- Ngày truy cập, địa bàn, nguồn công khai và trạng thái xác minh.
+- Giá niêm yết, giá khuyến mãi, giá từ, giá sau khảo sát phải là các loại dữ liệu khác nhau.
+
+Không dùng một mức giá “thị trường” duy nhất nếu khác nhau về chất lượng, quy trình, thời gian, bảo hành và phạm vi vật tư.
+
+### 19.7. Những khoảng trống cần khảo sát thực địa
+
+1. Bảng giá thực tế theo Hải Phòng và các khu vực ServiceFlow dự kiến hoạt động.
+2. Giá dịch vụ dân dụng so với hợp đồng doanh nghiệp/tòa nhà/nhà xưởng.
+3. Tỷ lệ khách mua vệ sinh định kỳ, sửa chữa theo sự cố và hợp đồng bảo trì.
+4. Số đơn/ca thực tế theo loại dịch vụ, tuyến đường và mùa vụ.
+5. Thời gian thực hiện, thời gian di chuyển, tỷ lệ khách vắng mặt và tỷ lệ phát sinh.
+6. Tỷ lệ chấp thuận báo giá sau kiểm tra.
+7. Chi phí vật tư tiêu hao và linh kiện theo từng loại dịch vụ.
+8. Tỷ lệ làm lại/bảo hành và chi phí thực tế.
+9. Mức lương, phụ cấp, chi phí doanh nghiệp chịu và chính sách thưởng ở địa bàn mục tiêu.
+10. Chi phí phương tiện, nhiên liệu, bảo trì xe, công cụ và thiết bị đo.
+11. Tỷ lệ khách hàng doanh nghiệp yêu cầu hợp đồng, hóa đơn, SLA và hồ sơ an toàn.
+12. Giá trị hợp đồng bảo trì định kỳ và điều kiện thanh toán.
+
+Các dữ liệu này cần thu thập qua báo giá thật, phỏng vấn doanh nghiệp/khách hàng, hồ sơ Work Order và pilot có ghi nhận chi phí. Website công khai không thay thế dữ liệu giao dịch thực tế.
+
+## 20. Danh mục nguồn đã sử dụng
 
 1. Đồng Hồ Hải Triều — Tuyển dụng kỹ thuật viên điện/điện lạnh nội bộ: https://tuyendung.donghohaitrieu.com/ky-thuat-vien-dien-dien-lanh
 2. TopCV — Black Pearl, kỹ thuật điện nước Hải Phòng: https://www.topcv.vn/viec-lam/nhan-vien-ky-thuat-dien-nuoc/2235897.html
@@ -2129,7 +2244,15 @@ Do mô hình chính là đội nội bộ, các mục trên phải được đá
 81. Công báo Chính phủ — Luật Thuế giá trị gia tăng 48/2024/QH15: https://congbao.chinhphu.vn/van-ban/luat-so-48-2024-qh15-43576.htm
 82. Công báo Chính phủ — Nghị định 123/2020/NĐ-CP về hóa đơn, chứng từ, đọc cùng sửa đổi hiện hành: https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-123-2020-nd-cp-32290.htm
 
-## 20. Nhật ký thay đổi
+83. Vietnam News, 08/05/2026 — After-sales service for home appliances emerges as lucrative market in Việt Nam; bài báo dẫn ước tính Euromonitor cho phân khúc thiết bị gia dụng: https://vietnamnews.vn/economy/1780894/after-sales-service-for-home-appliances-emerges-as-lucrative-market-in-viet-nam.html
+84. HCARE — Bảng giá dịch vụ vệ sinh, sửa chữa điện/nước; có ghi VAT và phạm vi một số dịch vụ: https://hcarevietnam.vn/en/price-list
+85. bTaskee — Bảng giá vệ sinh máy lạnh theo loại máy/công suất: https://www.btaskee.com/en-VN/air-conditioner-cleaning/
+86. FixME — Giá vệ sinh/lắp đặt/sửa máy lạnh, điều kiện biến động theo địa bàn và khung giờ: https://fixmeapp.vn/en/air-conditioner-repair/
+87. Calibee — Bảng giá máy lạnh treo tường/cassette/ống gió, ghi chú VAT và phạm vi bảo hành: https://calibee.com/en/aircon-cleaning/
+88. Eworkee — Bảng giá lắp đặt máy giặt, bình nước nóng và quạt: https://eworkee.com/en/dich-vu
+89. JobOKO — Báo cáo Thị trường Tuyển dụng, Việc làm 2027, dữ liệu 2026; phương pháp 594.993 tin tuyển dụng và khảo sát nhân sự/người lao động: https://f-vn.joboko.com/docs/bao-cao-thi-truong-2026-2027/VI_%5BJobOKO%5D_bao_cao_thi_truong_tuyen_dung_2027.pdf
+
+## 21. Nhật ký thay đổi
 
 | Phiên bản | Ngày | Nội dung |
 |---|---|---|
@@ -2145,3 +2268,4 @@ Do mô hình chính là đội nội bộ, các mục trên phải được đá
 | 1.0 | 25/12/2026 | Bổ sung quản lý tài sản khách hàng, lịch sử thiết bị, bảo trì phòng ngừa/khắc phục, nghiệm thu, chất lượng, khiếu nại và bảo vệ dữ liệu cá nhân |
 | 1.1 | 25/12/2026 | Bổ sung KPI, dashboard, tích hợp ERP/CRM/ngân hàng/bản đồ, đối soát, an toàn thông tin, quản trị dữ liệu và lộ trình trưởng thành |
 | 1.2 | 25/12/2026 | Bổ sung nghiên cứu nhánh đối tác giới thiệu khách, đối soát hoa hồng và nhà thầu phụ; tách rõ với đội kỹ thuật nội bộ |
+| 1.3 | 25/12/2026 | Bổ sung số liệu thị trường thiết bị gia dụng có giới hạn phạm vi, benchmark giá dịch vụ công khai tại Việt Nam, dữ liệu lương JobOKO 2026 và khoảng trống khảo sát thực địa |
