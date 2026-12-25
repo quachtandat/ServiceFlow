@@ -24,6 +24,7 @@ ServiceFlow là hệ thống quản lý hoạt động cung cấp dịch vụ k�
 | 10 | [Rà soát tính nhất quán bộ tài liệu BA](docs/10-document-consistency-audit.md) | Rà soát cấu trúc và truy vết; chưa phải xác nhận nghiệp vụ |
 | 11 | [GOV-02 — Bộ công cụ khảo sát AS-IS/TO-BE và xác nhận nghiệp vụ](docs/11-as-is-to-be-discovery-kit.md) | Bộ câu hỏi 8 workshop, biểu mẫu khảo sát và ma trận truy vết đủ 153 mã OPEN; chưa có kết quả phỏng vấn |
 | 12 | [GOV-03 — Kế hoạch khảo sát thực địa và Pilot Validation](docs/12-field-pilot-validation-plan.md) | Kế hoạch đo dữ liệu WO, thời gian, vật tư, giá vốn, lãi góp, chất lượng và cổng đánh giá; chưa có pilot thực tế |
+| 13 | [QA-BA-02 — Rà soát mức sẵn sàng pilot](docs/13-pilot-readiness-audit.md) | Rà soát cấu trúc GOV-03, tính nhất quán, blocker và điều kiện trước pilot; chưa phải kết quả pilot |
 | BA-10 | Mô hình dữ liệu và thiết kế kỹ thuật | Chưa bắt đầu; chỉ thực hiện sau khi rà soát các tài liệu nghiệp vụ |
 
 ## Sổ quyết định và kế hoạch xác nhận
@@ -35,6 +36,8 @@ ServiceFlow là hệ thống quản lý hoạt động cung cấp dịch vụ k�
 [GOV-02 — Bộ công cụ khảo sát AS-IS/TO-BE và xác nhận nghiệp vụ](docs/11-as-is-to-be-discovery-kit.md) cung cấp câu hỏi theo 8 phiên, mẫu process walk-through, TO-BE, Evidence Register, Decision Log và ma trận gán đủ 153 mã OPEN BA-01–BA-09 vào câu hỏi/phỏng vấn. 22 mã RSH-OPEN được giữ riêng; tài liệu chưa ghi nhận workshop hoặc quyết định thực tế.
 
 [GOV-03 — Kế hoạch khảo sát thực địa và Pilot Validation](docs/12-field-pilot-validation-plan.md) quy định đơn vị phân tích, cách chọn mẫu, từ điển sự kiện thời gian, dữ liệu WO, đối soát vật tư, phương pháp tính giá vốn/lãi góp, kiểm soát chất lượng dữ liệu và các cổng quyết định G0–G5. Đây là kế hoạch chuẩn bị; chưa có pilot, số liệu thực tế hoặc ngưỡng đánh giá được doanh nghiệp phê duyệt.
+
+[QA-BA-02 — Rà soát mức sẵn sàng pilot](docs/13-pilot-readiness-audit.md) xác nhận GOV-03 đủ cấu trúc để chuẩn bị, nhưng chưa đủ điều kiện triển khai thực tế do chưa có phạm vi/phê duyệt, dữ liệu, phương pháp costing và tiêu chí pilot được duyệt. AUD-010 vẫn là blocker trước BA-10.
 
 ## Nguyên tắc phát triển
 
