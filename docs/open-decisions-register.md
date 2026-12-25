@@ -2,7 +2,7 @@
 
 - Mã tài liệu: REG-OPEN-01
 - Tên hệ thống: ServiceFlow
-- Phiên bản: 0.3
+- Phiên bản: 0.4
 - Trạng thái: Sổ tổng hợp các quyết định chưa được xác nhận
 - Ngày lập: 24/12/2026
 - Phạm vi nguồn: BA-01 đến BA-09
@@ -274,6 +274,14 @@ Các mục dưới đây được phát hiện trong nghiên cứu RSH-01 phiên
 | RSH-OPEN-012 | Cách ghi nhận và quy thuộc chi phí bảo hành/làm lại | Chất lượng, giá vốn, đánh giá nhân sự | Quy tắc phân loại nguyên nhân và quy trình duyệt chi phí | OPEN |
 | RSH-OPEN-013 | Ngưỡng sử dụng năng lực, SLA và điều kiện nhận việc khẩn cấp/ngoài giờ | Điều phối, OT, chất lượng | Mục tiêu SLA, lịch trực, quy tắc ưu tiên và chính sách OT | OPEN |
 | RSH-OPEN-014 | Phạm vi công việc đội nội bộ đủ năng lực thực hiện và công việc phải chuyển đơn vị chuyên môn | Danh mục dịch vụ, an toàn, trách nhiệm | Ma trận dịch vụ-năng lực-chứng chỉ-thiết bị-rủi ro | OPEN |
+| RSH-OPEN-015 | Bảng giá theo nhóm dịch vụ, công suất, địa bàn và điều kiện phục vụ | Giá bán, báo giá, doanh thu | Bảng giá có phạm vi, VAT, điều kiện và ngày hiệu lực | OPEN |
+| RSH-OPEN-016 | Cách tách phí kiểm tra, di chuyển, công sửa, linh kiện và vật tư | Báo giá, nghiệm thu, hóa đơn | Cấu trúc giá và quy tắc báo giá được duyệt | OPEN |
+| RSH-OPEN-017 | Chiết khấu theo số lượng/khách B2B và thẩm quyền duyệt | Báo giá, hợp đồng, lãi góp | Chính sách chiết khấu và ma trận phê duyệt | OPEN |
+| RSH-OPEN-018 | Cơ sở phân bổ chi phí tuyến, chi phí chung và công suất nhàn rỗi | Giá vốn, báo cáo quản trị | Chính sách costing và dữ liệu đối soát | OPEN |
+| RSH-OPEN-019 | Ngưỡng lãi góp/điểm hòa vốn và tiêu chí nhận hoặc từ chối việc | Định giá, điều phối, kinh doanh | Mục tiêu tài chính và quy tắc phê duyệt | OPEN |
+| RSH-OPEN-020 | Quy tắc đo doanh thu ghi nhận, tiền thu, khách trả trước và công nợ theo Work Order | Kế toán, dòng tiền, báo cáo | Quy trình đối soát doanh thu/thu tiền và ý kiến kế toán | OPEN |
+| RSH-OPEN-021 | Cách quy thuộc chi phí bảo hành/làm lại và xử lý nguyên nhân | Chất lượng, giá vốn, trách nhiệm | Quy tắc phân loại nguyên nhân và duyệt chi phí | OPEN |
+| RSH-OPEN-022 | Cỡ mẫu, thời gian pilot và tiêu chí mở rộng theo nhóm dịch vụ | Nghiên cứu thị trường, vận hành | Kế hoạch pilot và tiêu chí đánh giá được duyệt | OPEN |
 
 ## 5. Trường thông tin cần bổ sung khi doanh nghiệp ra quyết định
 
@@ -321,4 +329,4 @@ Chưa chuyển sang mô hình dữ liệu/thiết kế kỹ thuật cho đến k
 | Phiên bản | Ngày | Nội dung |
 |---|---|---|
 | 0.2 | 24/12/2026 | Chuẩn hóa sổ quyết định; trích xuất đúng các dòng OPEN từ BA-01 đến BA-09 và giữ nguyên mã nguồn |
-| 0.3 | 25/12/2026 | Bổ sung 14 câu hỏi mở từ nghiên cứu RSH-01 về chi phí lao động, phương tiện, PPE, năng lực phục vụ, phân bổ chi phí và chất lượng; tách riêng khỏi 153 mục BA-01 đến BA-09 |
+| 0.3 | 25/12/2026 | Bổ sung 14 câu hỏi mở từ nghiên cứu RSH-01 về chi phí lao động, phương tiện, PPE, năng lực phục vụ, phân bổ chi phí và chất lượng; tách riêng khỏi 153 mục BA-01 đến BA-09 |\n| 0.4 | 25/12/2026 | Bổ sung 8 câu hỏi mở về bảng giá, cấu trúc phí, chiết khấu B2B, costing, điểm hòa vốn, doanh thu/thu tiền, bảo hành và pilot unit economics |
