@@ -1,6 +1,6 @@
 # SYSTEM_MAP — Bản đồ tài liệu và hệ thống ServiceFlow
 
-- Phiên bản: 1.8
+- Phiên bản: 1.9
 - Cập nhật: 25/12/2026
 - Trạng thái repository: Đang xây dựng bộ tài liệu nghiệp vụ; chưa có source code ứng dụng.
 
@@ -163,6 +163,10 @@ Khi một nguồn thay đổi, phải rà soát các yêu cầu tham chiếu ngu
 ## 10.2. GOV-04 — Bộ biểu mẫu ghi nhận dữ liệu vận hành và tài chính
 
 `docs/14-operational-and-financial-data-capture-forms.md` cung cấp biểu mẫu thu thập Evidence Register, Work Order, phạm vi/version báo giá, nhật ký thời gian, vật tư, phải thu/thu tiền, bàn giao tiền mặt, đối soát ngân hàng, tạm ứng/hoàn ứng, mua hàng/nhận hàng/công nợ nhà cung cấp, giá vốn WO, bảo hành/làm lại, discrepancy và correction log. Đây là biểu mẫu khảo sát đề xuất; không thay thế chứng từ kế toán hoặc quy trình nội bộ và chưa được doanh nghiệp phê duyệt. Đọc cùng GOV-02 và GOV-03 trước khi sử dụng.
+
+## 10.3. QA-BA-03 — Rà soát bộ biểu mẫu GOV-04
+
+`docs/15-data-capture-forms-audit.md` ghi nhận kiểm tra cấu trúc và nhóm biểu mẫu GOV-04: Evidence, Work Order, thời gian, vật tư, thu tiền, tiền mặt, ngân hàng, tạm ứng, mua hàng, công nợ, costing, hậu mãi và data quality. Báo cáo chỉ xác nhận nội dung tài liệu; chưa có kiểm thử người dùng, dữ liệu pilot hoặc phê duyệt của doanh nghiệp.
 
 ## 11. Ánh xạ quy trình sang phân hệ
 
