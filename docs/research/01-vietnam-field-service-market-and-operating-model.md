@@ -1,7 +1,7 @@
 # Nghiên cứu thị trường và mô hình vận hành dịch vụ kỹ thuật tại Việt Nam
 
 - Mã tài liệu: RSH-01
-- Phiên bản: 1.1
+- Phiên bản: 1.2
 - Ngày nghiên cứu: 25/12/2026
 - Trạng thái: Nghiên cứu bước đầu; chưa phải kết luận đại diện toàn ngành
 - Phạm vi: Dịch vụ kỹ thuật hiện trường, bảo trì nội bộ, bảo trì hệ thống/công trình; ưu tiên mô hình doanh nghiệp trực tiếp quản lý kỹ thuật viên
@@ -1867,7 +1867,177 @@ Dữ liệu danh mục phải có quy trình tạo, duyệt, ngừng hiệu lự
 
 Các quyết định này cần workshop với ban giám đốc, vận hành, kế toán, nhân sự và người phụ trách CNTT/bảo vệ dữ liệu. Không tự gán ngưỡng KPI, uptime hoặc RTO/RPO.
 
-## 18. Danh mục nguồn đã sử dụng
+## 18. Nghiên cứu chuyên sâu: đối tác giới thiệu khách và nhà thầu phụ (luồng mở rộng)
+
+### 18.1. Phạm vi áp dụng trong mô hình ServiceFlow
+
+Mô hình chính đã xác định là doanh nghiệp trực tiếp quản lý đội kỹ thuật viên nội bộ. Vì vậy:
+- Nhân viên kỹ thuật nội bộ là nguồn lực thực hiện dịch vụ chính.
+- Đối tác giới thiệu khách hàng chỉ là kênh tạo cơ hội kinh doanh, không mặc nhiên được quyền báo giá, ký hợp đồng, thu tiền hoặc thực hiện dịch vụ thay công ty.
+- Nhà thầu phụ/đơn vị kỹ thuật ngoài chỉ được dùng khi doanh nghiệp phê duyệt nhu cầu và phạm vi; không đồng nhất với nhân viên nội bộ.
+- Hoa hồng giới thiệu, tiền công nhân viên và phí nhà thầu phụ là ba bản chất giao dịch khác nhau, phải theo dõi và đối soát riêng.
+
+### 18.2. Bằng chứng công khai về cách chương trình giới thiệu khách vận hành
+
+Một số chương trình doanh nghiệp công khai cung cấp bằng chứng về các cách ghi nhận và tính hoa hồng:
+- VIETAXES mô tả hoa hồng định kỳ dựa trên phí dịch vụ khách thực trả, đối soát hằng tháng; ghi nhận khách cùng người giới thiệu ngay từ lần liên hệ đầu tiên; thỏa thuận tỷ lệ và thời hạn trước khi bắt đầu. Chương trình cũng nêu cộng tác viên không báo giá/thu tiền thay đơn vị cung cấp dịch vụ.
+- Tech5S công khai ví dụ hoa hồng theo bậc dựa trên giá trị hợp đồng và có thể tính cho gia hạn/mua thêm của khách được giới thiệu; tỷ lệ cụ thể là chính sách của doanh nghiệp đó, không phải chuẩn thị trường.
+- Webdesigner.vn công khai ví dụ tính hoa hồng theo phần trăm giá trị trước thuế và cửa sổ ghi nhận khách; đây là ví dụ ngành dịch vụ khác, chỉ dùng để hiểu cách thiết kế attribution.
+- CNC Yên Thành công khai chương trình cộng tác viên cho doanh nghiệp cung cấp máy CNC/linh kiện và dịch vụ sửa chữa/bảo trì; mô tả điều kiện ghi nhận khách giới thiệu, giới hạn cộng tác viên không thu tiền khách. Đây là ví dụ gần ngành kỹ thuật hơn, nhưng không đủ dữ liệu để xác định mức hoa hồng phổ biến.
+
+Các ví dụ trên là bằng chứng chính sách của từng đơn vị, không phải khảo sát đại diện ngành và không chứng minh ServiceFlow nên dùng cùng tỷ lệ hoặc thời hạn.
+
+### 18.3. Các mô hình hoa hồng có thể xem xét
+
+| Mô hình | Cơ sở tính | Điểm cần kiểm soát |
+|---|---|---|
+| Phí cố định cho lead đủ điều kiện | Mỗi lead đáp ứng điều kiện đã xác minh | Định nghĩa lead hợp lệ, trùng khách, lead giả |
+| Thưởng khi ký hợp đồng | Hợp đồng đã ký/đủ điều kiện | Hợp đồng có thể hủy, chưa thu tiền hoặc phát sinh hoàn tiền |
+| Phần trăm trên tiền dịch vụ thực thu | Tiền khách đã thanh toán và được đối soát | Thu nhiều lần, giảm giá, hoàn tiền, thuế và công nợ |
+| Phần trăm trên doanh thu đủ điều kiện | Doanh thu theo định nghĩa hợp đồng/kế toán | Không nhầm với tiền thu hoặc doanh thu chưa đủ điều kiện |
+| Hoa hồng định kỳ | Các khoản thu của khách trong thời hạn thỏa thuận | Gia hạn, mua thêm, khách đổi pháp nhân, chấm dứt |
+| Chia sẻ doanh thu theo hợp đồng | Phần doanh thu hoặc biên đóng góp được thỏa thuận | Chi phí trực tiếp, chi phí chung, rủi ro và trách nhiệm cung cấp dịch vụ |
+
+Không có cơ sở để chọn mô hình hoặc tỷ lệ cho ServiceFlow trước khi xác định kênh đối tác và thỏa thuận thương mại.
+
+### 18.4. Quy tắc ghi nhận nguồn giới thiệu và attribution
+
+Mỗi cơ hội khách hàng cần lưu:
+- Partner ID/người giới thiệu.
+- Thời điểm giới thiệu.
+- Kênh và bằng chứng giới thiệu.
+- Thông tin khách tối thiểu cần thiết.
+- Trạng thái xác minh lead.
+- Lịch sử khách đã tồn tại hay chưa.
+- Quy tắc xử lý nhiều đối tác cùng giới thiệu.
+- Người xác nhận nguồn và thời điểm xác nhận.
+- Hợp đồng/Work Order/doanh thu đủ điều kiện liên quan.
+- Trạng thái hoa hồng: chưa đủ điều kiện, chờ đối soát, được duyệt, đã chi, bị điều chỉnh.
+
+Quy tắc attribution phải có trước khi chạy chương trình. Không tự động gán hoa hồng cho người đầu tiên nhập dữ liệu nếu chưa kiểm tra khách trùng, nguồn hiện hữu hoặc thỏa thuận trước đó.
+
+### 18.5. Cơ sở tính và đối soát hoa hồng
+
+Nếu doanh nghiệp chọn mô hình tính trên tiền thực thu, quy trình đề xuất:
+1. Khách được ghi nhận nguồn giới thiệu.
+2. Hợp đồng/Work Order liên kết với khách và đối tác.
+3. Hệ thống xác định khoản thu khách hàng đủ điều kiện.
+4. Trừ các khoản không thuộc cơ sở tính theo thỏa thuận (ví dụ thuế, hoàn tiền, khoản thu hộ hoặc chi phí được hoàn lại nếu hợp đồng quy định).
+5. Tính hoa hồng theo tỷ lệ và thời hạn hiệu lực.
+6. Đối soát theo kỳ, liệt kê từng khách, hóa đơn/khoản thu, số tiền làm căn cứ, tỷ lệ và khoản hoa hồng.
+7. Đối tác xác nhận/đề nghị điều chỉnh trong thời hạn thỏa thuận.
+8. Người có thẩm quyền duyệt.
+9. Kế toán kiểm tra hồ sơ thuế/chứng từ và thực hiện thanh toán.
+10. Ghi nhận trạng thái đã chi và chứng từ thanh toán.
+
+Cần quy định rõ:
+- Tính theo giá trị trước thuế hay sau thuế.
+- Thu một phần có được tính phần tương ứng hay phải chờ đủ.
+- Xử lý công nợ, hoàn tiền, giảm giá, hủy hợp đồng.
+- Khách mua thêm/gia hạn có tiếp tục thuộc nguồn giới thiệu không.
+- Nhiều đối tác cùng tham gia thì phân chia ra sao.
+- Thời gian đối tác được hưởng.
+- Điều kiện chấm dứt và xử lý hoa hồng đã phát sinh nhưng chưa thanh toán.
+
+Không để hệ thống vừa ghi nhận hoa hồng theo hóa đơn vừa ghi nhận lần nữa theo khoản thu; cần một cơ sở tính duy nhất theo hợp đồng và đối soát chống trùng.
+
+### 18.6. Nhà thầu phụ: kiểm soát như nhà cung cấp dịch vụ
+
+Nhà thầu phụ không phải nhân viên nội bộ. Hồ sơ cần xem xét:
+- Pháp nhân/cá nhân, thông tin đăng ký và đại diện.
+- Năng lực, kinh nghiệm, giấy phép/chứng chỉ cần thiết.
+- Phạm vi dịch vụ được phép nhận.
+- Khu vực, thời gian, khả năng huy động.
+- Bảo hiểm, an toàn và trách nhiệm đối với người lao động của nhà thầu.
+- Hợp đồng khung, đơn giá, điều kiện nghiệm thu và thanh toán.
+- Bảo mật, dữ liệu khách hàng và tài sản được tiếp cận.
+- Trách nhiệm bảo hành, sửa lại và bồi thường theo thỏa thuận/pháp luật.
+- Lịch sử chất lượng, vi phạm và đánh giá sau công việc.
+
+Luồng kiểm soát đề xuất:
+1. Phát sinh nhu cầu ngoài năng lực/lịch đội nội bộ.
+2. Xác minh lý do và phê duyệt sử dụng nhà thầu.
+3. Chọn nhà thầu đủ năng lực và kiểm tra xung đột lợi ích.
+4. Phát hành yêu cầu công việc/đơn đặt dịch vụ hoặc hợp đồng.
+5. Chia sẻ thông tin khách ở mức tối thiểu cần thiết.
+6. Nhà thầu xác nhận nhân sự, thời gian, vật tư và điều kiện an toàn.
+7. Theo dõi thực hiện, thay đổi phạm vi và sự cố.
+8. Nghiệm thu độc lập theo tiêu chí.
+9. Đối chiếu hóa đơn/chứng từ và điều khoản thanh toán.
+10. Ghi chi phí nhà thầu vào Work Order và đánh giá chất lượng.
+
+### 18.7. Căn cứ pháp lý hợp đồng cần phân biệt
+
+**Bộ luật Dân sự 2015 — hợp đồng dịch vụ, Điều 513–521:**
+- Hợp đồng dịch vụ là thỏa thuận bên cung ứng thực hiện công việc và bên sử dụng trả tiền.
+- Bên cung ứng có nghĩa vụ thực hiện đúng chất lượng, số lượng, thời hạn, địa điểm và thỏa thuận; không được giao người khác thực hiện thay nếu không có sự đồng ý của bên sử dụng dịch vụ.
+- Cần rà soát điều khoản chất lượng, thời hạn, bảo mật, cung cấp thông tin, quyền đơn phương chấm dứt và trách nhiệm bồi thường theo trường hợp.
+
+**Luật Thương mại 2005 — môi giới thương mại và đại lý thương mại:**
+- Điều 150 mô tả môi giới thương mại: bên trung gian kết nối/đàm phán/giao kết và hưởng thù lao theo hợp đồng môi giới.
+- Điều 166 mô tả đại lý thương mại: bên đại lý nhân danh chính mình thực hiện hoạt động theo thỏa thuận để hưởng thù lao.
+- Điều 168 yêu cầu hợp đồng đại lý bằng văn bản hoặc hình thức có giá trị pháp lý tương đương.
+- Điều 171 quy định thù lao đại lý có thể là hoa hồng hoặc chênh lệch giá theo trường hợp.
+- Không nên gọi mọi cộng tác viên giới thiệu là “đại lý” nếu bản chất thỏa thuận không phải quan hệ đại lý thương mại. Phân loại pháp lý cần luật sư/kế toán rà soát.
+
+**Thuế và chứng từ:**
+- Khoản chi hoa hồng cho cá nhân, doanh nghiệp hoặc nhà thầu có thể có cách xử lý thuế/chứng từ khác nhau theo tư cách người nhận và bản chất hợp đồng.
+- Không áp dụng máy móc một tỷ lệ khấu trừ thuế cho mọi đối tác. Thông tư 111/2013/TT-BTC đã có các văn bản sửa đổi/hợp nhất; phải rà soát quy định đang hiệu lực tại ngày chi trả, loại người nhận và tình trạng đăng ký thuế.
+- Nhà thầu là doanh nghiệp/cá nhân kinh doanh có thể có nghĩa vụ hóa đơn/thuế riêng; cần kế toán xác nhận theo tư cách pháp lý và loại dịch vụ.
+- ServiceFlow nên lưu hồ sơ thuế/chứng từ thanh toán, nhưng không tự tính/khấu trừ khi chưa có rule pháp lý đã xác minh.
+
+### 18.8. Kiểm soát xung đột lợi ích và chống gian lận
+
+- Người nhập nguồn khách không tự duyệt nguồn của chính mình nếu có tranh chấp.
+- Người tạo bảng hoa hồng không tự duyệt và tự thanh toán.
+- Không cho phép thay đổi Partner ID sau khi hợp đồng đã ký mà không có lý do và phê duyệt.
+- Phát hiện khách trùng theo số điện thoại/email/mã số thuế/địa chỉ nhưng không tự gộp hồ sơ khi chưa xác minh.
+- Ghi log điều chỉnh cơ sở tính, tỷ lệ, thời hạn và người nhận.
+- Không chi hoa hồng khi hợp đồng bị hủy, tiền chưa thu hoặc khoản thu đã hoàn lại nếu thỏa thuận quy định không đủ điều kiện.
+- Không cho phép đối tác cam kết giá, chất lượng, thời hạn hoặc chính sách bảo hành vượt thẩm quyền.
+- Không cho đối tác nhận tiền khách nếu mô hình không cho phép; ưu tiên khách thanh toán trực tiếp công ty.
+- Quản lý quyền truy cập dữ liệu khách hàng và nghĩa vụ bảo mật.
+
+### 18.9. Dữ liệu cần có trong ServiceFlow nếu triển khai luồng mở rộng
+
+- Partner: hồ sơ, loại đối tác, trạng thái, thông tin pháp lý.
+- Referral Lead: khách, người giới thiệu, thời điểm, nguồn, bằng chứng và trạng thái xác minh.
+- Referral Agreement: mô hình tính, cơ sở tính, tỷ lệ/giá trị, thời hạn, ngoại lệ và hiệu lực.
+- Commission Accrual: từng khoản hoa hồng phát sinh, nguồn doanh thu/tiền thu, trạng thái và kỳ đối soát.
+- Commission Statement: bảng đối soát theo kỳ, điều chỉnh và xác nhận.
+- Commission Payment: phê duyệt, chứng từ thuế và thanh toán.
+- Subcontractor: hồ sơ năng lực, chứng chỉ, hợp đồng, khu vực và lịch sử chất lượng.
+- Subcontract Work Order: phạm vi, giá, nhân lực, nghiệm thu, chứng từ và bảo hành.
+- Vendor Bill/Service Acceptance: hóa đơn, biên bản nghiệm thu và liên kết giá vốn Work Order.
+
+Đây là khái niệm nghiệp vụ cho nhánh mở rộng; không đưa vào luồng mặc định của nhân viên nội bộ.
+
+### 18.10. Các quyết định cần doanh nghiệp xác nhận
+
+1. Có sử dụng đối tác giới thiệu khách trong giai đoạn đầu không?
+2. Đối tác là cá nhân, doanh nghiệp, đại lý hay đơn vị môi giới?
+3. Đối tác chỉ giới thiệu hay được tham gia tư vấn/đàm phán?
+4. Ai xác nhận lead hợp lệ và xử lý khách trùng?
+5. Cơ sở tính hoa hồng là lead, hợp đồng, doanh thu đủ điều kiện hay tiền thực thu?
+6. Giá trị tính hoa hồng trước hay sau thuế?
+7. Cách xử lý tiền thu nhiều lần, giảm giá, công nợ, hoàn tiền và hủy hợp đồng?
+8. Có trả hoa hồng cho gia hạn/mua thêm của khách được giới thiệu không?
+9. Thời hạn hưởng hoa hồng và điều kiện chấm dứt?
+10. Tỷ lệ/mức cố định theo dịch vụ, giá trị hợp đồng hay nhóm đối tác?
+11. Ai lập, kiểm tra, duyệt và chi trả bảng hoa hồng?
+12. Chu kỳ đối soát và thời hạn phản hồi tranh chấp?
+13. Có cho đối tác thu tiền khách hay chỉ thanh toán trực tiếp công ty?
+14. Có cần cổng đối tác hay chỉ quản lý nội bộ?
+15. Khi nào được phép sử dụng nhà thầu phụ thay đội nội bộ?
+16. Tiêu chí lựa chọn và đánh giá nhà thầu phụ?
+17. Ai chịu trách nhiệm an toàn, bảo hành và khiếu nại khi có nhà thầu phụ?
+18. Hợp đồng khung/đơn đặt dịch vụ/biên bản nghiệm thu nào được sử dụng?
+19. Cách kiểm tra hóa đơn, thuế và chứng từ chi trả theo tư cách người nhận?
+20. Dữ liệu khách nào được phép chia sẻ với đối tác/nhà thầu và trong thời hạn nào?
+
+Do mô hình chính là đội nội bộ, các mục trên phải được đánh dấu là luồng mở rộng/để sau nếu doanh nghiệp chưa triển khai. Không đưa commission hay subcontractor payroll vào mô hình lương nhân viên nội bộ.
+
+## 19. Danh mục nguồn đã sử dụng
 
 1. Đồng Hồ Hải Triều — Tuyển dụng kỹ thuật viên điện/điện lạnh nội bộ: https://tuyendung.donghohaitrieu.com/ky-thuat-vien-dien-dien-lanh
 2. TopCV — Black Pearl, kỹ thuật điện nước Hải Phòng: https://www.topcv.vn/viec-lam/nhan-vien-ky-thuat-dien-nuoc/2235897.html
@@ -1945,7 +2115,21 @@ Các quyết định này cần workshop với ban giám đốc, vận hành, k�
 68. NIST — Cybersecurity Framework 1.1 Quick Start Guide: https://www.nist.gov/cyberframework/csf-11-quick-start-guide
 69. ServiceNow — Field Service Management Success Map: https://www.servicenow.com/content/dam/servicenow-assets/public/en-us/doc-type/success/success-map/field-service-management.pdf
 
-## 19. Nhật ký thay đổi
+70. VIETAXES — Chương trình cộng tác viên giới thiệu khách và đối soát hoa hồng theo phí dịch vụ thực thu: https://vietaxes.com/cong-tac-vien/
+71. Tech5S — Chương trình hợp tác và hoa hồng giới thiệu khách hàng: https://tech5s.com.vn/hop-tac
+72. Webdesigner.vn — Chính sách cộng tác viên, ví dụ tính hoa hồng trên giá trị trước thuế: https://webdesigner.vn/cong-tac-vien/
+73. CNC Yên Thành — Chính sách cộng tác viên trong lĩnh vực máy CNC, sửa chữa và bảo trì: https://cncyenthanh.com/hoa-hong-gioi-thieu-10-moi-hop-tac-kinh-doanh
+74. Microsoft Learn — Vendor self-service for technician management, quản lý nhà thầu và kỹ thuật viên ngoài: https://learn.microsoft.com/dynamics365/guidance/resources/fs-vendor-self-service-for-technician-management
+75. Microsoft Learn — Create a Work Order from cases, agreements, opportunities and other sources: https://learn.microsoft.com/en-us/dynamics365/field-service/create-work-order
+76. Odoo — Project Profitability, chi phí PO/nhà thầu phụ và hóa đơn nhà cung cấp: https://www.odoo.com/documentation/master/applications/services/project/project_management/project_profitability.html
+77. Chính phủ — Bộ luật Dân sự 2015, Điều 513–521 về hợp đồng dịch vụ: https://rfd.gov.vn/content/vanban/Lists/VBPQ/Attachments/108/91_2015_QH13_Bo%20Luat%20Dan%20su.pdf
+78. Công báo Chính phủ — Luật Thương mại 2005, Điều 150–152 về môi giới thương mại: https://congbao.chinhphu.vn/tai-ve-van-ban-so-17-vbhn-vpqh-29561-27848?format=pdf
+79. Cổng Dữ liệu văn bản Chính phủ — Luật Thương mại, Điều 166–171 về đại lý và thù lao đại lý: https://www.vietnamtradeportal.gov.vn/kcfinder/upload/files/36.2005.QH11.pdf
+80. Công báo Chính phủ — Thông tư 111/2013/TT-BTC về thuế thu nhập cá nhân, cần rà soát cùng văn bản sửa đổi/hợp nhất hiện hành: https://congbao.chinhphu.vn/van-ban/thong-tu-so-111-2013-tt-btc-7822.htm
+81. Công báo Chính phủ — Luật Thuế giá trị gia tăng 48/2024/QH15: https://congbao.chinhphu.vn/van-ban/luat-so-48-2024-qh15-43576.htm
+82. Công báo Chính phủ — Nghị định 123/2020/NĐ-CP về hóa đơn, chứng từ, đọc cùng sửa đổi hiện hành: https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-123-2020-nd-cp-32290.htm
+
+## 20. Nhật ký thay đổi
 
 | Phiên bản | Ngày | Nội dung |
 |---|---|---|
@@ -1960,3 +2144,4 @@ Các quyết định này cần workshop với ban giám đốc, vận hành, k�
 | 0.9 | 25/12/2026 | Bổ sung lập lịch, điều phối, năng lực kỹ thuật viên, thời gian di chuyển, SLA, an toàn hiện trường, ngoại lệ và dữ liệu cần quản lý |
 | 1.0 | 25/12/2026 | Bổ sung quản lý tài sản khách hàng, lịch sử thiết bị, bảo trì phòng ngừa/khắc phục, nghiệm thu, chất lượng, khiếu nại và bảo vệ dữ liệu cá nhân |
 | 1.1 | 25/12/2026 | Bổ sung KPI, dashboard, tích hợp ERP/CRM/ngân hàng/bản đồ, đối soát, an toàn thông tin, quản trị dữ liệu và lộ trình trưởng thành |
+| 1.2 | 25/12/2026 | Bổ sung nghiên cứu nhánh đối tác giới thiệu khách, đối soát hoa hồng và nhà thầu phụ; tách rõ với đội kỹ thuật nội bộ |
