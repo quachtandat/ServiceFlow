@@ -28,6 +28,8 @@ ServiceFlow là hệ thống quản lý hoạt động cung cấp dịch vụ k�
 | 14 | [GOV-04 — Bộ biểu mẫu ghi nhận dữ liệu vận hành và tài chính](docs/14-operational-and-financial-data-capture-forms.md) | Biểu mẫu thu thập WO, thời gian, vật tư, thu tiền, bàn giao tiền, ngân hàng, tạm ứng, mua hàng, công nợ, giá vốn và bằng chứng; chưa được doanh nghiệp ban hành |
 | 15 | [QA-BA-03 — Rà soát bộ biểu mẫu GOV-04](docs/15-data-capture-forms-audit.md) | Rà soát cấu trúc, nhóm biểu mẫu, nguyên tắc kiểm soát và điều kiện sử dụng; chưa có kiểm thử người dùng hoặc dữ liệu thực tế |
 | 16 | [GOV-05 — Quy trình thực hiện khảo sát và ghi nhận hiện trường](docs/16-field-discovery-execution-runbook.md) | Runbook chuẩn bị phiên, quan sát AS-IS/WO, đối soát dữ liệu, xử lý ngoại lệ và đóng đợt; chưa có khảo sát thực tế |
+| 17 | [GOV-06 — Phương pháp tổng hợp bằng chứng, xác nhận quyết định và truy vết tác động](docs/17-evidence-decision-traceability-method.md) | Chuỗi Evidence → Finding → Decision → BA/FR/NFR → Test; chuẩn hóa trạng thái quyết định; chưa có quyết định khảo sát thực tế |
+| 18 | [QA-BA-04 — Rà soát phương pháp bằng chứng và truy vết quyết định](docs/18-evidence-decision-traceability-audit.md) | Kiểm tra 153 OPEN, 22 RSH-OPEN, 87 test dự kiến và trạng thái quyết định; chưa phải xác nhận nghiệp vụ |
 | BA-10 | Mô hình dữ liệu và thiết kế kỹ thuật | Chưa bắt đầu; chỉ thực hiện sau khi rà soát các tài liệu nghiệp vụ |
 
 ## Sổ quyết định và kế hoạch xác nhận
@@ -47,6 +49,10 @@ ServiceFlow là hệ thống quản lý hoạt động cung cấp dịch vụ k�
 [QA-BA-03 — Rà soát bộ biểu mẫu GOV-04](docs/15-data-capture-forms-audit.md) xác nhận tài liệu đủ cấu trúc ở mức chuẩn bị khảo sát; chưa được doanh nghiệp phê duyệt, chưa thử với người dùng và chưa có dữ liệu thực tế để kiểm chứng.
 
 [GOV-05 — Quy trình thực hiện khảo sát và ghi nhận hiện trường](docs/16-field-discovery-execution-runbook.md) quy định cổng G0, chuẩn bị phiên, quan sát AS-IS/WO, đối soát cuối ngày, xử lý ngoại lệ, phỏng vấn xác minh và đóng đợt. Đây là runbook đề xuất; chưa có khảo sát/pilot thực tế và không thay thế phê duyệt của doanh nghiệp.
+
+[GOV-06 — Phương pháp tổng hợp bằng chứng, xác nhận quyết định và truy vết tác động](docs/17-evidence-decision-traceability-method.md) chuẩn hóa chuỗi bằng chứng → phát hiện → quyết định → tài liệu BA → FR/NFR → test. Quy ước trạng thái được thống nhất với Open Decisions Register; nội dung nghiệp vụ vẫn cần người có thẩm quyền của doanh nghiệp xác nhận.
+
+[QA-BA-04 — Rà soát phương pháp bằng chứng và truy vết quyết định](docs/18-evidence-decision-traceability-audit.md) ghi nhận 153/153 mã OPEN được phân tuyến trong GOV-02, 22 RSH-OPEN theo dõi riêng và 87 test case dự kiến chưa chạy. Điểm không thống nhất trạng thái GOV-01 đã được sửa ở cấp tài liệu.
 
 ## Nguyên tắc phát triển
 
