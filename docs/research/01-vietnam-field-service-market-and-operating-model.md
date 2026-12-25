@@ -2276,7 +2276,183 @@ Với mô hình đội nội bộ, ServiceFlow có thể tập trung vào các n
 11. Có cho phép nhà thầu phụ trong tình huống thiếu năng lực hoặc ngoài vùng?
 12. Những lời hứa dịch vụ nào doanh nghiệp có thể thực hiện ổn định và đo lường được?
 
-## 21. Danh mục nguồn đã sử dụng
+## 21. Phân khúc khách hàng, nhu cầu và hành vi mua dịch vụ
+
+### 21.1. Phạm vi và chất lượng bằng chứng
+
+Phần này phân tích các nhóm khách hàng tiềm năng cho doanh nghiệp dịch vụ kỹ thuật trực tiếp quản lý đội kỹ thuật viên. Bằng chứng hiện có chủ yếu là dữ liệu sở hữu thiết bị, dữ liệu thị trường bất động sản/công nghiệp, bảng giá công khai và mô tả dịch vụ của nhà cung cấp. Chưa có khảo sát khách hàng ServiceFlow, dữ liệu giao dịch nội bộ, tỷ lệ chuyển đổi báo giá hay dữ liệu chi tiêu sửa chữa được kiểm chứng.
+
+Do đó:
+- Tỷ lệ sở hữu thiết bị chỉ phản ánh nền tảng tài sản có thể phát sinh nhu cầu; không được chuyển thành tỷ lệ khách thuê dịch vụ.
+- Số lượng dự án, khu công nghiệp hoặc diện tích văn phòng phản ánh quy mô cơ sở vật chất; không đồng nghĩa mọi cơ sở đều thuê nhà cung cấp bên ngoài.
+- Bài báo dẫn Euromonitor là nguồn thứ cấp; phạm vi phân khúc cần được giữ nguyên, không dùng để tính TAM toàn ngành.
+- Mô tả của nhà cung cấp về nhu cầu, lịch bảo dưỡng hoặc lợi ích dịch vụ là thông tin thương mại; cần xác minh độc lập khi dùng để thiết kế cam kết.
+
+### 21.2. Hộ gia đình và căn hộ
+
+**Bằng chứng quan sát được**
+
+Q&Me công bố khảo sát hơn 1.000 người về sở hữu thiết bị gia dụng tại Việt Nam. Trong mẫu khảo sát, tỷ lệ sở hữu máy lạnh là 77%; tại Hà Nội và TP.HCM là 92%, so với 74% ở các khu vực khác. Tỷ lệ sở hữu máy giặt là 91%, tủ lạnh và nồi cơm điện là 99%. Khảo sát cũng cho thấy chênh lệch theo thu nhập, ví dụ máy lạnh ở nhóm thu nhập cao hơn phổ biến hơn nhóm thu nhập thấp. Đây là khảo sát người trả lời, không phải điều tra toàn bộ hộ gia đình và không đo trực tiếp nhu cầu sửa chữa.
+
+Niên giám tóm tắt 2024 của Tổng cục Thống kê ghi nhận sản lượng máy lạnh sản xuất trong nước sơ bộ năm 2024 là 1,2413 triệu chiếc; tủ lạnh và tủ đông gia đình là 3,9797 triệu chiếc. Chỉ tiêu sản lượng không đại diện cho lượng thiết bị đang hoạt động, nhập khẩu, tồn kho hay số thiết bị cần bảo trì.
+
+Vietnam News ngày 08/05/2026 dẫn ước tính Euromonitor rằng phân khúc dịch vụ chăm sóc thiết bị gia dụng, gồm sửa chữa/bảo trì/vệ sinh, đạt 7,07 triệu USD năm 2025 và được dự báo 12,27 triệu USD năm 2028. Bài viết cũng ghi nhận nhu cầu có tính mùa vụ và dẫn lời một đội hai người tại Hà Nội về mức tải công việc mùa nóng. Đây là số liệu thứ cấp và ví dụ của một đội, không phải năng suất chuẩn để áp dụng cho ServiceFlow.
+
+**Nhu cầu có thể phát sinh**
+- Sửa chữa khi thiết bị hỏng hoặc hoạt động bất thường.
+- Vệ sinh/bảo dưỡng định kỳ máy lạnh và thiết bị có yêu cầu bảo dưỡng.
+- Lắp đặt, tháo dỡ, di dời hoặc thay thế thiết bị.
+- Kiểm tra an toàn điện/nước và xử lý rò rỉ, tắc nghẽn trong phạm vi năng lực được cấp phép/đào tạo.
+- Yêu cầu ngoài giờ hoặc khẩn cấp khi thiết bị ảnh hưởng sinh hoạt.
+
+**Giả thuyết hành vi mua cần kiểm chứng**
+- Khách hàng có thể ưu tiên tốc độ phản hồi, giá dễ hiểu, độ tin cậy, đánh giá/giới thiệu, bảo hành và khả năng đến đúng hẹn.
+- Khách hàng có thể so sánh nhiều nhà cung cấp đối với dịch vụ phổ biến, nhưng sửa chữa phức tạp có thể phụ thuộc vào chẩn đoán và sự tin cậy.
+- Khách hàng căn hộ có thể cần phối hợp ban quản lý về giờ thi công, đăng ký nhà thầu, thang máy, khu vực kỹ thuật và quy định an toàn. Đây là giả thuyết vận hành, cần khảo sát từng tòa nhà.
+
+**Hàm ý hệ thống đề xuất**
+- Hồ sơ khách hàng cần gắn nhiều địa điểm, nhiều thiết bị và người liên hệ.
+- Lưu hãng/model/serial (nếu có), ngày lắp đặt/ghi nhận, lịch sử lỗi, lần sửa, linh kiện thay, ảnh và lịch bảo trì.
+- Báo giá phải thể hiện phí kiểm tra/di chuyển nếu áp dụng, phạm vi công việc, vật tư, điều kiện phát sinh, thời hạn và điều kiện bảo hành.
+- Đặt lịch cần hỗ trợ khung giờ, xác nhận khách, điều phối, trạng thái đến nơi và lý do trễ/hủy.
+- Không mặc định thu phí kiểm tra hoặc phí di chuyển; tuân theo BR-020 và chính sách đã được doanh nghiệp xác nhận.
+
+### 21.3. Cửa hàng, văn phòng nhỏ và cơ sở kinh doanh
+
+Hiện chưa tìm được bộ dữ liệu công khai đủ tin cậy để định lượng số cửa hàng/văn phòng nhỏ có thuê ngoài dịch vụ sửa chữa kỹ thuật, tần suất gọi thợ hoặc mức chi tiêu trung bình. Không đưa ra ước tính số khách hay doanh thu phân khúc.
+
+**Nhu cầu cần khảo sát**
+- Điều hòa, điện, nước, chiếu sáng, thiết bị phụ trợ, cửa cuốn và thiết bị vận hành cửa hàng.
+- Xử lý sự cố ngoài giờ kinh doanh hoặc trước giờ mở cửa.
+- Bảo trì định kỳ nhằm giảm gián đoạn hoạt động.
+- Một đầu mối xử lý nhiều địa điểm hoặc nhiều thiết bị.
+- Chứng từ, hóa đơn, báo giá và lịch sử bảo trì phục vụ kế toán/quản lý.
+
+**Giả thuyết hành vi mua**
+- Thời gian ngừng hoạt động có thể quan trọng hơn giá thấp nhất đối với một số cơ sở kinh doanh.
+- Chủ cửa hàng có thể quyết định nhanh với khoản nhỏ nhưng cần phê duyệt chủ sở hữu/quản lý khi chi phí lớn.
+- Chuỗi cửa hàng có thể cần quy trình chuẩn, báo cáo theo địa điểm và nhà cung cấp thống nhất.
+
+Các giả thuyết này chưa được xác nhận bằng khảo sát khách hàng. ServiceFlow nên lưu thời điểm tiếp nhận, mức độ ảnh hưởng hoạt động do khách khai báo, thời gian phản hồi/thực hiện và kết quả xử lý để đo lường sau pilot.
+
+### 21.4. Chung cư, tòa nhà và văn phòng quy mô lớn
+
+Bộ Xây dựng công bố dữ liệu thị trường bất động sản quý II/2025, trong đó có số dự án nhà ở đang triển khai và số căn hộ thuộc các nhóm dự án. Dữ liệu dự án xây dựng không cho biết số tòa nhà đang vận hành, số ban quản trị/đơn vị quản lý thuê ngoài, hay ngân sách bảo trì kỹ thuật.
+
+Knight Frank Vietnam ghi nhận thị trường văn phòng TP.HCM quý IV/2025 có nguồn cung văn phòng hạng A và B khoảng 1,8 triệu m² diện tích cho thuê thuần, tỷ lệ lấp đầy toàn thị trường khoảng 87,5%. Đây là dữ liệu riêng TP.HCM, không thể suy rộng cho cả nước hoặc Hải Phòng. Dữ liệu này chỉ cho thấy có một tập hợp tài sản thương mại đáng kể cần được vận hành; không chứng minh nhu cầu thuê ngoài của từng tòa nhà.
+
+**Nhu cầu/đặc điểm cần xác minh**
+- Bảo trì hệ thống điều hòa trung tâm, thông gió, bơm, điện, cấp thoát nước và thiết bị phụ trợ.
+- Kế hoạch bảo trì theo lịch, nhật ký thiết bị và hồ sơ nghiệm thu.
+- Quy trình cấp phép vào công trình, an toàn lao động, làm việc trên cao/không gian hạn chế và phối hợp với bộ phận vận hành.
+- Hợp đồng theo phạm vi, danh mục thiết bị, lịch bảo trì, thời gian phản hồi, thời gian khắc phục, vật tư/phụ tùng và điều kiện loại trừ.
+- Báo cáo định kỳ, biên bản sự cố, chi phí và lịch sử bảo trì.
+
+Đối với hệ thống kỹ thuật phức tạp, ServiceFlow không nên mặc định đội kỹ thuật dân dụng có thể thực hiện. Cần xác minh năng lực, chứng chỉ, thiết bị đo, quy trình an toàn và trách nhiệm pháp lý cho từng nhóm công việc.
+
+### 21.5. Nhà xưởng và cơ sở sản xuất
+
+Vietdata dẫn số liệu từ Cơ quan đầu tư nước ngoài rằng đến năm 2025 Việt Nam có 478 khu công nghiệp được thành lập, trong đó 324 khu đang hoạt động. Nguồn này cũng nêu diện tích đất công nghiệp đã cho thuê và tỷ lệ lấp đầy. Các con số có thể thay đổi theo thời điểm, định nghĩa khu công nghiệp và phạm vi thống kê; không được cộng gộp với các nguồn dùng định nghĩa khác.
+
+Bài phân tích của VnEconomy dẫn dữ liệu cơ quan quản lý về khoảng 477 khu công nghiệp thành lập đến cuối năm 2025 và khoảng 4,15 triệu lao động làm việc trực tiếp trong các khu. Sự khác biệt 477/478 giữa các bài/nguồn cho thấy cần giữ ngày chốt, cơ quan phát hành và định nghĩa khi trích dẫn. Không chọn một con số làm chuẩn tuyệt đối nếu chưa đối chiếu báo cáo gốc.
+
+**Nhu cầu có thể có**
+- Bảo trì thiết bị phụ trợ và hạ tầng nhà xưởng.
+- Hệ thống điện, chiếu sáng, thông gió/điều hòa, bơm, cấp thoát nước và các hệ thống cơ điện trong phạm vi được phép.
+- Bảo trì phòng ngừa theo kế hoạch, kiểm tra định kỳ, xử lý sự cố và quản lý phụ tùng.
+- Hồ sơ công việc, giấy phép làm việc, đánh giá rủi ro, biên bản nghiệm thu và báo cáo SLA.
+- Hợp đồng khung, đơn đặt việc, quy trình nhà cung cấp, bảo hiểm và tiêu chuẩn an toàn của nhà máy.
+
+**Rào cản và điều kiện tham gia**
+- Quy trình đánh giá/đăng ký nhà cung cấp và yêu cầu hồ sơ năng lực.
+- Yêu cầu an toàn, đào tạo hội nhập, PPE, giấy phép công việc và giám sát.
+- Trách nhiệm khi dừng máy, hư hỏng tài sản hoặc gây ảnh hưởng sản xuất.
+- Khả năng đáp ứng ngoài giờ, cuối tuần và thời gian phản hồi theo hợp đồng.
+- Năng lực kỹ thuật chuyên sâu và nguồn cung phụ tùng.
+
+Nhà xưởng là phân khúc có tiềm năng hợp đồng lặp lại nhưng rủi ro và yêu cầu năng lực cao hơn. Đây là đánh giá định tính từ đặc điểm vận hành, chưa phải kết luận về biên lợi nhuận hay khả năng thắng thầu.
+
+### 21.6. So sánh sơ bộ các phân khúc
+
+| Phân khúc | Nhu cầu thường gặp cần xác minh | Cách mua có thể gặp | Yêu cầu hệ thống nổi bật | Mức bằng chứng hiện có |
+|---|---|---|---|---|
+| Hộ gia đình | Sửa chữa, vệ sinh, lắp đặt, bảo trì thiết bị | Đặt từng lần, so sánh giá/đánh giá, giới thiệu | CRM, thiết bị, lịch hẹn, báo giá, ảnh, thanh toán, bảo hành | Trung bình về sở hữu thiết bị; thấp về hành vi thuê dịch vụ |
+| Căn hộ | Như hộ gia đình, cộng quy định tòa nhà | Chủ hộ/người thuê đặt; có thể cần phối hợp ban quản lý | Địa điểm, quyền vào tòa nhà, khung giờ, người liên hệ | Thấp |
+| Cửa hàng/văn phòng nhỏ | Sự cố ảnh hưởng hoạt động, bảo trì thiết bị | Chủ cơ sở/quản lý duyệt theo từng lần | Mức độ ảnh hưởng, ưu tiên, chứng từ, nhiều địa điểm | Thấp |
+| Chung cư/tòa nhà/văn phòng lớn | Bảo trì hệ thống, xử lý sự cố, kiểm tra định kỳ | Hợp đồng, báo giá cạnh tranh, phê duyệt quản lý | Hợp đồng/SLA, tài sản, lịch PM, giấy phép, nghiệm thu, báo cáo | Trung bình về quy mô tài sản; thấp về thuê ngoài |
+| Nhà xưởng/sản xuất | Bảo trì hệ thống phụ trợ, sự cố, công việc theo kế hoạch | Đăng ký nhà cung cấp, hợp đồng/PO, nghiệm thu | An toàn, năng lực, SLA, phụ tùng, hồ sơ chất lượng và truy vết | Trung bình về quy mô khu công nghiệp; thấp về nhu cầu thuê ngoài của ServiceFlow |
+
+### 21.7. B2C và B2B: khác biệt cần phản ánh trong quy trình
+
+| Nội dung | B2C (hộ gia đình/cá nhân) | B2B (cửa hàng, tòa nhà, nhà xưởng) |
+|---|---|---|
+| Người yêu cầu | Chủ hộ, người sử dụng, người thuê | Nhân viên vận hành, quản lý cơ sở, bộ phận kỹ thuật |
+| Người duyệt chi | Có thể là người đặt hoặc chủ hộ | Có thể khác người yêu cầu; phụ thuộc phân cấp |
+| Báo giá | Thường theo từng lần/công việc | Có thể theo hợp đồng, bảng giá, BOQ hoặc PO |
+| Thời gian | Ưu tiên khung giờ thuận tiện, có thể cần xử lý nhanh | Theo lịch vận hành, cửa sổ bảo trì và mức độ ảnh hưởng |
+| Chứng từ | Xác nhận dịch vụ, báo giá, biên nhận/hóa đơn khi phù hợp | Báo giá, hợp đồng, PO, giấy phép, biên bản nghiệm thu, hóa đơn |
+| Bảo hành | Theo dịch vụ/phạm vi sửa chữa cụ thể | Theo hợp đồng, thiết bị, phạm vi, điều kiện và SLA |
+| Thanh toán | Có thể thu trước một phần và/hoặc sau nghiệm thu | Có thể theo kỳ/hạn thanh toán và quy trình đối soát |
+| Báo cáo | Lịch sử thiết bị và công việc | Báo cáo nhiều địa điểm, SLA, chi phí, tình trạng tài sản |
+
+Đây là ma trận thiết kế cần kiểm chứng, không phải mô tả thống nhất cho mọi khách hàng. Không mặc định B2B luôn thanh toán chậm hoặc B2C luôn trả ngay.
+
+### 21.8. Mùa vụ và chu kỳ nhu cầu
+
+Vietnam News dẫn ý kiến người làm nghề rằng nhu cầu sửa chữa máy lạnh có thể tăng mạnh trong mùa nóng; ví dụ một đội hai người được trích dẫn xử lý 8–12 việc/ngày trong mùa cao điểm, cao hơn 4–5 lần so với ngày thường. Đây là lời kể của một đơn vị tại Hà Nội, không phải benchmark năng suất. Không dùng 8–12 Work Order/ngày làm định mức nhân sự hoặc cam kết năng lực.
+
+Cần đo mùa vụ bằng dữ liệu ServiceFlow:
+- Số yêu cầu theo ngày/tuần/tháng và nhóm dịch vụ.
+- Tỷ lệ yêu cầu khẩn cấp, thời gian chờ và tỷ lệ đặt lịch không thành công.
+- Số Work Order hoàn thành theo đội, loại dịch vụ và địa bàn.
+- Thời gian di chuyển, làm việc, chờ khách, chờ vật tư và làm lại.
+- Tỷ lệ chấp thuận báo giá, giá trị trung bình và tỷ lệ khách quay lại.
+- Chi phí tăng ca, thuê ngoài hợp lệ (nếu có), vật tư và bảo hành mùa cao điểm.
+
+### 21.9. Định hướng phân khúc cho pilot — đề xuất, chưa xác nhận
+
+Không đủ bằng chứng để kết luận ServiceFlow nên ưu tiên duy nhất B2C hay B2B. Một pilot có thể phân chia theo hai luồng để học nhanh mà không trộn quy trình:
+
+1. **Luồng hộ gia đình/cửa hàng nhỏ:** chọn một số nhóm dịch vụ có phạm vi rõ, bảng giá minh bạch, thời gian xử lý ngắn và rủi ro kỹ thuật có thể kiểm soát. Đo chi phí thu hút khách, tỷ lệ chấp thuận, thời gian phục vụ, chi phí di chuyển, tỷ lệ làm lại và lợi nhuận theo Work Order.
+2. **Luồng B2B cơ sở/tòa nhà/nhà xưởng:** chỉ thử ở nhóm thiết bị và công việc đội hiện có đủ năng lực, hồ sơ an toàn và chứng từ. Đo thời gian bán hàng, chi phí khảo sát/báo giá, tỷ lệ thắng, thời gian thu tiền, mức độ tuân thủ SLA và biên lợi nhuận theo hợp đồng.
+
+Không dùng một chỉ số doanh thu tổng để so sánh hai luồng. Cần tách doanh thu đã ghi nhận, tiền đã thu, khoản phải thu, chi phí trực tiếp và chi phí phục vụ hợp đồng.
+
+### 21.10. Kế hoạch khảo sát thực địa và dữ liệu cần thu
+
+**Phỏng vấn khách hàng**
+- Khách hàng cá nhân: người quyết định, thiết bị, lần sửa gần nhất, lý do chọn thợ, thời gian chờ, khoản đã trả, bảo hành và trải nghiệm sau dịch vụ.
+- Cửa hàng/văn phòng: thiết bị ảnh hưởng hoạt động, người duyệt, ngân sách, yêu cầu hóa đơn, giờ phục vụ.
+- Ban quản lý/tòa nhà: danh mục tài sản, lịch PM, nhà thầu hiện tại, quy trình vào công trình, hồ sơ an toàn và SLA.
+- Nhà máy: phạm vi kỹ thuật được thuê ngoài, điều kiện vendor, giấy phép làm việc, năng lực và trách nhiệm khi dừng sản xuất.
+
+**Quan sát giao dịch thực tế**
+- Yêu cầu ban đầu và nguồn giới thiệu.
+- Thời gian từ tiếp nhận đến liên hệ, khảo sát, báo giá, duyệt và hoàn thành.
+- Lý do khách từ chối hoặc hoãn.
+- Giá trị báo giá, phần phát sinh, khoản thu trước, khoản thu sau và công nợ.
+- Actual labor hours, travel hours, waiting hours, vật tư xuất/nhận/sử dụng/hoàn trả.
+- Khiếu nại, bảo hành, làm lại và chi phí xử lý.
+
+**Cỡ mẫu**
+Chưa ấn định cỡ mẫu đại diện vì chưa xác định địa bàn, nhóm dịch vụ, tổng thể khảo sát và nguồn lực nghiên cứu. Có thể bắt đầu bằng phỏng vấn khám phá có chọn mẫu theo phân khúc, sau đó thiết kế khảo sát định lượng khi có danh sách khách hàng/địa bàn và câu hỏi ổn định. Kết quả khám phá không được báo cáo như tỷ lệ đại diện thị trường.
+
+### 21.11. Các quyết định chưa thể kết luận
+
+- Địa bàn và bán kính phục vụ thực tế.
+- Nhóm dịch vụ chủ lực và nhóm dịch vụ không nhận.
+- Tỷ trọng mục tiêu B2C/B2B.
+- Có tham gia bảo trì tòa nhà/nhà máy hay chỉ thiết bị dân dụng.
+- Mức năng lực, chứng chỉ, bảo hiểm và tiêu chuẩn an toàn hiện có.
+- Kênh tiếp cận khách hàng và chi phí thu hút khách.
+- Bảng giá, phí kiểm tra/di chuyển, chính sách ngoài giờ.
+- SLA, giờ phục vụ và chính sách bảo hành.
+- Quy trình hợp đồng, PO, hóa đơn và thời hạn thanh toán B2B.
+- Chỉ tiêu pilot, cỡ mẫu và tiêu chí quyết định mở rộng.
+
+Các nội dung trên tiếp tục nằm trong nhóm OPEN/PROPOSED cho tới khi doanh nghiệp xác nhận và có bằng chứng phù hợp.
+
+## 22. Danh mục nguồn đã sử dụng\n\n99. Q&Me — Vietnamese Household Appliance Ownership Trends, khảo sát hơn 1.000 người; tỷ lệ sở hữu thiết bị và khác biệt đô thị/thu nhập: https://qandme.net/en/report/vietnamese-household-appliance-ownership-trends.html\n100. Tổng cục Thống kê — Niên giám thống kê tóm tắt 2024, sản lượng một số sản phẩm công nghiệp chủ yếu: https://www.nso.gov.vn/wp-content/uploads/2026/01/Nien-giam-tom-tat-2024.pdf\n101. Vietnam News, 08/05/2026 — After-sales service for home appliances emerges as lucrative market in Việt Nam; bài báo dẫn Euromonitor và ý kiến người làm nghề, nguồn thứ cấp: https://vietnamnews.vn/economy/1780894/after-sales-service-for-home-appliances-emerges-as-lucrative-market-in-viet-nam.html\n102. Bộ Xây dựng — Công bố thông tin về nhà ở và thị trường bất động sản trong Quý II/2025: https://moc.gov.vn/vn/Pages/chitiettin.aspx?ChuyenmucID=1269&IDNews=87076\n103. Vietdata, 15/12/2025 — Vietnam Industrial Park Update 2025, dẫn số liệu Cơ quan đầu tư nước ngoài và danh mục khu công nghiệp: https://www.vietdata.vn/vi/post/vietnam-industrial-park-update-2025\n104. Knight Frank Vietnam — Q4 2025 Market Report, nguồn dữ liệu thị trường văn phòng TP.HCM: https://www.knightfrankvietnam.com.vn/media/ohjcizce/kfvn-q4-2025-market-report_en.pdf\n105. VnEconomy — Creating a complex ecosystem, dẫn dữ liệu Cơ quan đầu tư nước ngoài về khu công nghiệp và lao động đến cuối 2025: https://en.vneconomy.vn/creating-a-complex-ecosystem.htm\n
 
 1. Đồng Hồ Hải Triều — Tuyển dụng kỹ thuật viên điện/điện lạnh nội bộ: https://tuyendung.donghohaitrieu.com/ky-thuat-vien-dien-dien-lanh
 2. TopCV — Black Pearl, kỹ thuật điện nước Hải Phòng: https://www.topcv.vn/viec-lam/nhan-vien-ky-thuat-dien-nuoc/2235897.html
@@ -2386,7 +2562,7 @@ Với mô hình đội nội bộ, ServiceFlow có thể tập trung vào các n
 97. 5Sao — Phạm vi bảo hành 7 ngày cho dịch vụ vệ sinh điều hòa: https://5sao.com.vn/air-conditioner-cleaning-service
 98. Calibee — Phân biệt vệ sinh tiêu chuẩn, vệ sinh sâu, sửa chữa riêng và phạm vi bảo hành: https://calibee.com/en/aircon-cleaning/
 
-## 22. Nhật ký thay đổi
+## 23. Nhật ký thay đổi
 
 | Phiên bản | Ngày | Nội dung |
 |---|---|---|
@@ -2403,4 +2579,4 @@ Với mô hình đội nội bộ, ServiceFlow có thể tập trung vào các n
 | 1.1 | 25/12/2026 | Bổ sung KPI, dashboard, tích hợp ERP/CRM/ngân hàng/bản đồ, đối soát, an toàn thông tin, quản trị dữ liệu và lộ trình trưởng thành |
 | 1.2 | 25/12/2026 | Bổ sung nghiên cứu nhánh đối tác giới thiệu khách, đối soát hoa hồng và nhà thầu phụ; tách rõ với đội kỹ thuật nội bộ |
 | 1.3 | 25/12/2026 | Bổ sung số liệu thị trường thiết bị gia dụng có giới hạn phạm vi, benchmark giá dịch vụ công khai tại Việt Nam, dữ liệu lương JobOKO 2026 và khoảng trống khảo sát thực địa |
-| 1.4 | 25/12/2026 | Bổ sung so sánh mô hình đội nội bộ, nền tảng partner, trung tâm ủy quyền, hợp đồng bảo trì B2B và benchmark bảo hành dịch vụ |
+| 1.4 | 25/12/2026 | Bổ sung so sánh mô hình đội nội bộ, nền tảng partner, trung tâm ủy quyền, hợp đồng bảo trì B2B và benchmark bảo hành dịch vụ |\n| 1.5 | 25/12/2026 | Bổ sung phân khúc hộ gia đình/căn hộ, cửa hàng/văn phòng, tòa nhà và nhà xưởng; so sánh B2C/B2B, mùa vụ, giả thuyết hành vi mua, đề xuất pilot và kế hoạch khảo sát thực địa |
