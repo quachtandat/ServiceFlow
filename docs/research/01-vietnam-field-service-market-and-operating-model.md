@@ -86,6 +86,20 @@ Nguồn chi tiết:
 - IMT: https://hnivc.edu.vn/viec-lam2
 - Hải Âu: https://haiau.com/job/nhan-vien-ky-thuat-dien-lanh/
 
+### 4.1. Đối chiếu với báo cáo lương JobOKO 2026–2027
+
+Báo cáo thị trường tuyển dụng, việc làm 2027 do JobOKO công bố cho biết phân tích 594.993 tin tuyển dụng trong 10 tháng đầu năm 2026, kết hợp khảo sát 1.012 quản lý/chuyên viên nhân sự và 1.380 người lao động. Báo cáo cũng tự nêu dữ liệu không đại diện cho toàn bộ thị trường hoặc bất kỳ doanh nghiệp cụ thể nào. Nguồn PDF: https://f-vn.joboko.com/docs/bao-cao-thi-truong-2026-2027/VI_%5BJobOKO%5D_bao_cao_thi_truong_tuyen_dung_2027.pdf
+
+Bảng lương kỹ thuật ở trang 54 nêu các dải trung vị tối thiểu/tối đa theo kinh nghiệm như sau:
+
+| Vị trí | Dưới 1 năm | 1–3 năm | 3–5 năm | Trên 5 năm |
+|---|---:|---:|---:|---:|
+| Nhân viên kỹ thuật | 10–15 triệu | 11–15 triệu | 12–20 triệu | 15–20 triệu |
+| Nhân viên kỹ thuật tòa nhà | 8,5–11 triệu | 10–12,5 triệu | 12–15 triệu | 17,482–21 triệu |
+| Nhân viên kỹ thuật điện lạnh | 9–14 triệu | 10–15 triệu | 15–22 triệu | 16,5–25 triệu |
+
+Báo cáo định nghĩa P50-Min/P50-Max theo trung vị của mức lương tối thiểu/tối đa trong tin tuyển dụng. Đây không phải dải lương bảo đảm một cá nhân sẽ nhận được, cũng không phải trung bình cộng. Dữ liệu thuộc nền tảng JobOKO, không đại diện toàn thị trường; cần dùng như một nguồn tham khảo có phương pháp công bố, kết hợp với tin tuyển dụng gốc và khảo sát doanh nghiệp.
+
 **Không được kết luận:** mức 7–18 triệu là khoảng lương chung của ngành hoặc đề xuất bảng lương ServiceFlow. Các tin khác nhau về địa bàn, kinh nghiệm, loại hình công việc, quy mô doanh nghiệp, phụ cấp và thời điểm đăng. Cần thu thập thêm mẫu theo vị trí/cấp bậc và xác minh với doanh nghiệp.
 
 ## 5. Những yêu cầu nghiệp vụ nổi lên từ dữ liệu
@@ -149,6 +163,13 @@ Các điểm liên quan trực tiếp:
 - Điều 106: giờ làm việc ban đêm từ 22:00 đến 06:00.
 - Điều 107: làm thêm giờ phải đáp ứng điều kiện luật định, gồm sự đồng ý của người lao động và giới hạn giờ làm thêm theo điều luật.
 
+Bổ sung các điều luật liên quan đến thiết kế bảng lương:
+- Điều 95: tiền lương căn cứ vào tiền lương đã thỏa thuận, năng suất lao động và chất lượng thực hiện công việc; mỗi lần trả lương phải có bảng kê thể hiện tiền lương, tiền làm thêm giờ, tiền làm ban đêm và nội dung/số tiền khấu trừ nếu có.
+- Điều 96: hình thức trả lương theo thời gian, sản phẩm hoặc khoán do hai bên thỏa thuận.
+- Điều 97: kỳ hạn trả lương khác nhau theo hình thức hưởng lương; lương tháng trả một tháng một lần hoặc nửa tháng một lần; lương sản phẩm/khoán theo thỏa thuận.
+- Điều 103: chế độ nâng lương, nâng bậc, phụ cấp, trợ cấp và chế độ khuyến khích được thỏa thuận trong hợp đồng lao động, thỏa ước lao động tập thể hoặc quy định của người sử dụng lao động.
+- Điều 104: thưởng căn cứ vào kết quả sản xuất, kinh doanh và mức độ hoàn thành công việc; quy chế thưởng do người sử dụng lao động quyết định và công bố công khai theo điều luật.
+
 Khi triển khai bảng công/lương, cần có dữ liệu gốc đủ để kế toán/nhân sự tính đúng: giờ làm bình thường, giờ làm thêm theo ngày loại, giờ ban đêm, ngày nghỉ/lễ, ca, thời gian nghỉ và căn cứ phê duyệt. Không tự áp một hệ số lương duy nhất cho mọi loại giờ. Cần chuyên gia nhân sự/kế toán/pháp chế rà soát quy định hiện hành và các văn bản hướng dẫn trước khi cấu hình công thức.
 
 ## 7. Đối chiếu với các quyết định ServiceFlow đã chốt
@@ -204,10 +225,12 @@ Các vòng nghiên cứu tiếp theo cần ưu tiên:
 9. Odoo 20 — Field Service: https://www.odoo.com/documentation/20.0/applications/services/field_service/worksheet.html
 10. Odoo 19 — Worksheets: https://www.odoo.com/documentation/19.0/applications/services/field_service/worksheets.html
 11. CONSFAST — Tính năng ERP cho thi công, kho, mua hàng, nhân sự và tài chính: https://consfast.vn/tinh-nang-noi-bat-erp-consfast
-12. Cổng Công báo Chính phủ — Văn bản hợp nhất Bộ luật Lao động: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/8/46084/58727-1-20251309-1310125-vbhn-vpqh.pdf
+12. JobOKO — Báo cáo thị trường tuyển dụng, việc làm 2027 (dữ liệu tuyển dụng 2026, khảo sát HR và người lao động): https://f-vn.joboko.com/docs/bao-cao-thi-truong-2026-2027/VI_%5BJobOKO%5D_bao_cao_thi_truong_tuyen_dung_2027.pdf
+13. Cổng Công báo Chính phủ — Văn bản hợp nhất Bộ luật Lao động: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/8/46084/58727-1-20251309-1310125-vbhn-vpqh.pdf
 
 ## 11. Nhật ký thay đổi
 
 | Phiên bản | Ngày | Nội dung |
 |---|---|---|
 | 0.1 | 25/12/2026 | Tạo bản nghiên cứu bước đầu về mô hình vận hành, ví dụ tuyển dụng, benchmark FSM, kho vật tư và căn cứ lao động |
+| 0.2 | 25/12/2026 | Bổ sung dữ liệu lương JobOKO 2026–2027, phương pháp và giới hạn đại diện; bổ sung hình thức trả lương, kỳ hạn, bảng kê và quy định thưởng/phụ cấp |
