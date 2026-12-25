@@ -12,7 +12,7 @@
 
 Tài liệu chuyển sổ 153 quyết định đang mở thành kế hoạch xác nhận nghiệp vụ có thứ tự phụ thuộc. Mục tiêu là thu thập bằng chứng vận hành, xác định đúng người có thẩm quyền trả lời và ghi nhận quyết định đủ rõ để cập nhật tài liệu BA.
 
-Đây không phải kết quả khảo sát doanh nghiệp. Chưa có biên bản phỏng vấn, quy chế nội bộ, dữ liệu giao dịch hoặc xác nhận chính thức được cung cấp kèm repository. Vì vậy, không mục nào trong tài liệu này được tự chuyển từ OPEN sang CONFIRMED.
+Đây không phải kết quả khảo sát doanh nghiệp. Chưa có biên bản phỏng vấn, quy chế nội bộ, dữ liệu giao dịch hoặc xác nhận chính thức được cung cấp kèm repository. Vì vậy, không mục nào trong tài liệu này được tự chuyển sang DECIDED nếu chưa có người có thẩm quyền và bằng chứng phù hợp.
 
 ## 2. Nguyên tắc tổ chức
 
