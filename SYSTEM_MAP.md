@@ -1,6 +1,6 @@
 # SYSTEM_MAP — Bản đồ tài liệu và hệ thống ServiceFlow
 
-- Phiên bản: 1.9
+- Phiên bản: 2.0
 - Cập nhật: 25/12/2026
 - Trạng thái repository: Đang xây dựng bộ tài liệu nghiệp vụ; chưa có source code ứng dụng.
 
@@ -167,6 +167,10 @@ Khi một nguồn thay đổi, phải rà soát các yêu cầu tham chiếu ngu
 ## 10.3. QA-BA-03 — Rà soát bộ biểu mẫu GOV-04
 
 `docs/15-data-capture-forms-audit.md` ghi nhận kiểm tra cấu trúc và nhóm biểu mẫu GOV-04: Evidence, Work Order, thời gian, vật tư, thu tiền, tiền mặt, ngân hàng, tạm ứng, mua hàng, công nợ, costing, hậu mãi và data quality. Báo cáo chỉ xác nhận nội dung tài liệu; chưa có kiểm thử người dùng, dữ liệu pilot hoặc phê duyệt của doanh nghiệp.
+
+## 10.4. GOV-05 — Quy trình thực hiện khảo sát và ghi nhận hiện trường
+
+`docs/16-field-discovery-execution-runbook.md` mô tả cổng G0, checklist chuẩn bị, Observation Log, Process Walk-through, gap giữa quy trình mô tả và thực tế, checklist WO, đối soát cuối phiên, escalation, session close-out và final close-out. Dùng cùng GOV-01–GOV-04; chưa có đợt khảo sát thực tế và không tự đặt lịch, cỡ mẫu hoặc người phụ trách.
 
 ## 11. Ánh xạ quy trình sang phân hệ
 
