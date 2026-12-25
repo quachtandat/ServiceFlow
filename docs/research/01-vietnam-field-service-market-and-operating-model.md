@@ -2837,7 +2837,6 @@ Chưa ấn định số lượng Work Order tối thiểu hoặc thời gian pil
 Các mục này tiếp tục OPEN/PROPOSED; chưa chuyển thành bảng giá, validation hoặc KPI cứng trong hệ thống.
 
 ## 24. Danh mục nguồn đã sử dụng
-120. Thợ Việt — Bảng giá dịch vụ cập nhật 12/2026, có giá vệ sinh máy lạnh hộ gia đình/văn phòng và bậc giá theo số lượng: https://thoviet.com.vn/bang-gia-dich-vu-tho-viet
 1. Đồng Hồ Hải Triều — Tuyển dụng kỹ thuật viên điện/điện lạnh nội bộ: https://tuyendung.donghohaitrieu.com/ky-thuat-vien-dien-dien-lanh
 2. TopCV — Black Pearl, kỹ thuật điện nước Hải Phòng: https://www.topcv.vn/viec-lam/nhan-vien-ky-thuat-dien-nuoc/2235897.html
 3. TopCV — IMP, kỹ thuật viên bảo trì điện: https://www.topcv.vn/viec-lam/ky-thuat-vien-bao-tri-dien/2317445.html
@@ -2969,6 +2968,8 @@ Các mục này tiếp tục OPEN/PROPOSED; chưa chuyển thành bảng giá, v
 118. An Toàn Nam Việt — Bảng giá tham khảo huấn luyện an toàn lao động theo nhóm, mức giá thay đổi theo số lượng và điều kiện: https://en.antoannamviet.com/chung-chi-huan-luyen-an-toan-lao-dong/
 119. Nam Phương — Bảng giá tham khảo phụ kiện bảo hộ lao động kỹ sư, cần đối chiếu tiêu chuẩn và báo giá thực tế: https://dongphucnamphuong.com/phu-kien-bao-ho-lao-dong-ky-su/
 
+120. Thợ Việt — Bảng giá dịch vụ cập nhật 12/2026, có giá vệ sinh máy lạnh hộ gia đình/văn phòng và bậc giá theo số lượng: https://thoviet.com.vn/bang-gia-dich-vu-tho-viet
+
 ## 25. Nhật ký thay đổi
 
 | Phiên bản | Ngày | Nội dung |
@@ -2988,4 +2989,5 @@ Các mục này tiếp tục OPEN/PROPOSED; chưa chuyển thành bảng giá, v
 | 1.3 | 25/12/2026 | Bổ sung số liệu thị trường thiết bị gia dụng có giới hạn phạm vi, benchmark giá dịch vụ công khai tại Việt Nam, dữ liệu lương JobOKO 2026 và khoảng trống khảo sát thực địa |
 | 1.4 | 25/12/2026 | Bổ sung so sánh mô hình đội nội bộ, nền tảng partner, trung tâm ủy quyền, hợp đồng bảo trì B2B và benchmark bảo hành dịch vụ |
 | 1.5 | 25/12/2026 | Bổ sung phân khúc hộ gia đình/căn hộ, cửa hàng/văn phòng, tòa nhà và nhà xưởng; so sánh B2C/B2B, mùa vụ, giả thuyết hành vi mua, đề xuất pilot và kế hoạch khảo sát thực địa |
-| 1.6 | 25/12/2026 | Bổ sung benchmark lương, bảo hiểm, lương tối thiểu 2027, OT, phương tiện, PPE, mô hình giá vốn Work Order, năng lực phục vụ và kế hoạch đo pilot |\n| 1.7 | 25/12/2026 | Bổ sung so sánh giá công khai theo nhóm dịch vụ, mô hình lãi góp, điểm hòa vốn, độ nhạy công suất, KPI kinh tế đơn vị và kế hoạch pilot đo lợi nhuận |
+| 1.6 | 25/12/2026 | Bổ sung benchmark lương, bảo hiểm, lương tối thiểu 2027, OT, phương tiện, PPE, mô hình giá vốn Work Order, năng lực phục vụ và kế hoạch đo pilot |
+| 1.7 | 25/12/2026 | Bổ sung so sánh giá công khai theo nhóm dịch vụ, mô hình lãi góp, điểm hòa vốn, độ nhạy công suất, KPI kinh tế đơn vị và kế hoạch pilot đo lợi nhuận |
