@@ -37,14 +37,14 @@ Kết quả 153/153 chỉ chứng minh mỗi mã OPEN có một dòng phân tuy�
 | Tài liệu | Trạng thái được dùng |
 |---|---|
 | Open Decisions Register | OPEN, ASSIGNED, IN_REVIEW, DECIDED, DEFERRED, REJECTED, SUPERSEDED |
-| GOV-01 mẫu quyết định | OPEN, IN REVIEW, CONFIRMED, DEFERRED, REJECTED |
+| GOV-01 mẫu quyết định (sau chuẩn hóa) | OPEN, ASSIGNED, IN_REVIEW, DECIDED, DEFERRED, REJECTED, SUPERSEDED |
 | GOV-06 đề xuất | Dùng bộ trạng thái của Open Decisions Register; DECIDED là trạng thái quyết định đã được xác nhận |
 
-**Phát hiện QA-04-01 — Không thống nhất thuật ngữ trạng thái.**
+**Phát hiện QA-04-01 — Không thống nhất thuật ngữ trạng thái: ĐÃ KHẮC PHỤC.**
 
-GOV-01 đang dùng CONFIRMED trong khi Open Decisions Register dùng DECIDED. Nếu mỗi tài liệu tiếp tục được cập nhật riêng, dashboard và báo cáo tiến độ có thể phân loại cùng một quyết định theo hai tên trạng thái.
+Tại lần kiểm tra ban đầu, GOV-01 dùng CONFIRMED trong khi Open Decisions Register dùng DECIDED. GOV-01 đã được chuẩn hóa theo bộ trạng thái của Open Decisions Register trong commit `8ad29a2b7e581db76a5e3ab4a9cdedbe42034aec`. GOV-06 cũng đã được cập nhật để phản ánh quy ước thống nhất trong commit `27f4f4abe64b52968a5150cdc4ac2327b371b357`.
 
-**Đề xuất xử lý:** chuẩn hóa GOV-01 theo bộ trạng thái của Open Decisions Register. Dùng DECIDED cho trạng thái quyết định chính thức; dùng CONFIRMED như mức xác nhận của nội dung quy tắc/yêu cầu hoặc mô tả chất lượng, không dùng làm trạng thái quản lý OPEN. Việc sửa GOV-01 cần được thực hiện như một thay đổi tài liệu có lịch sử và cập nhật SYSTEM_MAP.
+Quy ước hiện tại: OPEN, ASSIGNED, IN_REVIEW, DECIDED, DEFERRED, REJECTED, SUPERSEDED. CONFIRMED không còn là trạng thái quản lý OPEN trong GOV-01. Việc này chỉ chuẩn hóa tài liệu dự án, không có nghĩa doanh nghiệp đã xác nhận 153 quyết định.
 
 ## 4. Kiểm tra cách diễn giải truy vết
 
@@ -67,7 +67,7 @@ GOV-01 đang dùng CONFIRMED trong khi Open Decisions Register dùng DECIDED. N�
 
 ## 6. Hành động cần thực hiện
 
-1. Chuẩn hóa thuật ngữ trạng thái trong GOV-01 theo Open Decisions Register.
+1. [Đã hoàn thành] Chuẩn hóa thuật ngữ trạng thái trong GOV-01 theo Open Decisions Register.
 2. Khi có workshop thực tế, cập nhật Evidence Register và Decision Log bằng mã nguồn thật/đã giả danh.
 3. Khi một OPEN được quyết định, tạo Impact Assessment và xác định các FR/NFR bị ảnh hưởng.
 4. Cập nhật BA-08, BA-09 và tài liệu nguồn theo đúng thay đổi.
@@ -78,7 +78,7 @@ GOV-01 đang dùng CONFIRMED trong khi Open Decisions Register dùng DECIDED. N�
 
 GOV-06 đạt rà soát cấu trúc ở mức phương pháp quản trị bằng chứng và truy vết. Các số lượng 153 OPEN, 22 RSH-OPEN, 62 TC và 25 NTC được đối chiếu lại từ repository. Ma trận GOV-02 có đủ 153/153 mã OPEN và phân tuyến qua 8 workshop.
 
-**QA-BA-04 chưa thể kết luận bộ quyết định đã sẵn sàng đóng hoặc BA-10 đã đủ điều kiện.** Điểm không nhất quán trạng thái GOV-01/Open Decisions Register cần được xử lý. Chưa có dữ liệu khảo sát, decision pack được duyệt hoặc kiểm thử ứng dụng.
+**QA-BA-04 chưa thể kết luận bộ quyết định đã sẵn sàng đóng hoặc BA-10 đã đủ điều kiện.** Điểm không nhất quán trạng thái GOV-01/Open Decisions Register đã được khắc phục ở cấp tài liệu. Chưa có dữ liệu khảo sát, decision pack được doanh nghiệp duyệt hoặc kiểm thử ứng dụng.
 
 ## 8. Lịch sử phiên bản
 
