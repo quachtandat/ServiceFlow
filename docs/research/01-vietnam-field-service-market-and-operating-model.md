@@ -1,7 +1,7 @@
 # Nghiên cứu thị trường và mô hình vận hành dịch vụ kỹ thuật tại Việt Nam
 
 - Mã tài liệu: RSH-01
-- Phiên bản: 0.5
+- Phiên bản: 0.6
 - Ngày nghiên cứu: 25/12/2026
 - Trạng thái: Nghiên cứu bước đầu; chưa phải kết luận đại diện toàn ngành
 - Phạm vi: Dịch vụ kỹ thuật hiện trường, bảo trì nội bộ, bảo trì hệ thống/công trình; ưu tiên mô hình doanh nghiệp trực tiếp quản lý kỹ thuật viên
@@ -541,7 +541,251 @@ Quy định EVN Tuyên Quang định nghĩa kiểm kê là cân, đong, đo, đ�
 
 Không tự điền giá trị mặc định cho các quyết định này. Khi doanh nghiệp trả lời, cập nhật Open Decisions Register, BA-04, BA-06, BA-07, BA-08 và BA-09 theo tác động thực tế.
 
-## 12. Danh mục nguồn đã sử dụng
+## 12. Nghiên cứu chuyên sâu: dòng tiền, thu tiền, công nợ và tạm ứng
+
+### 12.1. Phạm vi và cách đọc bằng chứng
+
+Nghiên cứu này tập trung vào doanh nghiệp trực tiếp quản lý đội kỹ thuật viên: công ty báo giá, điều phối, thực hiện dịch vụ, nghiệm thu và thu tiền từ khách hàng; nhân viên có thể thu tiền tại hiện trường hoặc nhận tạm ứng để mua vật tư/chi công tác.
+
+Nguồn pháp lý chính được ưu tiên là Công báo Chính phủ:
+- Nghị định 70/2025/NĐ-CP sửa đổi quy định hóa đơn, chứng từ.
+- Thông tư 99/2025/TT-BTC hướng dẫn chế độ kế toán doanh nghiệp, có hiệu lực từ 01/01/2026.
+
+Một tài liệu nghiệp vụ ngân quỹ của Ngân hàng Chính sách xã hội được dùng để tham khảo kiểm soát giao nhận và kiểm đếm tiền mặt. Đây là tài liệu đào tạo nghiệp vụ ngân hàng, không phải quy trình bắt buộc cho công ty dịch vụ kỹ thuật. Chưa tìm thấy đủ tài liệu quy trình công khai của nhiều doanh nghiệp dịch vụ kỹ thuật Việt Nam để kết luận cách bàn giao tiền mặt giữa kỹ thuật viên và thủ quỹ là thông lệ phổ biến.
+
+### 12.2. Phân biệt các sự kiện tài chính
+
+Không nên gộp các sự kiện sau thành một trạng thái “đã thanh toán”:
+
+| Sự kiện | Ý nghĩa vận hành | Bằng chứng nên lưu |
+|---|---|---|
+| Khách được thông báo số tiền phải trả | Công ty đã xác định số phải thu theo báo giá/nghiệm thu | Báo giá/biên bản nghiệm thu/bảng xác nhận công nợ |
+| Khách xác nhận thanh toán | Khách đồng ý thanh toán số tiền hoặc đợt tiền cụ thể | Xác nhận, điều khoản hợp đồng |
+| Khách giao tiền mặt cho kỹ thuật viên | Nhân viên xác nhận đã nhận tiền tại hiện trường | Biên nhận điện tử/phiếu thu theo quy trình, người nộp, người nhận, thời điểm |
+| Tiền được bàn giao cho thủ quỹ | Quyền giữ tiền được chuyển giao và hai bên xác nhận số thực giao | Biên bản bàn giao, bảng kê, xác nhận hai bên |
+| Thủ quỹ kiểm đếm và nhận vào quỹ | Tiền đã được kiểm đếm và chấp nhận nhập quỹ | Phiếu thu, sổ quỹ, người kiểm đếm |
+| Khách chuyển khoản | Khách cung cấp thông tin giao dịch; tiền có thể chưa được ngân hàng xác nhận | Mã giao dịch, tài khoản nhận, thời điểm, nội dung chuyển khoản |
+| Ngân hàng xác nhận tiền vào | Tiền đã được xác nhận trên tài khoản doanh nghiệp | Sao kê/đối soát ngân hàng |
+| Kế toán đối chiếu khoản thu | Khoản tiền được phân bổ vào đúng khách hàng, hóa đơn/công nợ và Work Order | Phiếu đối soát, liên kết giao dịch và chứng từ |
+
+**Nguyên tắc đề xuất:** “Kỹ thuật viên đã nhận tiền” không đồng nghĩa “thủ quỹ đã nhận tiền”; “khách gửi ảnh chuyển khoản” không đồng nghĩa “ngân hàng đã xác nhận tiền vào”. Giao diện phải thể hiện đúng chủ thể đang giữ tiền và trạng thái bằng chứng.
+
+### 12.3. Quy trình thu tiền mặt tại hiện trường
+
+Quy trình đề xuất để doanh nghiệp xác nhận:
+
+1. Work Order có số phải thu được xác định từ báo giá/phiên bản được duyệt và kết quả nghiệm thu.
+2. Hệ thống xác định số tiền đến hạn, số đã thu trước đó, số còn phải thu và các khoản điều chỉnh đã được duyệt.
+3. Kỹ thuật viên được phân quyền thu tiền cho Work Order đó; không mặc định mọi nhân viên đều được thu.
+4. Khi nhận tiền, nhân viên ghi số tiền thực nhận, phương thức, thời điểm, người nộp, mã Work Order, khách hàng và người nhận.
+5. Hệ thống cấp mã biên nhận duy nhất; cho phép gửi xác nhận cho khách theo mẫu được doanh nghiệp phê duyệt.
+6. Khoản tiền chuyển sang trạng thái “nhân viên đang giữ/bàn giao chờ xử lý”, không tự động nhập quỹ công ty.
+7. Nhân viên bàn giao tiền theo ca/khu vực/thời hạn được doanh nghiệp quy định; hai bên xác nhận số thực giao.
+8. Thủ quỹ kiểm đếm, lập phiếu thu và xác nhận nhập quỹ.
+9. Kế toán đối chiếu khoản thu với khách hàng, Work Order, công nợ và chứng từ liên quan.
+10. Chênh lệch, thiếu biên nhận hoặc bàn giao trễ được đưa vào danh sách ngoại lệ, yêu cầu giải trình và phê duyệt xử lý.
+
+Tài liệu nghiệp vụ ngân quỹ của Ngân hàng Chính sách xã hội mô tả việc kiểm đếm tiền mặt, đối chiếu bảng kê và chứng từ, có chữ ký người giao/người nhận và thủ quỹ/giao dịch viên. Đây là bằng chứng tham khảo cho nguyên tắc giao nhận có kiểm đếm và chứng từ, không phải căn cứ để áp dụng nguyên xi quy trình ngân hàng vào ServiceFlow.
+
+### 12.4. Quy trình thu chuyển khoản và đối soát ngân hàng
+
+Các trạng thái nên tách riêng:
+- Chưa có thông tin thanh toán.
+- Khách thông báo đã chuyển.
+- Chờ ngân hàng xác nhận.
+- Ngân hàng đã xác nhận tiền vào.
+- Đã phân bổ vào công nợ/Work Order.
+- Giao dịch sai nội dung, sai số tiền hoặc chưa xác định khách hàng.
+- Giao dịch bị hoàn trả/đảo ngược nếu có.
+
+Kiểm soát đề xuất:
+- Không xác nhận “đã thu” chỉ từ ảnh chụp màn hình do khách gửi.
+- Lưu mã giao dịch, ngân hàng, tài khoản nhận, số tiền, thời gian, nội dung chuyển khoản và nguồn xác nhận.
+- Ưu tiên đối chiếu dữ liệu ngân hàng hoặc sao kê do người có thẩm quyền kiểm tra.
+- Một giao dịch ngân hàng có thể cần phân bổ cho nhiều hóa đơn/Work Order; một khoản phải thu có thể được thanh toán qua nhiều giao dịch.
+- Giao dịch chưa xác định được khách/Work Order phải nằm trong hàng đợi đối soát, không tự động gán theo suy đoán.
+- Điều chỉnh phân bổ phải lưu người thao tác, lý do và giá trị trước/sau.
+
+### 12.5. Thu trước, thu theo giai đoạn và thu sau nghiệm thu
+
+ServiceFlow đã chốt hỗ trợ cả thanh toán trước một phần và thanh toán sau nghiệm thu. Hệ thống cần hỗ trợ tối thiểu các trường hợp:
+
+| Trường hợp | Dữ liệu cần theo dõi |
+|---|---|
+| Khách trả trước một phần | Số tiền nhận, ngày nhận, mục đích/điều khoản, khách hàng, hợp đồng/Work Order dự kiến |
+| Khách trả theo giai đoạn | Mốc thanh toán, điều kiện đến hạn, số phải thu, số đã thu từng lần |
+| Khách thanh toán sau nghiệm thu | Giá trị cuối được xác nhận, hạn thanh toán, các khoản đã nhận trước, số còn phải thu |
+| Khách trả nhiều lần | Mỗi giao dịch là một bản ghi riêng; không ghi đè giao dịch trước |
+| Khách trả thừa | Số dư theo khách hàng, chờ xác nhận hoàn lại hoặc cấn trừ theo thỏa thuận/phê duyệt |
+| Khách trả thiếu | Ghi nhận số đã thu và số còn phải thu; không tự đóng công nợ |
+| Hoàn tiền | Liên kết khoản thu gốc, lý do, số tiền, người đề nghị, người duyệt và bằng chứng chi |
+
+Không được mặc định tiền nhận trước là doanh thu đã thực hiện. Thông tư 99/2025/TT-BTC mô tả TK 131 theo dõi chi tiết công nợ từng khách hàng và từng lần thanh toán; số dư Có chi tiết có thể phản ánh tiền nhận trước hoặc thu nhiều hơn số phải thu. Cách ghi nhận doanh thu và khoản nhận trước cần kế toán xác định theo bản chất hợp đồng, thời điểm hoàn thành nghĩa vụ và quy định kế toán áp dụng.
+
+### 12.6. Lưu ý đặc biệt về thời điểm lập hóa đơn khi thu trước
+
+Nghị định 70/2025/NĐ-CP sửa đổi khoản 2 Điều 9 Nghị định 123/2020/NĐ-CP:
+- Đối với cung cấp dịch vụ, thời điểm lập hóa đơn về nguyên tắc là thời điểm hoàn thành cung cấp dịch vụ, không phân biệt đã thu tiền hay chưa.
+- Nếu nhà cung cấp dịch vụ thu tiền trước hoặc trong khi cung cấp dịch vụ, thời điểm lập hóa đơn là thời điểm thu tiền.
+- Có ngoại lệ cho tiền đặt cọc/tạm ứng để bảo đảm thực hiện một số hợp đồng dịch vụ được liệt kê cụ thể trong điều khoản, như kế toán, kiểm toán, tư vấn tài chính/thuế, thẩm định giá, khảo sát, thiết kế kỹ thuật, tư vấn giám sát và lập dự án đầu tư xây dựng.
+
+**Hệ quả quan trọng:** Không được mặc định mọi khoản “khách ứng trước” đều được hoãn lập hóa đơn đến ngày nghiệm thu. Dịch vụ sửa chữa/bảo trì kỹ thuật thông thường không nằm trong danh sách ngoại lệ nêu trên; nếu thu tiền trước/trong khi thực hiện, cần rà soát nghĩa vụ lập hóa đơn tại thời điểm thu theo trường hợp cụ thể. Cần kế toán/đại lý thuế xác nhận cách áp dụng cho từng loại dịch vụ, khoản đặt cọc bảo đảm, khoản thu hộ và cấu trúc hợp đồng trước khi cấu hình tự động.
+
+Thời điểm lập hóa đơn không tự động quyết định thời điểm ghi nhận toàn bộ doanh thu kế toán. Hai luồng phải liên kết nhưng không đồng nhất:
+- Luồng hóa đơn/thuế: xác định thời điểm lập hóa đơn theo Nghị định 123 đã được sửa đổi bởi Nghị định 70 và các quy định liên quan.
+- Luồng kế toán/doanh thu: xác định bản chất khoản thu, nghĩa vụ cung cấp dịch vụ và điều kiện ghi nhận theo chế độ kế toán/chuẩn mực áp dụng.
+
+### 12.7. Tạm ứng cho kỹ thuật viên và hoàn ứng
+
+Thông tư 99/2025/TT-BTC quy định tại TK 141:
+- Tài khoản phản ánh khoản doanh nghiệp tạm ứng cho người lao động và việc thanh toán khoản tạm ứng.
+- Doanh nghiệp phải xây dựng quy chế và kiểm soát nội bộ về đối tượng, giá trị, mục đích, hình thức, thời hạn và thẩm quyền duyệt tạm ứng.
+- Khi hoàn thành công việc, người nhận tạm ứng lập bảng thanh toán kèm chứng từ gốc đã được ký duyệt.
+- Phần chưa sử dụng phải hoàn trả theo quy chế; nếu chi thực tế được duyệt lớn hơn khoản đã ứng, doanh nghiệp thanh toán phần thiếu.
+- Phải theo dõi chi tiết theo từng người nhận và từng lần tạm ứng.
+
+Quy trình đề xuất:
+1. Kỹ thuật viên/đội trưởng lập yêu cầu tạm ứng, nêu Work Order hoặc nhiệm vụ, mục đích, số tiền, thời hạn và phương thức nhận.
+2. Người có thẩm quyền duyệt theo hạn mức.
+3. Kế toán/thủ quỹ chi tiền hoặc chuyển khoản, ghi nhận mã tạm ứng.
+4. Người nhận ghi nhận chi phí theo từng khoản, Work Order, nhà cung cấp và chứng từ.
+5. Sau khi hoàn thành nhiệm vụ, lập đề nghị quyết toán tạm ứng kèm hóa đơn/chứng từ/biên nhận hợp lệ theo quy định.
+6. Người kiểm tra xác minh mục đích, số tiền, Work Order, vật tư đã nhập kho hoặc dịch vụ đã nhận.
+7. Người có thẩm quyền duyệt quyết toán.
+8. Người nhận hoàn lại tiền thừa hoặc doanh nghiệp thanh toán bổ sung khoản chi hợp lệ vượt tạm ứng.
+9. Đóng tạm ứng chỉ khi số tiền đã được quyết toán và số dư đã xử lý.
+10. Theo dõi tuổi tạm ứng, khoản quá hạn và người đang giữ trách nhiệm.
+
+Không trộn lẫn:
+- Tạm ứng của công ty cho nhân viên để chi công tác/mua hàng.
+- Tiền khách hàng trả trước cho công ty.
+- Tiền khách hàng giao cho nhân viên thu hộ tại hiện trường.
+- Khoản nhân viên đã chi bằng tiền cá nhân chờ doanh nghiệp hoàn lại.
+
+Bốn loại trên có đối tượng, mục đích, chứng từ và cách đối soát khác nhau.
+
+### 12.8. Mua hàng khẩn cấp tại hiện trường
+
+Nếu kỹ thuật viên cần mua vật tư khẩn cấp:
+- Chỉ được mua trong phạm vi quyền/hạn mức được giao.
+- Phải liên kết yêu cầu mua hoặc Work Order, lý do khẩn cấp, nhà cung cấp, mặt hàng, số lượng, giá và thời điểm.
+- Có bằng chứng giao dịch và chứng từ theo quy định; hàng mua phải được xác nhận nhận và ghi nhận sử dụng/nhập kho phù hợp.
+- Trường hợp không có hóa đơn hoặc chứng từ không đầy đủ phải chuyển sang ngoại lệ chờ kế toán/phê duyệt; không tự động chấp nhận là chi phí hợp lệ.
+- Nếu thanh toán bằng tạm ứng, quyết toán qua hồ sơ tạm ứng; nếu nhân viên tự chi, theo dõi khoản phải hoàn trả cho nhân viên theo quy trình được duyệt.
+- Không tạo một giao dịch mua hàng mới nếu đã có PO/đơn hàng trước đó cho cùng nội dung; cần kiểm tra trùng lặp.
+
+### 12.9. Công nợ nhà cung cấp và thanh toán mua hàng
+
+Đề xuất luồng kiểm soát:
+1. Đề nghị mua được duyệt.
+2. Đơn đặt hàng/điều khoản mua hàng được xác nhận.
+3. Hàng hóa/dịch vụ được giao và kiểm nhận.
+4. Phiếu nhận/nhập kho hoặc biên bản nghiệm thu dịch vụ được xác nhận.
+5. Hóa đơn/chứng từ của nhà cung cấp được tiếp nhận.
+6. Kế toán đối chiếu đơn hàng, số thực nhận/nghiệm thu và hóa đơn.
+7. Ghi nhận công nợ theo nhà cung cấp, hóa đơn, hạn thanh toán và điều khoản.
+8. Lập đề nghị thanh toán, người có thẩm quyền duyệt.
+9. Thực hiện thanh toán và đối chiếu giao dịch ngân hàng/quỹ.
+10. Đóng khoản phải trả khi đã thanh toán đủ và được đối chiếu.
+
+Thông tư 99/2025/TT-BTC có TK 331 — Phải trả cho người bán; cần theo dõi chi tiết đối tượng và khoản phải trả theo hồ sơ kế toán. Hệ thống vận hành nên lưu thêm liên kết đến PO, phiếu nhận hàng, hóa đơn và Work Order để truy nguyên giá vốn/chi phí.
+
+### 12.10. Hoàn tiền, giảm giá và xử lý tranh chấp
+
+Mọi khoản hoàn tiền/giảm giá cần:
+- Liên kết khách hàng, Work Order, báo giá/hợp đồng và khoản thu ban đầu.
+- Có lý do: thu thừa, hủy dịch vụ, giảm phạm vi, lỗi dịch vụ, thỏa thuận khiếu nại hoặc nguyên nhân khác.
+- Phân biệt hoàn toàn bộ và hoàn một phần.
+- Ghi nhận người đề nghị, người xác minh, người phê duyệt, người thực hiện chi và bằng chứng hoàn.
+- Đối chiếu phương thức hoàn: tiền mặt, chuyển khoản hoặc cấn trừ được khách chấp thuận.
+- Cập nhật công nợ và chứng từ kế toán/hóa đơn điều chỉnh theo quy định áp dụng.
+- Không xóa khoản thu ban đầu hoặc ghi đè số tiền đã thu; phải tạo giao dịch hoàn/điều chỉnh có liên kết.
+
+### 12.11. Phân quyền và đối soát
+
+Ma trận kiểm soát đề xuất:
+
+| Hoạt động | Người thực hiện | Kiểm soát độc lập cần có |
+|---|---|---|
+| Thu tiền tại hiện trường | Kỹ thuật viên được phân quyền | Biên nhận và xác nhận người nộp |
+| Bàn giao tiền mặt | Người đang giữ tiền | Thủ quỹ kiểm đếm và xác nhận số thực giao |
+| Lập phiếu thu/ghi sổ quỹ | Kế toán/thủ quỹ theo phân công | Người có thẩm quyền kiểm soát |
+| Đối chiếu ngân hàng | Kế toán | Người duyệt/kiểm tra độc lập khi cần |
+| Phân bổ khoản thu vào công nợ | Kế toán công nợ | Nhật ký điều chỉnh và kiểm tra ngoại lệ |
+| Đề nghị hoàn tiền | Bộ phận nghiệp vụ/kế toán | Người có thẩm quyền phê duyệt |
+| Thực hiện hoàn tiền | Thủ quỹ/kế toán ngân hàng | Không để người đề nghị tự duyệt và tự chi |
+| Đề nghị tạm ứng | Nhân viên/đội trưởng | Người có thẩm quyền duyệt |
+| Quyết toán tạm ứng | Người nhận tạm ứng lập hồ sơ | Kế toán kiểm tra, người có thẩm quyền duyệt |
+| Thanh toán nhà cung cấp | Kế toán thanh toán | Người duyệt thanh toán độc lập |
+
+Không nên để cùng một người vừa thu tiền, tự xác nhận đã nộp quỹ, tự đối soát và tự duyệt chênh lệch.
+
+### 12.12. Báo cáo quản trị dòng tiền và công nợ
+
+| Báo cáo | Câu hỏi quản trị |
+|---|---|
+| Tiền nhân viên đang giữ | Ai đang giữ tiền, số tiền nào, thu từ khách/Work Order nào? |
+| Bàn giao tiền mặt | Khoản nào đã bàn giao, khoản nào trễ, có chênh lệch? |
+| Thu tiền theo Work Order | Giá trị phải thu, đã thu, còn nợ và số lần thu? |
+| Thu trước của khách | Khách nào đã trả trước, khoản nào chưa phân bổ/đối chiếu? |
+| Công nợ khách hàng | Tuổi nợ, hạn đến hạn, quá hạn, tranh chấp và lịch sử thu? |
+| Giao dịch ngân hàng chờ đối soát | Tiền vào chưa xác định khách hàng/Work Order nào? |
+| Hoàn tiền và giảm giá | Lý do, người duyệt, giá trị và tình trạng thực hiện? |
+| Tạm ứng nhân viên | Ai đang giữ tạm ứng, hạn quyết toán, chứng từ còn thiếu? |
+| Công nợ nhà cung cấp | Hóa đơn, hạn thanh toán, khoản đến hạn/quá hạn? |
+| Dòng tiền theo Work Order | Tiền khách thu, tiền vật tư, chi phí trực tiếp và khoản còn phải thu? |
+
+Không dùng báo cáo “doanh thu theo tiền đã thu” thay thế báo cáo doanh thu kế toán; cũng không dùng tổng số tiền nhân viên đang giữ thay cho số dư quỹ tiền mặt doanh nghiệp.
+
+### 12.13. Phạm vi triển khai theo giai đoạn
+
+**Giai đoạn cơ bản**
+- Ghi nhận khoản phải thu theo khách hàng và Work Order.
+- Ghi nhận nhiều lần thu, thu trước và thu sau nghiệm thu.
+- Theo dõi tiền mặt nhân viên đang giữ và bàn giao cho thủ quỹ.
+- Ghi nhận chuyển khoản chờ xác nhận và đã xác nhận.
+- Quản lý tạm ứng/hoàn ứng theo nhân viên.
+- Quản lý công nợ khách hàng/nhà cung cấp.
+- Hoàn tiền có phê duyệt và liên kết giao dịch gốc.
+- Nhật ký thao tác và báo cáo đối soát.
+
+**Giai đoạn mở rộng**
+- Đối soát ngân hàng bán tự động qua sao kê/API hợp pháp.
+- QR thanh toán gắn mã Work Order/đơn hàng.
+- Phân bổ một khoản thu cho nhiều hóa đơn/Work Order.
+- Nhắc nợ và quy trình xác nhận công nợ.
+- Quản lý hạn mức thu tiền mặt, thời hạn bàn giao theo khu vực/ca.
+- Đối chiếu PO – nhận hàng – hóa đơn – thanh toán.
+
+**Giai đoạn nâng cao**
+- Dự báo dòng tiền và nhu cầu vốn lưu động.
+- Phân tích biên lợi nhuận theo Work Order/khách hàng/nhóm dịch vụ.
+- Phát hiện giao dịch trùng, thu thiếu, bàn giao chậm hoặc sai phân bổ.
+- Tích hợp phần mềm kế toán/hóa đơn điện tử sau khi xác định nhà cung cấp và API.
+
+Đây là lộ trình đề xuất, chưa phải phạm vi đã được doanh nghiệp phê duyệt.
+
+### 12.14. Các quyết định doanh nghiệp cần xác nhận
+
+1. Nhân viên kỹ thuật có được thu tiền mặt tại nhà khách hàng không, hay chỉ thu qua tài khoản/QR của công ty?
+2. Nếu được thu tiền mặt, ai chịu trách nhiệm giữ tiền và thời hạn bàn giao theo ca/khu vực là bao lâu?
+3. Có giới hạn số tiền mặt tối đa một nhân viên được giữ không?
+4. Ai kiểm đếm, xác nhận bàn giao và xử lý chênh lệch?
+5. Khách hàng được thanh toán qua tiền mặt, chuyển khoản, QR, thẻ hay hình thức nào?
+6. Khi chuyển khoản, ai xác nhận tiền vào và nguồn dữ liệu xác nhận là gì?
+7. Thu trước theo tỷ lệ/mốc nào, điều kiện hoàn lại hoặc cấn trừ ra sao?
+8. Những dịch vụ nào có đặt cọc/tạm ứng và điều khoản hóa đơn tương ứng đã được kế toán xác nhận?
+9. Ai được duyệt giảm giá, miễn phí, hoàn tiền và trong hạn mức nào?
+10. Có cho phép kỹ thuật viên mua vật tư khẩn cấp bằng tiền tạm ứng hoặc tiền cá nhân không?
+11. Hạn mức, thời hạn và cấp duyệt tạm ứng/hoàn ứng?
+12. Ai lập, xác nhận và duyệt đối chiếu công nợ khách hàng/NCC?
+13. Hạn thanh toán của khách hàng và nhà cung cấp theo từng loại hợp đồng?
+14. Có cho phép cấn trừ khoản khách trả thừa vào Work Order/hợp đồng khác không, cần khách xác nhận thế nào?
+15. Phần mềm kế toán/hóa đơn điện tử nào sẽ tích hợp và ai là đầu mối xác nhận nghiệp vụ?
+
+Các quyết định này phải được cập nhật vào Open Decisions Register sau workshop; không tự điền số tiền, thời hạn, hạn mức hoặc chính sách thu hộ khi chưa có xác nhận.
+
+## 13. Danh mục nguồn đã sử dụng
 
 1. Đồng Hồ Hải Triều — Tuyển dụng kỹ thuật viên điện/điện lạnh nội bộ: https://tuyendung.donghohaitrieu.com/ky-thuat-vien-dien-dien-lanh
 2. TopCV — Black Pearl, kỹ thuật điện nước Hải Phòng: https://www.topcv.vn/viec-lam/nhan-vien-ky-thuat-dien-nuoc/2235897.html
@@ -562,9 +806,14 @@ Không tự điền giá trị mặc định cho các quyết định này. Khi 
 17. Microsoft Learn — Transfer inventory between warehouses: https://learn.microsoft.com/en-us/dynamics365/field-service/transfer-inventory
 18. Odoo 18 — Field Service product management: https://www.odoo.com/documentation/18.0/applications/services/field_service/product_management.html
 19. Cổng Công báo Chính phủ — Bộ luật Lao động 45/2019/QH14, bản Công báo: https://congbao.chinhphu.vn/tai-ve-van-ban-so-45-2019-qh14-30232-29070?format=pdf
-14. Cổng Công báo Chính phủ — Văn bản hợp nhất Bộ luật Lao động: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/8/46084/58727-1-20251309-1310125-vbhn-vpqh.pdf
+20. Cổng Công báo Chính phủ — Văn bản hợp nhất Bộ luật Lao động: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/8/46084/58727-1-20251309-1310125-vbhn-vpqh.pdf
 
-## 13. Nhật ký thay đổi
+21. Cổng Công báo Chính phủ — Nghị định 70/2025/NĐ-CP sửa đổi Nghị định 123/2020/NĐ-CP, Công báo số 613 + 614 ngày 02/04/2025: https://congbao.chinhphu.vn/tai-ve-van-ban-so-70-2025-nd-cp-44623-55799
+22. Cổng Công báo Chính phủ — Thông tư 99/2025/TT-BTC, Công báo số 1565 + 1566 ngày 16/11/2025: https://congbao.chinhphu.vn/tai-ve-van-ban-so-99-2025-tt-btc-46529-59634
+23. Ngân hàng Chính sách xã hội — Bài giảng nghiệp vụ ngân quỹ, phần quy trình thu/chi tiền mặt và kiểm đếm: https://vbsp.org.vn/wp-content/uploads/2023/04/BAI-2-NGHIEP-VU-NGAN-QUY.pdf
+24. Kreston Vietnam — Thư viện kế toán, tài khoản 131 theo Thông tư 99/2025/TT-BTC (nguồn tra cứu hỗ trợ, đối chiếu bản Công báo): https://thuvien.kreston.vn/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/131/
+
+## 14. Nhật ký thay đổi
 
 | Phiên bản | Ngày | Nội dung |
 |---|---|---|
@@ -573,3 +822,4 @@ Không tự điền giá trị mặc định cho các quyết định này. Khi 
 | 0.3 | 25/12/2026 | Bổ sung Điều 102 về giới hạn khấu trừ tiền lương và nguyên tắc không tự động khấu trừ chênh lệch tiền/vật tư |
 | 0.4 | 25/12/2026 | Nghiên cứu sâu cấu phần thu nhập, bốn mô hình trả lương, tiêu chí thưởng, thời gian di chuyển/chờ, phân bổ chi phí nhân công và quyết định cần xác nhận |
 | 0.5 | 25/12/2026 | Bổ sung nghiên cứu kho đội/kho xe, luồng cấp phát-sử dụng-hoàn trả-thu hồi, mua hàng, kiểm kê, benchmark FSM và căn cứ kế toán |
+| 0.6 | 25/12/2026 | Bổ sung nghiên cứu thu tiền hiện trường, bàn giao tiền, chuyển khoản, thu trước, hóa đơn, công nợ, tạm ứng/hoàn ứng, thanh toán nhà cung cấp và kiểm soát dòng tiền |
