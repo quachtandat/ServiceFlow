@@ -1,7 +1,7 @@
 # Nghiên cứu thị trường và mô hình vận hành dịch vụ kỹ thuật tại Việt Nam
 
 - Mã tài liệu: RSH-01
-- Phiên bản: 1.3
+- Phiên bản: 1.4
 - Ngày nghiên cứu: 25/12/2026
 - Trạng thái: Nghiên cứu bước đầu; chưa phải kết luận đại diện toàn ngành
 - Phạm vi: Dịch vụ kỹ thuật hiện trường, bảo trì nội bộ, bảo trì hệ thống/công trình; ưu tiên mô hình doanh nghiệp trực tiếp quản lý kỹ thuật viên
@@ -2152,7 +2152,131 @@ Không dùng một mức giá “thị trường” duy nhất nếu khác nhau 
 
 Các dữ liệu này cần thu thập qua báo giá thật, phỏng vấn doanh nghiệp/khách hàng, hồ sơ Work Order và pilot có ghi nhận chi phí. Website công khai không thay thế dữ liệu giao dịch thực tế.
 
-## 20. Danh mục nguồn đã sử dụng
+## 20. Mô hình cạnh tranh và cách tổ chức cung cấp dịch vụ tại Việt Nam
+
+### 20.1. Bốn mô hình vận hành quan sát được
+
+**Mô hình A — Doanh nghiệp tự quản lý đội kỹ thuật nội bộ**
+
+HCARE công khai cho biết đã chuyển từ thuê thợ bên ngoài sang xây dựng đội kỹ thuật riêng, tự thực hiện sửa chữa và chịu trách nhiệm công việc. Website cũng mô tả hệ thống quản lý lưu hồ sơ từng căn hộ, ảnh, chi phí sửa chữa và báo cáo thu/chi; bảng giá nói rõ “own technicians”.
+
+Ý nghĩa đối với ServiceFlow:
+- Đây là ví dụ gần với mô hình chính đã chốt: công ty trực tiếp quản lý nhân sự, lịch, quy trình và chất lượng.
+- Phần mềm phải theo sát công việc thực tế của đội, không chỉ quản lý danh bạ nhà thầu.
+- Phải có hồ sơ công việc, ảnh, chi phí, người chịu trách nhiệm và lịch sử sửa chữa.
+- Mô hình nội bộ giúp chuẩn hóa dịch vụ nhưng công ty phải gánh chi phí năng lực nhàn rỗi, tuyển dụng, đào tạo, phương tiện và quản lý ca.
+
+**Mô hình B — Nền tảng kết nối cộng tác viên/đối tác**
+
+FixME mô tả nền tảng kết nối nhu cầu khách hàng với các partner đã được kiểm tra, đào tạo và giám sát. Trang đối tác mô tả quy trình xác minh giấy tờ, kiểm tra lý lịch, kỹ năng/chứng chỉ, phỏng vấn, đào tạo và thử việc; cộng tác viên bật/tắt ứng dụng, chọn khu vực và theo dõi thu nhập/job.
+
+bTaskee mô tả khách chủ động đặt lịch, tasker có thể tự nhận việc qua ứng dụng đối tác; doanh nghiệp công bố hoạt động ở nhiều tỉnh/thành, trong đó có Hải Phòng.
+
+Ý nghĩa:
+- Đây là benchmark cho mô hình mở rộng, không phải mô hình vận hành chính của ServiceFlow.
+- Bài học có thể áp dụng dù không dùng cộng tác viên: xác minh kỹ năng, đào tạo quy trình, khu vực phục vụ, đánh giá công việc, lịch sử thu nhập/bonus và kênh hỗ trợ.
+- Không sao chép cơ chế tự nhận việc hoặc cơ chế chi trả partner vào nhân viên nội bộ.
+
+**Mô hình C — Trung tâm bảo hành/đối tác ủy quyền của nhà sản xuất**
+
+Electrolux công khai danh sách trung tâm dịch vụ ủy quyền tại Hải Phòng, gồm tên đơn vị, địa chỉ, số điện thoại và giờ làm. Đây là bằng chứng về mô hình nhà sản xuất tổ chức mạng lưới dịch vụ qua đơn vị được ủy quyền.
+
+Ý nghĩa:
+- Có thể phát sinh nhu cầu chuyển tiếp bảo hành theo hãng, tra cứu trung tâm ủy quyền và xác định bên chịu trách nhiệm.
+- ServiceFlow cần lưu hãng, model, serial, thời hạn bảo hành, điều kiện, mã yêu cầu hãng và kết quả chuyển tiếp nếu doanh nghiệp cung cấp dịch vụ phối hợp.
+- Không tự nhận là trung tâm ủy quyền hoặc tự cam kết bảo hành của nhà sản xuất nếu chưa có thỏa thuận.
+
+**Mô hình D — Hợp đồng bảo trì thiết bị/hệ thống B2B**
+
+Dunham-Bush Việt Nam công khai các hợp đồng bảo trì điều hòa, gồm annual maintenance contract và comprehensive maintenance contract; phạm vi có thể bao gồm nhân công, bảo trì, phụ tùng và hỗ trợ vận hành. Nhà cung cấp mô tả hỗ trợ kỹ thuật khi thi công/lắp đặt, nghiệm thu/chạy thử và troubleshooting 24/7.
+
+Ý nghĩa:
+- Hợp đồng B2B không nên quản lý như một đơn lẻ đặt lịch vệ sinh.
+- Cần quản lý danh mục thiết bị thuộc hợp đồng, lịch bảo trì, phạm vi vật tư/nhân công, SLA, lịch sử sự cố, thời gian phản hồi và trách nhiệm phụ tùng.
+- Phải phân biệt hợp đồng bảo trì định kỳ, hợp đồng toàn diện, bảo hành sản phẩm và sửa chữa tính phí.
+
+### 20.2. So sánh mô hình theo trách nhiệm và chi phí
+
+| Tiêu chí | Đội nội bộ | Mạng lưới partner | Trung tâm ủy quyền | Hợp đồng bảo trì B2B |
+|---|---|---|---|---|
+| Quan hệ nguồn lực | Nhân viên doanh nghiệp | Cộng tác viên/đối tác | Đơn vị được hãng ủy quyền | Đội kỹ thuật/nhà cung cấp hợp đồng |
+| Điều phối | Doanh nghiệp trực tiếp | Nền tảng phân phối/partner nhận việc | Theo quy trình hãng/đơn vị | Theo lịch và SLA hợp đồng |
+| Kiểm soát chất lượng | Quản lý, trưởng đội, quy trình nội bộ | Sàng lọc, đào tạo, đánh giá partner | Tiêu chuẩn hãng/ủy quyền | Điều khoản hợp đồng, checklist và nghiệm thu |
+| Cấu trúc chi phí | Lương, phụ cấp, phương tiện, công cụ, thời gian nhàn rỗi | Chi phí partner/job, nền tảng và kiểm soát | Phí dịch vụ/chi phí theo thỏa thuận hãng | Nhân công, phụ tùng, trực, bảo trì và dự phòng |
+| Rủi ro chính | Công suất nhàn rỗi, thiếu người, chi phí cố định | Chất lượng không đồng đều, thiếu partner, tranh chấp | Phụ thuộc điều kiện hãng và phạm vi ủy quyền | SLA, phụ tùng, sự cố lớn và chi phí ngoài phạm vi |
+| Dữ liệu trọng tâm | Nhân viên, ca, giờ công, Work Order, kho | Partner, vùng, nhận việc, payout | Asset, serial, warranty, service case | Asset register, PM schedule, SLA, parts, service history |
+
+Đây là so sánh mô hình khái niệm dựa trên mô tả công khai của các doanh nghiệp, không phải đánh giá định lượng hiệu quả tài chính giữa các công ty.
+
+### 20.3. Dấu hiệu cạnh tranh và lời hứa dịch vụ
+
+Các thông điệp công khai thường nhấn mạnh:
+- Báo giá trước, không tự ý phát sinh.
+- Kỹ thuật viên đã xác minh/đào tạo.
+- Đến đúng giờ và đặt lịch linh hoạt.
+- Có ảnh trước/sau hoặc checklist.
+- Thanh toán sau khi khách duyệt/nghiệm thu.
+- Có bảo hành dịch vụ với phạm vi và thời hạn cụ thể.
+- Có hotline/hỗ trợ khi xảy ra vấn đề.
+- Theo dõi kỹ thuật viên hoặc trạng thái đơn qua ứng dụng.
+
+Các lời hứa này chỉ có giá trị nếu quy trình vận hành và dữ liệu chứng minh được. ServiceFlow nên hỗ trợ:
+- Báo giá có phiên bản và khách xác nhận.
+- Lưu khung giờ hẹn và lịch sử thay đổi.
+- Ghi nhận trạng thái đến nơi/bắt đầu/kết thúc.
+- Checklist, ảnh, kết quả kiểm tra và biên bản nghiệm thu.
+- Tách phạm vi bảo hành vệ sinh, sửa chữa, linh kiện và bảo hành hãng.
+- Hồ sơ khiếu nại và chi phí khắc phục.
+- Theo dõi tiền thu và trạng thái xác nhận, không chỉ ghi “đã thanh toán”.
+
+### 20.4. Bảo hành dịch vụ: phải quản lý theo phạm vi công việc
+
+Ví dụ công khai:
+- bTaskee nêu bảo hành 7 ngày cho dịch vụ vệ sinh máy lạnh.
+- 5Sao công khai bảo hành 7 ngày và liệt kê lỗi liên quan trực tiếp đến quá trình vệ sinh.
+- Calibee phân biệt bảo hành 30 ngày cho vệ sinh tiêu chuẩn, vệ sinh sâu và lỗi kỹ thuật phát hiện trong quá trình; lỗi gas/PCB/compressor được báo giá và bảo hành riêng.
+
+Các ví dụ này không phải thời hạn pháp lý hoặc tiêu chuẩn toàn ngành. Chúng cho thấy bảo hành cần gắn với:
+- Loại dịch vụ đã thực hiện.
+- Hạng mục đã tác động.
+- Lỗi có quan hệ nhân quả với công việc hay là lỗi sẵn có/ngoài phạm vi.
+- Ngày bắt đầu và kết thúc.
+- Điều kiện loại trừ và bằng chứng.
+- Cách tiếp nhận, xác minh và xử lý yêu cầu.
+- Chi phí vật tư/nhân công khi khắc phục.
+
+Không nên cấu hình một thời hạn bảo hành chung cho mọi loại dịch vụ và linh kiện.
+
+### 20.5. Cơ hội khác biệt hóa cho ServiceFlow
+
+Với mô hình đội nội bộ, ServiceFlow có thể tập trung vào các năng lực sau thay vì cạnh tranh chỉ bằng giá thấp:
+1. Lịch sử thiết bị đầy đủ: một khách hàng – nhiều địa điểm – nhiều thiết bị – nhiều lần dịch vụ.
+2. Chi phí và lãi thực tế theo Work Order, bao gồm giờ công, vật tư tiêu hao, di chuyển, làm lại và bảo hành.
+3. Điều phối dựa trên kỹ năng, vùng, lịch và vật tư sẵn có.
+4. Báo giá rõ phạm vi, điều kiện và phát sinh; không cho phép thay đổi miệng.
+5. Quản lý chất lượng, nghiệm thu, bằng chứng ảnh và khiếu nại.
+6. Hợp đồng bảo trì định kỳ cho khách doanh nghiệp.
+7. Kiểm soát tiền mặt, tạm ứng, vật tư và phân tách nhiệm vụ.
+8. Dashboard hiệu quả đội và lợi nhuận dịch vụ, không chỉ số lượng đơn.
+
+Đây là giả thuyết định vị sản phẩm cần kiểm chứng bằng phỏng vấn khách hàng và pilot. Chưa có bằng chứng rằng những năng lực này tự động tạo lợi thế cạnh tranh hoặc khách hàng sẵn sàng trả thêm.
+
+### 20.6. Các quyết định cần xác nhận
+
+1. ServiceFlow giai đoạn đầu phục vụ hộ gia đình, căn hộ, cửa hàng, văn phòng, tòa nhà hay nhà xưởng?
+2. Dịch vụ chủ lực là điện lạnh, điện nước, thiết bị gia dụng hay bảo trì M&E?
+3. Có cung cấp dịch vụ bảo trì hợp đồng B2B không?
+4. Có nhận xử lý bảo hành theo hãng/đơn vị ủy quyền không?
+5. Công ty có trực tiếp sở hữu/đầu tư xe, dụng cụ, máy móc và vật tư không?
+6. Khu vực phục vụ và bán kính/chi phí di chuyển?
+7. Có làm việc cuối tuần, ngoài giờ và trực khẩn cấp?
+8. Quy trình bảo hành từng nhóm dịch vụ, thời hạn và phạm vi?
+9. Mức độ yêu cầu ảnh, checklist, chữ ký điện tử và biên bản?
+10. Có cần tích hợp hệ thống của nhà sản xuất hoặc khách hàng doanh nghiệp?
+11. Có cho phép nhà thầu phụ trong tình huống thiếu năng lực hoặc ngoài vùng?
+12. Những lời hứa dịch vụ nào doanh nghiệp có thể thực hiện ổn định và đo lường được?
+
+## 21. Danh mục nguồn đã sử dụng
 
 1. Đồng Hồ Hải Triều — Tuyển dụng kỹ thuật viên điện/điện lạnh nội bộ: https://tuyendung.donghohaitrieu.com/ky-thuat-vien-dien-dien-lanh
 2. TopCV — Black Pearl, kỹ thuật điện nước Hải Phòng: https://www.topcv.vn/viec-lam/nhan-vien-ky-thuat-dien-nuoc/2235897.html
@@ -2252,7 +2376,17 @@ Các dữ liệu này cần thu thập qua báo giá thật, phỏng vấn doanh
 88. Eworkee — Bảng giá lắp đặt máy giặt, bình nước nóng và quạt: https://eworkee.com/en/dich-vu
 89. JobOKO — Báo cáo Thị trường Tuyển dụng, Việc làm 2027, dữ liệu 2026; phương pháp 594.993 tin tuyển dụng và khảo sát nhân sự/người lao động: https://f-vn.joboko.com/docs/bao-cao-thi-truong-2026-2027/VI_%5BJobOKO%5D_bao_cao_thi_truong_tuyen_dung_2027.pdf
 
-## 21. Nhật ký thay đổi
+90. FixME — Giới thiệu mô hình nền tảng kết nối khách hàng với đối tác kỹ thuật, thông tin quy mô do doanh nghiệp tự công bố: https://fixmeapp.vn/en/about/
+91. FixME Partner — Quy trình xác minh, phỏng vấn, đào tạo, vùng nhận việc và theo dõi thu nhập partner: https://fixmeapp.vn/en/become-a-partner/
+92. HCARE — Mô hình xây dựng đội kỹ thuật nội bộ và nền tảng quản lý hồ sơ/chi phí sửa chữa: https://hcarevietnam.vn/en/about
+93. bTaskee — Mô hình khách đặt dịch vụ và tasker nhận việc qua ứng dụng; danh sách khu vực hoạt động: https://www.btaskee.com/en-VN/about/
+94. Electrolux Việt Nam — Danh sách trung tâm dịch vụ ủy quyền, có các địa điểm tại Hải Phòng: https://www.electrolux.vn/en-vn/support/service-centres/
+95. Dunham-Bush Việt Nam — Danh mục dịch vụ hậu mãi, hợp đồng bảo trì hằng năm/toàn diện và hỗ trợ kỹ thuật: https://dunham-bush.com.vn/our-services/service-portfolio/
+96. bTaskee — Quy trình và chính sách bảo hành 7 ngày dịch vụ vệ sinh điều hòa: https://www.btaskee.com/en-VN/air-conditioner-cleaning/
+97. 5Sao — Phạm vi bảo hành 7 ngày cho dịch vụ vệ sinh điều hòa: https://5sao.com.vn/air-conditioner-cleaning-service
+98. Calibee — Phân biệt vệ sinh tiêu chuẩn, vệ sinh sâu, sửa chữa riêng và phạm vi bảo hành: https://calibee.com/en/aircon-cleaning/
+
+## 22. Nhật ký thay đổi
 
 | Phiên bản | Ngày | Nội dung |
 |---|---|---|
@@ -2269,3 +2403,4 @@ Các dữ liệu này cần thu thập qua báo giá thật, phỏng vấn doanh
 | 1.1 | 25/12/2026 | Bổ sung KPI, dashboard, tích hợp ERP/CRM/ngân hàng/bản đồ, đối soát, an toàn thông tin, quản trị dữ liệu và lộ trình trưởng thành |
 | 1.2 | 25/12/2026 | Bổ sung nghiên cứu nhánh đối tác giới thiệu khách, đối soát hoa hồng và nhà thầu phụ; tách rõ với đội kỹ thuật nội bộ |
 | 1.3 | 25/12/2026 | Bổ sung số liệu thị trường thiết bị gia dụng có giới hạn phạm vi, benchmark giá dịch vụ công khai tại Việt Nam, dữ liệu lương JobOKO 2026 và khoảng trống khảo sát thực địa |
+| 1.4 | 25/12/2026 | Bổ sung so sánh mô hình đội nội bộ, nền tảng partner, trung tâm ủy quyền, hợp đồng bảo trì B2B và benchmark bảo hành dịch vụ |
