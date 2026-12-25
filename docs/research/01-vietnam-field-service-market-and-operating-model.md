@@ -2616,7 +2616,9 @@ Nếu hai kỹ thuật viên làm cùng một việc trong 2 giờ, phải ghi 4
 
 **Chi phí trực tiếp Work Order = chi phí lao động trực tiếp + vật tư đã sử dụng + di chuyển được phân bổ + chi phí thuê thiết bị/nhà cung cấp trực tiếp + khoản trực tiếp khác.**
 
-**Giá vốn quản trị Work Order = chi phí trực tiếp + phần chi phí chung được phân bổ theo quy tắc đã duyệt + chi phí bảo hành/làm lại được quy thuộc.**
+**Kết quả quản trị Work Order sau phân bổ = lãi góp trước chi phí chung − phần chi phí chung được phân bổ theo quy tắc đã duyệt.**
+
+Chi phí bảo hành/làm lại vòng đời phải được theo dõi riêng, liên kết Work Order gốc và trình bày thành lớp phân tích chất lượng/hậu mãi. Nếu doanh nghiệp chọn báo cáo kết quả vòng đời sau bảo hành, phải thể hiện rõ khoản này và tránh tính trùng ở WO hậu mãi lẫn WO gốc. Không gọi chỉ tiêu sau phân bổ là lợi nhuận ròng.
 
 Cần phân biệt:
 - Vật tư xuất kho nhưng chưa sử dụng.
@@ -2637,7 +2639,7 @@ Không đưa vật tư xuất kho nhưng hoàn trả vào chi phí tiêu hao. Kh
 
 Khi nhu cầu thấp, không nên đẩy toàn bộ chi phí cố định của đội vào vài Work Order rồi kết luận từng Work Order đều không có lãi. Cần báo cáo riêng công suất sử dụng, chi phí năng lực chưa dùng và kết quả ở mức đội/kỳ.
 
-Có thể dùng giờ năng lực thực tế có thể cung cấp làm cơ sở phân bổ quản trị, nhưng phải xác định công suất bình thường, giờ đào tạo/nghỉ, thời gian không thể bán và cách xử lý biến động mùa vụ. Kế toán phải rà soát cách ghi nhận giá vốn và chi phí chung theo chế độ kế toán áp dụng; mô hình quản trị không thay thế quy định kế toán.
+Có thể dùng giờ năng lực thực tế có thể cung cấp làm cơ sở phân bổ quản trị, nhưng phải xác định công suất bình thường, giờ đào tạo/nghỉ, thời gian không thể bán và cách xử lý biến động mùa vụ. Cost pool, mẫu số, tiêu thức, kỳ phân bổ và phần năng lực chưa sử dụng phải được lưu riêng; không dồn toàn bộ chi phí cố định vào số WO thấp bất thường. Kế toán phải rà soát cách ghi nhận giá vốn và chi phí chung theo chế độ kế toán áp dụng; mô hình quản trị không thay thế quy định kế toán.
 
 ### 22.11. Bộ dữ liệu cần thu trong pilot
 
