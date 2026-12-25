@@ -1,6 +1,6 @@
 # SYSTEM_MAP — Bản đồ tài liệu và hệ thống ServiceFlow
 
-- Phiên bản: 1.7
+- Phiên bản: 1.8
 - Cập nhật: 25/12/2026
 - Trạng thái repository: Đang xây dựng bộ tài liệu nghiệp vụ; chưa có source code ứng dụng.
 
@@ -159,6 +159,10 @@ Khi một nguồn thay đổi, phải rà soát các yêu cầu tham chiếu ngu
 ## 10.1. Kế hoạch xác nhận nghiệp vụ
 
 `docs/decision-workshop-plan.md` (GOV-01) tổ chức 153 mục OPEN thành 8 phiên workshop theo thứ tự phụ thuộc. Đây là kế hoạch đề xuất; chưa có lịch họp, người phụ trách hoặc quyết định nào được xác nhận chỉ bằng việc tạo tài liệu. Khi quyết định được chấp thuận, cập nhật Open Decisions Register, tài liệu BA nguồn và BA-09 trước khi xem xét BA-10.
+
+## 10.2. GOV-04 — Bộ biểu mẫu ghi nhận dữ liệu vận hành và tài chính
+
+`docs/14-operational-and-financial-data-capture-forms.md` cung cấp biểu mẫu thu thập Evidence Register, Work Order, phạm vi/version báo giá, nhật ký thời gian, vật tư, phải thu/thu tiền, bàn giao tiền mặt, đối soát ngân hàng, tạm ứng/hoàn ứng, mua hàng/nhận hàng/công nợ nhà cung cấp, giá vốn WO, bảo hành/làm lại, discrepancy và correction log. Đây là biểu mẫu khảo sát đề xuất; không thay thế chứng từ kế toán hoặc quy trình nội bộ và chưa được doanh nghiệp phê duyệt. Đọc cùng GOV-02 và GOV-03 trước khi sử dụng.
 
 ## 11. Ánh xạ quy trình sang phân hệ
 
