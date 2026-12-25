@@ -1,7 +1,7 @@
 # Nghiên cứu thị trường và mô hình vận hành dịch vụ kỹ thuật tại Việt Nam
 
 - Mã tài liệu: RSH-01
-- Phiên bản: 1.4
+- Phiên bản: 1.8
 - Ngày nghiên cứu: 25/12/2026
 - Trạng thái: Nghiên cứu bước đầu; chưa phải kết luận đại diện toàn ngành
 - Phạm vi: Dịch vụ kỹ thuật hiện trường, bảo trì nội bộ, bảo trì hệ thống/công trình; ưu tiên mô hình doanh nghiệp trực tiếp quản lý kỹ thuật viên
@@ -2454,8 +2454,6 @@ Các nội dung trên tiếp tục nằm trong nhóm OPEN/PROPOSED cho tới khi
 
 ## 22. Chi phí vận hành đội kỹ thuật nội bộ và năng lực phục vụ
 
-## 22. Chi phí vận hành đội kỹ thuật nội bộ và năng lực phục vụ
-
 ### 22.1. Nguyên tắc tính chi phí
 
 Không dùng lương niêm yết trên tin tuyển dụng làm toàn bộ chi phí kỹ thuật viên. Chi phí vận hành phải được phân thành:
@@ -2688,7 +2686,21 @@ Mỗi lần kiểm thử vận hành cần ghi số đội/người tham gia, s�
 
 Các nội dung này tiếp tục ở trạng thái OPEN/PROPOSED. Không dùng các ví dụ tuyển dụng, giá nhiên liệu một ngày hay bảng giá PPE để biến thành ngân sách được duyệt.
 
-## 23. Lợi nhuận và hiệu quả kinh tế theo nhóm dịch vụ
+### 22.14. Benchmark năng suất quốc tế — chỉ dùng làm giả thuyết so sánh
+
+Một số nguồn thương mại quốc tế đưa ra tham chiếu năng suất cho doanh nghiệp HVAC/field service:
+- FieldPulse nêu khoảng 3–5 công việc hoàn thành mỗi kỹ thuật viên mỗi ngày là mục tiêu tham khảo ở một số doanh nghiệp HVAC, đồng thời nhấn mạnh kết quả phụ thuộc loại công việc và địa bàn. Nguồn cũng đề cập first-time fix trên 80% như dấu hiệu vận hành tốt.
+- Tài liệu đào tạo Interplay Learning dùng ví dụ một kỹ thuật viên mới đã qua giai đoạn đào tạo có thể hoàn thành trung bình khoảng 3 ticket dịch vụ/bảo trì mỗi ngày. Đây là mô hình tính đóng góp doanh thu minh họa tại thị trường Hoa Kỳ, không phải thống kê đại diện và không phải nghiên cứu năng suất tại Việt Nam.
+
+**Không được chuyển các con số 3–5 việc/ngày hoặc FTF 80% thành KPI/định mức ServiceFlow.** Các nguồn này là tài liệu tư vấn/đào tạo của nhà cung cấp, có mục đích thương mại và không công bố mẫu khảo sát đủ để kiểm chứng độc lập. Chúng khác về địa bàn, loại thiết bị, quãng đường, quy mô công việc, mức độ tự động hóa, cơ cấu đội và cách định nghĩa “job/ticket”.
+
+Cách sử dụng phù hợp:
+1. Chỉ dùng các con số trên để đặt câu hỏi khi thiết kế pilot, không dùng để cam kết công suất.
+2. Ghi nhận cả số Work Order và số lượt/ticket; một Work Order có thể gồm nhiều thiết bị hoặc nhiều hạng mục.
+3. Phân tầng kết quả theo vệ sinh định kỳ, sửa chữa chẩn đoán, lắp đặt, bảo trì hợp đồng và công việc hệ thống.
+4. Tính giờ-người, thời gian di chuyển, chờ, chuẩn bị, thi công, nghiệm thu và quay lại.
+5. Đo FTF bằng định nghĩa có cửa sổ theo dõi và loại trừ rõ ràng; không coi một lần đóng trạng thái là đã xử lý dứt điểm.
+6. Chỉ xây dựng định mức sau khi có dữ liệu pilot của chính doanh nghiệp, được quản lý vận hành và nhân sự xác nhận.
 
 ## 23. Lợi nhuận và hiệu quả kinh tế theo nhóm dịch vụ
 
@@ -2969,6 +2981,8 @@ Các mục này tiếp tục OPEN/PROPOSED; chưa chuyển thành bảng giá, v
 119. Nam Phương — Bảng giá tham khảo phụ kiện bảo hộ lao động kỹ sư, cần đối chiếu tiêu chuẩn và báo giá thực tế: https://dongphucnamphuong.com/phu-kien-bao-ho-lao-dong-ky-su/
 
 120. Thợ Việt — Bảng giá dịch vụ cập nhật 12/2026, có giá vệ sinh máy lạnh hộ gia đình/văn phòng và bậc giá theo số lượng: https://thoviet.com.vn/bang-gia-dich-vu-tho-viet
+121. FieldPulse — HVAC performance metrics, tham chiếu thương mại về số job/technician/day và first-time fix; không phải benchmark Việt Nam: https://www.fieldpulse.com/resources/blog/hvac-performance-metrics
+122. Interplay Learning — Boosting Your Bottom Line, ví dụ đào tạo/hiệu quả ramp-up kỹ thuật viên HVAC tại Hoa Kỳ; không phải số liệu đại diện thị trường: https://www.interplaylearning.com/wp-content/uploads/2023/10/EBO-23-05-Training-ROI.pdf
 
 ## 25. Nhật ký thay đổi
 
@@ -2991,3 +3005,4 @@ Các mục này tiếp tục OPEN/PROPOSED; chưa chuyển thành bảng giá, v
 | 1.5 | 25/12/2026 | Bổ sung phân khúc hộ gia đình/căn hộ, cửa hàng/văn phòng, tòa nhà và nhà xưởng; so sánh B2C/B2B, mùa vụ, giả thuyết hành vi mua, đề xuất pilot và kế hoạch khảo sát thực địa |
 | 1.6 | 25/12/2026 | Bổ sung benchmark lương, bảo hiểm, lương tối thiểu 2027, OT, phương tiện, PPE, mô hình giá vốn Work Order, năng lực phục vụ và kế hoạch đo pilot |
 | 1.7 | 25/12/2026 | Bổ sung so sánh giá công khai theo nhóm dịch vụ, mô hình lãi góp, điểm hòa vốn, độ nhạy công suất, KPI kinh tế đơn vị và kế hoạch pilot đo lợi nhuận |
+| 1.8 | 25/12/2026 | Rà soát và sửa tiêu đề phần bị lặp, đồng bộ phiên bản tài liệu; bổ sung benchmark năng suất HVAC quốc tế kèm giới hạn áp dụng và hướng dẫn không chuyển thành KPI/định mức Việt Nam |
