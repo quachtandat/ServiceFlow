@@ -2452,7 +2452,16 @@ Chưa ấn định cỡ mẫu đại diện vì chưa xác định địa bàn, 
 
 Các nội dung trên tiếp tục nằm trong nhóm OPEN/PROPOSED cho tới khi doanh nghiệp xác nhận và có bằng chứng phù hợp.
 
-## 22. Danh mục nguồn đã sử dụng\n\n99. Q&Me — Vietnamese Household Appliance Ownership Trends, khảo sát hơn 1.000 người; tỷ lệ sở hữu thiết bị và khác biệt đô thị/thu nhập: https://qandme.net/en/report/vietnamese-household-appliance-ownership-trends.html\n100. Tổng cục Thống kê — Niên giám thống kê tóm tắt 2024, sản lượng một số sản phẩm công nghiệp chủ yếu: https://www.nso.gov.vn/wp-content/uploads/2026/01/Nien-giam-tom-tat-2024.pdf\n101. Vietnam News, 08/05/2026 — After-sales service for home appliances emerges as lucrative market in Việt Nam; bài báo dẫn Euromonitor và ý kiến người làm nghề, nguồn thứ cấp: https://vietnamnews.vn/economy/1780894/after-sales-service-for-home-appliances-emerges-as-lucrative-market-in-viet-nam.html\n102. Bộ Xây dựng — Công bố thông tin về nhà ở và thị trường bất động sản trong Quý II/2025: https://moc.gov.vn/vn/Pages/chitiettin.aspx?ChuyenmucID=1269&IDNews=87076\n103. Vietdata, 15/12/2025 — Vietnam Industrial Park Update 2025, dẫn số liệu Cơ quan đầu tư nước ngoài và danh mục khu công nghiệp: https://www.vietdata.vn/vi/post/vietnam-industrial-park-update-2025\n104. Knight Frank Vietnam — Q4 2025 Market Report, nguồn dữ liệu thị trường văn phòng TP.HCM: https://www.knightfrankvietnam.com.vn/media/ohjcizce/kfvn-q4-2025-market-report_en.pdf\n105. VnEconomy — Creating a complex ecosystem, dẫn dữ liệu Cơ quan đầu tư nước ngoài về khu công nghiệp và lao động đến cuối 2025: https://en.vneconomy.vn/creating-a-complex-ecosystem.htm\n
+## 22. Danh mục nguồn đã sử dụng
+
+99. Q&Me — Vietnamese Household Appliance Ownership Trends, khảo sát hơn 1.000 người; tỷ lệ sở hữu thiết bị và khác biệt đô thị/thu nhập: https://qandme.net/en/report/vietnamese-household-appliance-ownership-trends.html
+100. Tổng cục Thống kê — Niên giám thống kê tóm tắt 2024, sản lượng một số sản phẩm công nghiệp chủ yếu: https://www.nso.gov.vn/wp-content/uploads/2026/01/Nien-giam-tom-tat-2024.pdf
+101. Vietnam News, 08/05/2026 — After-sales service for home appliances emerges as lucrative market in Việt Nam; bài báo dẫn Euromonitor và ý kiến người làm nghề, nguồn thứ cấp: https://vietnamnews.vn/economy/1780894/after-sales-service-for-home-appliances-emerges-as-lucrative-market-in-viet-nam.html
+102. Bộ Xây dựng — Công bố thông tin về nhà ở và thị trường bất động sản trong Quý II/2025: https://moc.gov.vn/vn/Pages/chitiettin.aspx?ChuyenmucID=1269&IDNews=87076
+103. Vietdata, 15/12/2025 — Vietnam Industrial Park Update 2025, dẫn số liệu Cơ quan đầu tư nước ngoài và danh mục khu công nghiệp: https://www.vietdata.vn/vi/post/vietnam-industrial-park-update-2025
+104. Knight Frank Vietnam — Q4 2025 Market Report, nguồn dữ liệu thị trường văn phòng TP.HCM: https://www.knightfrankvietnam.com.vn/media/ohjcizce/kfvn-q4-2025-market-report_en.pdf
+105. VnEconomy — Creating a complex ecosystem, dẫn dữ liệu Cơ quan đầu tư nước ngoài về khu công nghiệp và lao động đến cuối 2025: https://en.vneconomy.vn/creating-a-complex-ecosystem.htm
+
 
 1. Đồng Hồ Hải Triều — Tuyển dụng kỹ thuật viên điện/điện lạnh nội bộ: https://tuyendung.donghohaitrieu.com/ky-thuat-vien-dien-dien-lanh
 2. TopCV — Black Pearl, kỹ thuật điện nước Hải Phòng: https://www.topcv.vn/viec-lam/nhan-vien-ky-thuat-dien-nuoc/2235897.html
@@ -2579,4 +2588,5 @@ Các nội dung trên tiếp tục nằm trong nhóm OPEN/PROPOSED cho tới khi
 | 1.1 | 25/12/2026 | Bổ sung KPI, dashboard, tích hợp ERP/CRM/ngân hàng/bản đồ, đối soát, an toàn thông tin, quản trị dữ liệu và lộ trình trưởng thành |
 | 1.2 | 25/12/2026 | Bổ sung nghiên cứu nhánh đối tác giới thiệu khách, đối soát hoa hồng và nhà thầu phụ; tách rõ với đội kỹ thuật nội bộ |
 | 1.3 | 25/12/2026 | Bổ sung số liệu thị trường thiết bị gia dụng có giới hạn phạm vi, benchmark giá dịch vụ công khai tại Việt Nam, dữ liệu lương JobOKO 2026 và khoảng trống khảo sát thực địa |
-| 1.4 | 25/12/2026 | Bổ sung so sánh mô hình đội nội bộ, nền tảng partner, trung tâm ủy quyền, hợp đồng bảo trì B2B và benchmark bảo hành dịch vụ |\n| 1.5 | 25/12/2026 | Bổ sung phân khúc hộ gia đình/căn hộ, cửa hàng/văn phòng, tòa nhà và nhà xưởng; so sánh B2C/B2B, mùa vụ, giả thuyết hành vi mua, đề xuất pilot và kế hoạch khảo sát thực địa |
+| 1.4 | 25/12/2026 | Bổ sung so sánh mô hình đội nội bộ, nền tảng partner, trung tâm ủy quyền, hợp đồng bảo trì B2B và benchmark bảo hành dịch vụ |
+| 1.5 | 25/12/2026 | Bổ sung phân khúc hộ gia đình/căn hộ, cửa hàng/văn phòng, tòa nhà và nhà xưởng; so sánh B2C/B2B, mùa vụ, giả thuyết hành vi mua, đề xuất pilot và kế hoạch khảo sát thực địa |
