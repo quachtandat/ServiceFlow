@@ -1,7 +1,7 @@
 # SYSTEM_MAP — Bản đồ tài liệu và hệ thống ServiceFlow
 
-- Phiên bản: 1.1
-- Cập nhật: 24/12/2026
+- Phiên bản: 1.2
+- Cập nhật: 25/12/2026
 - Trạng thái repository: Đang xây dựng bộ tài liệu nghiệp vụ; chưa có source code ứng dụng.
 
 ## 1. Mục đích
@@ -25,6 +25,7 @@ Khi source code được tạo, phải cập nhật bản đồ này cùng mỗi
 | Functional Requirements và Non-functional Requirements | `docs/08-functional-and-non-functional-requirements.md` | Tra cứu FR/NFR, ưu tiên, trạng thái xác nhận, điều kiện chấp nhận và chỉ tiêu chất lượng cần xác nhận |
 | Requirements Traceability Matrix | `docs/09-requirements-traceability-matrix.md` | Truy vết FR/NFR đến BP, BR, EXC, DOC, Role, Approval và test case dự kiến; phân tích tác động thay đổi |
 | Open Decisions Register | `docs/open-decisions-register.md` | Tập trung 153 mục OPEN từ BA-01 đến BA-09, theo dõi quyết định, người xác nhận, phạm vi và tài liệu cần cập nhật |
+| Decision Workshop Plan | `docs/decision-workshop-plan.md` | Phân tuyến 153 quyết định thành 8 phiên xác nhận, bằng chứng cần thu thập, mẫu biên bản và cổng trước BA-10 |
 | Bản đồ hệ thống | `SYSTEM_MAP.md` | Bắt đầu mọi công việc sửa chức năng hoặc cập nhật kiến trúc |
 
 ## 3. Tài liệu BA theo thứ tự phụ thuộc
@@ -145,6 +146,10 @@ Khi một nguồn thay đổi, phải rà soát các yêu cầu tham chiếu ngu
 ## 10. Sổ quyết định cần xác nhận
 
 `docs/open-decisions-register.md` tập trung 153 mục còn mở từ BA-01 đến BA-09. Sổ giữ nguyên mã nguồn, không tự gán owner/deadline/hạn mức. Khi một mục được quyết định, phải cập nhật tài liệu BA gốc, BA-09 và SYSTEM_MAP nếu phạm vi/chức năng thay đổi.
+
+## 10.1. Kế hoạch xác nhận nghiệp vụ
+
+`docs/decision-workshop-plan.md` (GOV-01) tổ chức 153 mục OPEN thành 8 phiên workshop theo thứ tự phụ thuộc. Đây là kế hoạch đề xuất; chưa có lịch họp, người phụ trách hoặc quyết định nào được xác nhận chỉ bằng việc tạo tài liệu. Khi quyết định được chấp thuận, cập nhật Open Decisions Register, tài liệu BA nguồn và BA-09 trước khi xem xét BA-10.
 
 ## 11. Ánh xạ quy trình sang phân hệ
 
