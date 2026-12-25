@@ -22,13 +22,16 @@ ServiceFlow là hệ thống quản lý hoạt động cung cấp dịch vụ k�
 | 08 | [Functional Requirements và Non-functional Requirements](docs/08-functional-and-non-functional-requirements.md) | Bản nháp 62 FR và 25 NFR; các policy/chỉ tiêu còn chờ xác nhận |
 | 09 | [Requirements Traceability Matrix](docs/09-requirements-traceability-matrix.md) | Bản nháp truy vết 62 FR, 25 NFR và test case dự kiến; chưa có test thực thi |
 | 10 | [Rà soát tính nhất quán bộ tài liệu BA](docs/10-document-consistency-audit.md) | Rà soát cấu trúc và truy vết; chưa phải xác nhận nghiệp vụ |
-| 10 | Mô hình dữ liệu và thiết kế kỹ thuật | Chưa bắt đầu; chỉ thực hiện sau khi rà soát các tài liệu nghiệp vụ |
+| 11 | [GOV-02 — Bộ công cụ khảo sát AS-IS/TO-BE và xác nhận nghiệp vụ](docs/11-as-is-to-be-discovery-kit.md) | Bộ câu hỏi 8 workshop, biểu mẫu khảo sát và ma trận truy vết đủ 153 mã OPEN; chưa có kết quả phỏng vấn |
+| BA-10 | Mô hình dữ liệu và thiết kế kỹ thuật | Chưa bắt đầu; chỉ thực hiện sau khi rà soát các tài liệu nghiệp vụ |
 
 ## Sổ quyết định và kế hoạch xác nhận
 
 [Open Decisions Register](docs/open-decisions-register.md) tổng hợp 153 mục còn mở từ BA-01 đến BA-09. Các mục chưa có người chịu trách nhiệm hoặc thời hạn cho tới khi doanh nghiệp chỉ định; không tự gán giá trị hay chính sách.
 
 [Kế hoạch xác nhận nghiệp vụ và Decision Workshop](docs/decision-workshop-plan.md) phân tuyến các quyết định thành 8 phiên theo thứ tự phụ thuộc, liệt kê vai trò cần tham gia, bằng chứng cần thu thập, mẫu ghi nhận quyết định và cổng kiểm soát trước BA-10. Đây là kế hoạch đề xuất, chưa phải lịch họp hoặc xác nhận của doanh nghiệp.
+
+[GOV-02 — Bộ công cụ khảo sát AS-IS/TO-BE và xác nhận nghiệp vụ](docs/11-as-is-to-be-discovery-kit.md) cung cấp câu hỏi theo 8 phiên, mẫu process walk-through, TO-BE, Evidence Register, Decision Log và ma trận gán đủ 153 mã OPEN BA-01–BA-09 vào câu hỏi/phỏng vấn. 22 mã RSH-OPEN được giữ riêng; tài liệu chưa ghi nhận workshop hoặc quyết định thực tế.
 
 ## Nguyên tắc phát triển
 
