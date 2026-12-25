@@ -26,7 +26,7 @@ Khi source code được tạo, phải cập nhật bản đồ này cùng mỗi
 | Requirements Traceability Matrix | `docs/09-requirements-traceability-matrix.md` | Truy vết FR/NFR đến BP, BR, EXC, DOC, Role, Approval và test case dự kiến; phân tích tác động thay đổi |
 | Open Decisions Register | `docs/open-decisions-register.md` | Tập trung 153 mục OPEN từ BA-01 đến BA-09, theo dõi quyết định, người xác nhận, phạm vi và tài liệu cần cập nhật |
 | Decision Workshop Plan | `docs/decision-workshop-plan.md` | Phân tuyến 153 quyết định thành 8 phiên xác nhận, bằng chứng cần thu thập, mẫu biên bản và cổng trước BA-10 |
-| Nghiên cứu ngành và thị trường | `docs/research/01-vietnam-field-service-market-and-operating-model.md` | Bằng chứng công khai về mô hình vận hành, tuyển dụng/lương đăng tuyển, benchmark FSM, kho vật tư, dòng tiền, giá vốn/chi phí Work Order và căn cứ pháp lý-kế toán; phân biệt quan sát với đề xuất và khoảng trống |
+| Nghiên cứu ngành và thị trường | `docs/research/01-vietnam-field-service-market-and-operating-model.md` | Bằng chứng công khai về mô hình vận hành, tuyển dụng/lương đăng tuyển, benchmark FSM, kho vật tư, dòng tiền, giá vốn/chi phí Work Order, định giá/báo giá, điều phối/SLA và căn cứ pháp lý-kế toán; phân biệt quan sát với đề xuất và khoảng trống |
 | Bản đồ hệ thống | `SYSTEM_MAP.md` | Bắt đầu mọi công việc sửa chức năng hoặc cập nhật kiến trúc |
 
 ## 3. Tài liệu BA theo thứ tự phụ thuộc
@@ -146,7 +146,7 @@ Khi một nguồn thay đổi, phải rà soát các yêu cầu tham chiếu ngu
 
 ## 10.2. Nghiên cứu ngành và thị trường
 
-`docs/research/01-vietnam-field-service-market-and-operating-model.md` (RSH-01) lưu kết quả nghiên cứu bước đầu về mô hình dịch vụ tại nhà, đội kỹ thuật nội bộ và bảo trì hệ thống/công trình. Tài liệu có danh mục nguồn, giới hạn bằng chứng, ví dụ lương đăng tuyển, benchmark phần mềm, quản lý vật tư, thu tiền/công nợ, giá vốn và lợi nhuận theo Work Order, cùng căn cứ pháp lý-kế toán. Đây không phải khảo sát đại diện toàn ngành; phải đọc phần khoảng trống trước khi dùng làm cơ sở quyết định nghiệp vụ.
+`docs/research/01-vietnam-field-service-market-and-operating-model.md` (RSH-01) lưu kết quả nghiên cứu bước đầu về mô hình dịch vụ tại nhà, đội kỹ thuật nội bộ và bảo trì hệ thống/công trình. Tài liệu có danh mục nguồn, giới hạn bằng chứng, ví dụ lương đăng tuyển, benchmark phần mềm, quản lý vật tư, thu tiền/công nợ, giá vốn và lợi nhuận theo Work Order, định giá/báo giá, lập lịch/điều phối/SLA và căn cứ pháp lý-kế toán. Đây không phải khảo sát đại diện toàn ngành; phải đọc phần khoảng trống trước khi dùng làm cơ sở quyết định nghiệp vụ.
 
 ## 10. Sổ quyết định cần xác nhận
 
