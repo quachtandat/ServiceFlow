@@ -2571,6 +2571,14 @@ Các nội dung trên tiếp tục nằm trong nhóm OPEN/PROPOSED cho tới khi
 97. 5Sao — Phạm vi bảo hành 7 ngày cho dịch vụ vệ sinh điều hòa: https://5sao.com.vn/air-conditioner-cleaning-service
 98. Calibee — Phân biệt vệ sinh tiêu chuẩn, vệ sinh sâu, sửa chữa riêng và phạm vi bảo hành: https://calibee.com/en/aircon-cleaning/
 
+99. Q&Me — Vietnamese Household Appliance Ownership Trends, khảo sát hơn 1.000 người; tỷ lệ sở hữu thiết bị và khác biệt đô thị/thu nhập: https://qandme.net/en/report/vietnamese-household-appliance-ownership-trends.html
+100. Tổng cục Thống kê — Niên giám thống kê tóm tắt 2024, sản lượng một số sản phẩm công nghiệp chủ yếu: https://www.nso.gov.vn/wp-content/uploads/2026/01/Nien-giem-tom-tat-2024.pdf
+101. Vietnam News, 08/05/2026 — After-sales service for home appliances emerges as lucrative market in Việt Nam; bài báo dẫn Euromonitor và ý kiến người làm nghề, nguồn thứ cấp: https://vietnamnews.vn/economy/1780894/after-sales-service-for-home-appliances-emerges-as-lucrative-market-in-viet-nam.html
+102. Bộ Xây dựng — Công bố thông tin về nhà ở và thị trường bất động sản trong Quý II/2025: https://moc.gov.vn/vn/Pages/chitiettin.aspx?ChuyenmucID=1269&IDNews=87076
+103. Vietdata, 15/12/2025 — Vietnam Industrial Park Update 2025, dẫn số liệu Cơ quan đầu tư nước ngoài và danh mục khu công nghiệp: https://www.vietdata.vn/vi/post/vietnam-industrial-park-update-2025
+104. Knight Frank Vietnam — Q4 2025 Market Report, nguồn dữ liệu thị trường văn phòng TP.HCM: https://www.knightfrankvietnam.com.vn/media/ohjcizce/kfvn-q4-2025-market-report_en.pdf
+105. VnEconomy — Creating a complex ecosystem, dẫn dữ liệu Cơ quan đầu tư nước ngoài về khu công nghiệp và lao động đến cuối 2025: https://en.vneconomy.vn/creating-a-complex-ecosystem.htm
+
 ## 23. Nhật ký thay đổi
 
 | Phiên bản | Ngày | Nội dung |
