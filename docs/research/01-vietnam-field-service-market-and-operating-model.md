@@ -363,7 +363,185 @@ Trước khi đưa vào sản phẩm cần rà soát văn bản sửa đổi/b�
 
 Các quyết định này cần được ghi nhận ở Open Decisions Register và cập nhật BR/FR liên quan sau khi được doanh nghiệp phê duyệt.
 
-## 11. Danh mục nguồn đã sử dụng
+## 11. Nghiên cứu chuyên sâu: kho đội, kho xe và vòng đời vật tư
+
+### 11.1. Bằng chứng quy trình tại doanh nghiệp Việt Nam
+
+**Công ty Thủy điện Tuyên Quang (EVN)** ban hành quy định quản lý vật tư áp dụng trong doanh nghiệp, có quy trình lập và duyệt đề nghị xuất kho dựa trên phương án kỹ thuật/biên bản hiện trạng/khối lượng phát sinh; sau khi duyệt mới lập phiếu xuất kho và phiếu giao hàng trên ERP; thủ kho ghi số thực xuất, ngày tháng và người nhận ký. Quy định cũng nêu vật tư cấp nhưng không dùng hết phải quyết toán; nếu còn nhu cầu kỳ sau thì theo dõi theo bảng quyết toán, nếu không còn nhu cầu thì làm thủ tục nhập lại kho. Nguồn: https://tuyenquanghpc.com.vn/userfile/User/tcdl/files/2020/1/7-20220619174513120_QD%20ban%20hanh%20QLVT%20nam%202021.pdf
+
+Đây là quy trình nội bộ của một đơn vị điện lực/công nghiệp, không thể mặc định là quy trình bắt buộc cho doanh nghiệp dịch vụ nhỏ. Tuy nhiên, nó cho thấy một ví dụ thực tế về phân tách đề nghị, phê duyệt, phiếu xuất, giao nhận, quyết toán và nhập trả.
+
+**Công ty Cổ phần Cấp nước Trung An (SAWACO)** ban hành quy trình quản lý vật tư gồm mua hàng/nhập kho, tái nhập kho, xuất hàng. Tài liệu mô tả kiểm đếm và kiểm tra trước khi nhập; lập biên bản/phiếu tái nhập; nếu thừa thiếu phải lập biên bản báo người có trách nhiệm; người nhận ký phiếu xuất và thủ kho cập nhật thẻ kho. Nguồn: https://trungan.sawaco.com.vn/Images/Uploadfiles/Q%C4%90251%20QT%20Qu%E1%BA%A3n%20L%C3%BD%20V%E1%BA%ADt%20T%C6%B0.pdf
+
+Quy trình SAWACO ban hành năm 2016 nên chỉ dùng làm ví dụ tham khảo lịch sử; không xem là chính sách hiện hành của doanh nghiệp khác.
+
+### 11.2. Benchmark phần mềm quản lý kho kỹ thuật viên hiện trường
+
+Tài liệu Microsoft Dynamics 365 Field Service mô hình hóa kho hàng không chỉ là kho cố định, mà còn có thể là xe kỹ thuật viên, trung tâm phân phối hoặc điểm chứa hàng. Sản phẩm theo dõi lượng có sẵn, lượng đã phân bổ cho Work Order, lượng thực có và lượng đang đặt mua; hỗ trợ chuyển kho từ kho trung tâm sang xe kỹ thuật viên, giữa các xe, điều chỉnh tồn, tiêu hao vật tư trên Work Order, mua hàng và hàng trả lại. Khi chuyển kho, hệ thống tạo hai bút toán nhật ký tồn: giảm tại kho nguồn và tăng tại kho đích. Nguồn:
+- https://learn.microsoft.com/en-us/dynamics365/field-service/inventory-purchasing-returns-overview
+- https://learn.microsoft.com/en-us/dynamics365/field-service/transfer-inventory
+
+Odoo Field Service cho phép kỹ thuật viên ghi nhận sản phẩm sử dụng trong nhiệm vụ hiện trường, cập nhật tồn kho theo kho mặc định và thêm sản phẩm đã dùng vào hóa đơn theo cấu hình Time and Material Invoicing. Nguồn: https://www.odoo.com/documentation/18.0/applications/services/field_service/product_management.html
+
+Đây là benchmark chức năng của phần mềm quốc tế, không phải bằng chứng về mức độ sử dụng các tính năng này tại doanh nghiệp Việt Nam.
+
+### 11.3. Cấu trúc kho phù hợp để khảo sát cho ServiceFlow
+
+Không nên mặc định mọi doanh nghiệp cần tất cả loại kho. Cần khảo sát trước khi chốt cấu trúc. Các loại vị trí có thể xem xét:
+
+| Vị trí tồn | Mục đích | Người/đơn vị giữ trách nhiệm |
+|---|---|---|
+| Kho trung tâm | Tồn chính, nhận hàng nhà cung cấp, cấp cho khu vực/đội | Thủ kho |
+| Kho chi nhánh/khu vực | Tồn gần nơi phát sinh công việc, giảm thời gian cấp phát | Người phụ trách kho khu vực |
+| Kho xe/kho đội | Vật tư thường dùng mang theo xe hoặc giao cho đội | Người/đội được giao quản lý |
+| Vật tư đã phân bổ cho Work Order | Đã dành cho công việc nhưng chưa xác nhận sử dụng | Đội/nhân viên nhận giữ |
+| Vật tư đang mua/đang vận chuyển | Đã đặt nhưng chưa nhận/kiểm nhận xong | Mua hàng/kho theo dõi |
+
+Lưu ý: “kho xe” là một vị trí quản lý tồn trong hệ thống, không nhất thiết là kho kế toán độc lập hoặc pháp nhân riêng. Cách hạch toán và chứng từ chuyển kho phải do kế toán xác nhận.
+
+### 11.4. Phân loại vật tư và tài sản phải quản lý khác nhau
+
+| Nhóm | Ví dụ | Cách theo dõi nghiệp vụ đề xuất |
+|---|---|---|
+| Vật tư tiêu hao | Băng keo, dây rút, ốc vít, vật liệu phụ | Số lượng, đơn vị tính, lô nếu cần, Work Order sử dụng |
+| Linh kiện thay thế | Bo mạch, motor, van, cảm biến, tụ điện | Mã linh kiện, model tương thích, serial/lot nếu cần, thiết bị khách hàng và Work Order |
+| Vật tư dự phòng | Linh kiện giữ sẵn để xử lý sự cố | Mức tồn tối thiểu, vị trí, thời gian mua và mức độ quan trọng |
+| Công cụ/dụng cụ tái sử dụng | Máy khoan, đồng hồ đo, máy hút chân không | Mã tài sản/công cụ, serial, người/đội giữ, tình trạng, lịch kiểm tra/bảo dưỡng |
+| Vật tư thu hồi từ khách | Linh kiện tháo ra khi sửa chữa | Tách trạng thái chờ đánh giá, còn dùng được, cần phục hồi, hỏng/loại bỏ |
+| Vật tư khách giao/giữ hộ | Linh kiện khách cung cấp để lắp | Theo dõi riêng chủ sở hữu, tình trạng và bàn giao; không nhập thành tồn thuộc sở hữu doanh nghiệp nếu không có căn cứ |
+
+Thông tư 99/2025/TT-BTC phân biệt tài khoản 152 (nguyên liệu, vật liệu) và 153 (công cụ, dụng cụ); tài khoản 154 dùng để tập hợp chi phí sản xuất, kinh doanh dở dang và giá thành dịch vụ. Việc phân loại từng mặt hàng vào tài khoản kế toán và cách phân bổ phải do kế toán quyết định theo bản chất, giá trị, thời gian sử dụng và chính sách kế toán. Nguồn Công báo: https://congbao.chinhphu.vn/tai-ve-van-ban-so-99-2025-tt-btc-46529-59637?format=pdf
+
+### 11.5. Luồng vật tư từ kho đến Work Order và quay lại
+
+Luồng tham khảo để kiểm chứng với doanh nghiệp:
+
+1. Work Order hoặc kế hoạch bảo trì xác định nhu cầu vật tư.
+2. Điều phối/đội kỹ thuật tạo đề nghị cấp phát, nêu mục đích, mã vật tư, số lượng và thời điểm cần.
+3. Kho kiểm tra tồn, vật tư đã được phân bổ và hàng đang về.
+4. Người có thẩm quyền duyệt nếu vượt định mức/hạn mức hoặc theo policy doanh nghiệp.
+5. Kho lập phiếu xuất, giao hàng và ghi số thực xuất.
+6. Người nhận xác nhận số lượng, tình trạng và trách nhiệm bảo quản.
+7. Kỹ thuật viên ghi nhận vật tư thực tế sử dụng trên Work Order.
+8. Vật tư chưa sử dụng được hoàn trả hoặc chuyển sang Work Order khác theo giao dịch có kiểm soát.
+9. Vật tư tháo ra/thu hồi được đưa vào trạng thái chờ đánh giá, không tự động nhập lại tồn sử dụng được.
+10. Đối soát số lượng cấp, sử dụng, hoàn trả, thu hồi, hỏng và chênh lệch; lưu bằng chứng và lý do.
+
+Không được đồng nhất các trạng thái:
+- Đã xuất khỏi kho trung tâm.
+- Đã giao và kỹ thuật viên xác nhận nhận.
+- Đã phân bổ cho Work Order.
+- Đã sử dụng thực tế.
+- Đã hoàn trả.
+- Đã thu hồi từ thiết bị khách hàng.
+- Đã xác nhận hỏng/loại bỏ.
+- Chưa xác định được nguyên nhân chênh lệch.
+
+**Điểm kiểm soát cốt lõi:** xuất kho không đồng nghĩa đã tiêu hao. Microsoft Dynamics cũng tách lượng có sẵn, lượng phân bổ và lượng thực có; quy định EVN yêu cầu quyết toán vật tư đã cấp và làm thủ tục nhập lại đối với vật tư thừa không còn nhu cầu.
+
+### 11.6. Xử lý vật tư hoàn trả và vật tư thu hồi
+
+Cần phân biệt hai loại giao dịch khác nhau:
+
+**Vật tư thừa chưa sử dụng**
+- Còn nguyên trạng, có thể tái sử dụng nếu kiểm tra đạt.
+- Lập yêu cầu/phiếu hoàn trả, kiểm đếm, xác nhận chất lượng và nhập lại đúng kho.
+- Liên kết phiếu xuất ban đầu, người trả, Work Order và số lượng hoàn.
+- Nếu đội còn nhu cầu giữ để sử dụng trong kỳ sau, phải có cơ chế giữ tồn tại vị trí/đơn vị được giao và đối soát, không để hàng nằm ngoài hệ thống.
+
+**Vật tư tháo ra từ thiết bị khách hàng**
+- Chưa mặc định là tài sản của doanh nghiệp hoặc hàng có thể dùng lại.
+- Cần ghi nguồn gốc thiết bị, Work Order, lý do tháo, tình trạng, chủ sở hữu và quyết định của khách/doanh nghiệp.
+- Phân loại chờ trả khách, chờ bảo hành nhà cung cấp, chờ kiểm định, còn sử dụng được, cần sửa chữa hoặc phế thải.
+- Nếu thuộc khách hàng, phải có chứng từ bàn giao/giữ hộ; không trộn với tồn kho của công ty.
+- Nếu thuộc công ty và được phép thu hồi, phải có bước đánh giá tình trạng/giá trị trước khi nhập vào kho phù hợp.
+
+Quy định EVN Tuyên Quang có quy trình đánh giá vật tư thu hồi theo tình trạng còn sử dụng được, cần phục hồi hoặc hư hỏng/không còn nhu cầu; sau đánh giá lập biên bản, xác định giá trị và nhập kho riêng. Đây là ví dụ kiểm soát trong môi trường tài sản kỹ thuật lớn, không nên bê nguyên mức độ hội đồng/định giá sang doanh nghiệp dịch vụ nhỏ.
+
+### 11.7. Mua hàng, nhận hàng và nhập kho
+
+Tách các sự kiện để không ghi nhận hàng tồn trước khi thực tế nhận/kiểm nhận:
+- Đề nghị mua vật tư gắn Work Order, kế hoạch bảo trì hoặc mức tồn tối thiểu.
+- Duyệt nhu cầu và ngân sách theo thẩm quyền.
+- Yêu cầu báo giá/chọn nhà cung cấp/đơn đặt hàng.
+- Nhà cung cấp giao hàng.
+- Kho kiểm số lượng, mã hàng, quy cách, tình trạng; bộ phận kỹ thuật kiểm tra chất lượng khi cần.
+- Lập biên bản chênh lệch/thiếu/hỏng nếu có.
+- Chỉ sau khi đủ điều kiện nhận mới lập phiếu nhập và cập nhật tồn.
+- Hóa đơn và công nợ nhà cung cấp được đối chiếu với đơn hàng, phiếu nhận/nhập và chứng từ liên quan.
+
+Thông tư 99/2025/TT-BTC quy định hàng đã thuộc quyền sở hữu doanh nghiệp nhưng chưa về hoặc đang chờ kiểm nghiệm/kiểm nhận nhập kho có thể thuộc hàng mua đang đi đường theo điều kiện của tài khoản 151. Vì vậy, hệ thống không nên gộp trạng thái “đã đặt mua”, “đang giao”, “đã đến chờ kiểm nhận” và “đã nhập kho” thành một trạng thái duy nhất.
+
+### 11.8. Kiểm kê và xử lý chênh lệch
+
+Quy định EVN Tuyên Quang định nghĩa kiểm kê là cân, đong, đo, đếm, xác nhận/đánh giá chất lượng và giá trị để đối chiếu với sổ kế toán. Đây là cách tiếp cận phù hợp để tham khảo cho kho trung tâm, kho khu vực và kho xe.
+
+Đề xuất kiểm soát:
+- Kiểm kê theo vị trí, người giữ và nhóm vật tư.
+- Đối chiếu tồn hệ thống với tồn thực tế, gồm số lượng và tình trạng.
+- Ghi nhận nguyên nhân: chưa đồng bộ giao dịch, cấp phát chưa ký nhận, dùng chưa ghi nhận, hoàn trả chưa nhập, hỏng, mất, nhầm mã/đơn vị tính hoặc nguyên nhân chưa rõ.
+- Tạo phiếu điều chỉnh sau khi có xác minh và phê duyệt; không cho người giữ kho tự duyệt chênh lệch do chính mình tạo.
+- Với kho xe, kiểm kê khi bàn giao xe/người giữ, thay đổi đội hoặc theo chu kỳ do doanh nghiệp quy định.
+- Không tự động quy trách nhiệm hoặc trừ lương từ chênh lệch kiểm kê.
+
+### 11.9. Các báo cáo cần đánh giá
+
+| Báo cáo | Câu hỏi quản trị |
+|---|---|
+| Tồn theo kho/vị trí/xe/người giữ | Vật tư đang nằm ở đâu, ai chịu trách nhiệm? |
+| Tồn có sẵn và tồn đã phân bổ | Có thể cấp cho Work Order mới hay đã cam kết cho việc khác? |
+| Tuổi tồn và vật tư ít luân chuyển | Có tồn đọng, lỗi thời hoặc cần điều chuyển? |
+| Xuất dùng theo Work Order | Công việc nào tiêu hao vật tư gì, bao nhiêu? |
+| Cấp phát so với sử dụng/hoàn trả | Vật tư nào còn ở đội, đã dùng hay chưa quyết toán? |
+| Vật tư thu hồi | Linh kiện tháo ra đang chờ đánh giá, trả khách, bảo hành hay xử lý? |
+| Chênh lệch kiểm kê | Chênh lệch theo kho, nhóm hàng, người giữ, nguyên nhân? |
+| Mua hàng và hàng đang về | Đơn nào trễ, thiếu, chờ kiểm nhận, chưa nhập? |
+| Giá trị vật tư theo Work Order | Chi phí vật tư trực tiếp của từng dịch vụ là bao nhiêu? |
+
+### 11.10. Đề xuất phạm vi triển khai theo giai đoạn
+
+Để tránh làm hệ thống kho quá phức tạp ngay từ đầu, có thể khảo sát và chia phạm vi như sau:
+
+**Giai đoạn cơ bản**
+- Danh mục vật tư, đơn vị tính, kho trung tâm.
+- Nhập, xuất, chuyển kho, kiểm kê và điều chỉnh có phê duyệt.
+- Cấp phát theo Work Order và người nhận.
+- Ghi nhận sử dụng thực tế, hoàn trả và chênh lệch.
+- Nhật ký giao dịch và đối chiếu tồn.
+
+**Giai đoạn mở rộng**
+- Kho khu vực và kho xe/kho đội.
+- Tồn tối thiểu, gợi ý bổ sung, hàng đang đặt.
+- Quét mã vạch/QR, lô/serial và hạn sử dụng nếu loại hàng yêu cầu.
+- Vật tư thu hồi, bảo hành nhà cung cấp, linh kiện trả khách.
+- Điều chuyển giữa xe/đội, kiểm kê khi bàn giao nhân sự/phương tiện.
+
+**Giai đoạn nâng cao**
+- Dự báo nhu cầu theo lịch bảo trì, lịch sử hỏng và Work Order.
+- Tối ưu tồn theo vùng, mức độ quan trọng và thời gian cung ứng.
+- Đối chiếu giá thành vật tư với định mức, giá mua và chi phí thực tế.
+- Tích hợp ERP/kế toán khi nghiệp vụ và dữ liệu đã ổn định.
+
+Đây là lộ trình đề xuất, không phải quyết định phạm vi đã được doanh nghiệp phê duyệt.
+
+### 11.11. Các quyết định cần doanh nghiệp xác nhận
+
+1. Có kho xe/kho đội hay chỉ cấp phát theo từng Work Order?
+2. Ai là người chịu trách nhiệm vật tư trong xe: từng kỹ thuật viên, đội trưởng hay người quản lý xe?
+3. Vật tư nào được giữ thường xuyên trên xe và mức tồn tối thiểu là bao nhiêu?
+4. Có cho phép kỹ thuật viên đổi vật tư giữa hai xe/đội trực tiếp tại hiện trường không? Ai xác nhận?
+5. Vật tư thừa được giữ lại cho kỳ sau hay phải hoàn về kho theo từng loại?
+6. Có yêu cầu khách hàng ký xác nhận vật tư đã sử dụng/thay thế không?
+7. Linh kiện tháo ra thuộc khách hàng hay công ty? Ai quyết định giữ, trả, bảo hành hoặc thu hồi?
+8. Dụng cụ đo, máy móc và công cụ tái sử dụng có quản lý theo serial/người giữ/lịch kiểm định không?
+9. Tần suất kiểm kê kho trung tâm, kho khu vực và kho xe?
+10. Hạn mức cấp phát, điều chuyển và điều chỉnh tồn do vai trò nào phê duyệt?
+11. Khi thiếu vật tư tại hiện trường, có được mua khẩn cấp không? Hạn mức và chứng từ cần có?
+12. Cách xử lý vật tư hỏng do vận chuyển, lắp đặt, lỗi nhà cung cấp hoặc lỗi thao tác?
+
+Không tự điền giá trị mặc định cho các quyết định này. Khi doanh nghiệp trả lời, cập nhật Open Decisions Register, BA-04, BA-06, BA-07, BA-08 và BA-09 theo tác động thực tế.
+
+## 12. Danh mục nguồn đã sử dụng
 
 1. Đồng Hồ Hải Triều — Tuyển dụng kỹ thuật viên điện/điện lạnh nội bộ: https://tuyendung.donghohaitrieu.com/ky-thuat-vien-dien-dien-lanh
 2. TopCV — Black Pearl, kỹ thuật điện nước Hải Phòng: https://www.topcv.vn/viec-lam/nhan-vien-ky-thuat-dien-nuoc/2235897.html
@@ -377,7 +555,13 @@ Các quyết định này cần được ghi nhận ở Open Decisions Register 
 10. Odoo 19 — Worksheets: https://www.odoo.com/documentation/19.0/applications/services/field_service/worksheets.html
 11. CONSFAST — Tính năng ERP cho thi công, kho, mua hàng, nhân sự và tài chính: https://consfast.vn/tinh-nang-noi-bat-erp-consfast
 12. JobOKO — Báo cáo thị trường tuyển dụng, việc làm 2027 (dữ liệu tuyển dụng 2026, khảo sát HR và người lao động): https://f-vn.joboko.com/docs/bao-cao-thi-truong-2026-2027/VI_%5BJobOKO%5D_bao_cao_thi_truong_tuyen_dung_2027.pdf
-13. Cổng Công báo Chính phủ — Bộ luật Lao động 45/2019/QH14, bản Công báo: https://congbao.chinhphu.vn/tai-ve-van-ban-so-45-2019-qh14-30232-29070?format=pdf
+13. Cổng Công báo Chính phủ — Thông tư 99/2025/TT-BTC hướng dẫn Chế độ kế toán doanh nghiệp: https://congbao.chinhphu.vn/tai-ve-van-ban-so-99-2025-tt-btc-46529-59637?format=pdf
+14. Công ty Thủy điện Tuyên Quang (EVN) — Quy định quản lý vật tư QyĐ-02-04 (sửa đổi 2021, hiệu lực 16/01/2022): https://tuyenquanghpc.com.vn/userfile/User/tcdl/files/2020/1/7-20220619174513120_QD%20ban%20hanh%20QLVT%20nam%202021.pdf
+15. Công ty Cổ phần Cấp nước Trung An — Quy trình quản lý vật tư ban hành kèm Quyết định 251/QĐ-TA-TCHC (2016): https://trungan.sawaco.com.vn/Images/Uploadfiles/Q%C4%90251%20QT%20Qu%E1%BA%A3n%20L%C3%BD%20V%E1%BA%ADt%20T%C6%B0.pdf
+16. Microsoft Learn — Dynamics 365 Field Service, inventory/purchasing/returns: https://learn.microsoft.com/en-us/dynamics365/field-service/inventory-purchasing-returns-overview
+17. Microsoft Learn — Transfer inventory between warehouses: https://learn.microsoft.com/en-us/dynamics365/field-service/transfer-inventory
+18. Odoo 18 — Field Service product management: https://www.odoo.com/documentation/18.0/applications/services/field_service/product_management.html
+19. Cổng Công báo Chính phủ — Bộ luật Lao động 45/2019/QH14, bản Công báo: https://congbao.chinhphu.vn/tai-ve-van-ban-so-45-2019-qh14-30232-29070?format=pdf
 14. Cổng Công báo Chính phủ — Văn bản hợp nhất Bộ luật Lao động: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/8/46084/58727-1-20251309-1310125-vbhn-vpqh.pdf
 
 ## 11. Nhật ký thay đổi
@@ -388,3 +572,4 @@ Các quyết định này cần được ghi nhận ở Open Decisions Register 
 | 0.2 | 25/12/2026 | Bổ sung dữ liệu lương JobOKO 2026–2027, phương pháp và giới hạn đại diện; bổ sung hình thức trả lương, kỳ hạn, bảng kê và quy định thưởng/phụ cấp |
 | 0.3 | 25/12/2026 | Bổ sung Điều 102 về giới hạn khấu trừ tiền lương và nguyên tắc không tự động khấu trừ chênh lệch tiền/vật tư |
 | 0.4 | 25/12/2026 | Nghiên cứu sâu cấu phần thu nhập, bốn mô hình trả lương, tiêu chí thưởng, thời gian di chuyển/chờ, phân bổ chi phí nhân công và quyết định cần xác nhận |
+| 0.5 | 25/12/2026 | Bổ sung nghiên cứu kho đội/kho xe, luồng cấp phát-sử dụng-hoàn trả-thu hồi, mua hàng, kiểm kê, benchmark FSM và căn cứ kế toán |
