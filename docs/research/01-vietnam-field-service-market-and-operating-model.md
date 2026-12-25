@@ -2688,7 +2688,156 @@ Mỗi lần kiểm thử vận hành cần ghi số đội/người tham gia, s�
 
 Các nội dung này tiếp tục ở trạng thái OPEN/PROPOSED. Không dùng các ví dụ tuyển dụng, giá nhiên liệu một ngày hay bảng giá PPE để biến thành ngân sách được duyệt.
 
-## 23. Danh mục nguồn đã sử dụng
+## 23. Lợi nhuận và hiệu quả kinh tế theo nhóm dịch vụ
+
+## 23. Lợi nhuận và hiệu quả kinh tế theo nhóm dịch vụ
+
+### 23.1. Giới hạn dữ liệu và nguyên tắc kết luận
+
+Nguồn công khai tại Việt Nam cung cấp nhiều bảng giá bán lẻ, nhưng rất ít doanh nghiệp công bố đồng thời doanh thu thực thu, lương và giờ công thực tế, vật tư tiêu hao, chi phí di chuyển, chi phí quản lý, tỷ lệ làm lại và bảo hành. Vì vậy, chưa đủ cơ sở để kết luận biên lợi nhuận thực tế của một doanh nghiệp dịch vụ kỹ thuật tại Việt Nam hoặc của ServiceFlow.
+
+Cần phân biệt:
+- **Giá niêm yết:** giá công khai cho khách, có thể chưa VAT, có thể thay đổi theo khu vực, thời điểm và điều kiện.
+- **Giá trị báo giá/được duyệt:** số tiền khách đồng ý trả theo phạm vi đã chốt.
+- **Doanh thu ghi nhận:** xử lý theo chính sách kế toán và điều kiện hoàn thành/cung cấp dịch vụ; không đồng nhất với số tiền thu.
+- **Tiền đã thu:** dòng tiền thực nhận, có thể khác doanh thu và có thể gồm khoản khách trả trước.
+- **Lãi góp:** doanh thu thuần trừ chi phí biến đổi/trực tiếp được quy thuộc.
+- **Lợi nhuận đội/doanh nghiệp:** kết quả sau khi trừ thêm chi phí cố định, chi phí chung và chi phí quản lý phù hợp.
+
+Không lấy giá bán trừ lương cơ bản rồi gọi phần còn lại là lợi nhuận.
+
+### 23.2. Bằng chứng giá công khai và cấu trúc cạnh tranh
+
+Một số mức giá công khai có thể dùng để tham khảo cấu trúc thị trường:
+
+| Nhà cung cấp/nguồn | Dịch vụ/điều kiện công khai | Giá tham khảo | Giới hạn so sánh |
+|---|---|---:|---|
+| HCARE | Vệ sinh máy lạnh treo tường 1–1,5HP | 130.000đ/bộ | Giá công khai, phạm vi gồm kiểm tra gas, không gồm nạp gas |
+| bTaskee | Vệ sinh máy lạnh treo tường dưới 2HP | Từ 216.000đ/lần | Giá trên trang dịch vụ; cần kiểm tra điều kiện địa bàn/khung giờ |
+| FixME | Vệ sinh máy lạnh treo tường | 200.000đ/bộ | Giá tham khảo; có thể thay đổi theo địa bàn, giờ cao điểm/ngày lễ |
+| Calibee | Vệ sinh máy lạnh treo tường tiêu chuẩn | 250.000đ/bộ | Giá chưa VAT; công suất và chiều dài ống có thể ảnh hưởng |
+| 5Sao | Vệ sinh máy lạnh treo tường dưới 2HP, 1 bộ | 200.000đ, đã gồm VAT | Trang công bố thời gian ước tính 1 giờ; không có dữ liệu thời gian di chuyển hoặc chi phí thực tế |
+| Thợ Việt | Vệ sinh máy lạnh treo tường hộ gia đình | 200.000đ tổng đài; 170.000đ qua app | Có mức giảm theo số lượng; giá qua app và điều kiện phụ phí khác nhau |
+| Thợ Việt | Vệ sinh máy lạnh treo tường tại văn phòng/công ty | 220.000đ/bộ; giảm theo số lượng | Phạm vi và giá theo số lượng; không đại diện giá hợp đồng B2B toàn thị trường |
+
+Những mức trên không thể xếp hạng rẻ/đắt trực tiếp nếu khác VAT, công suất, tình trạng máy, số lượng, khu vực, phí di chuyển, vật tư, bảo hành hoặc quy trình làm sạch. Giá dịch vụ là benchmark cạnh tranh, không phải bằng chứng về giá vốn hay biên lợi nhuận.
+
+### 23.3. Kinh tế đơn vị theo nhóm dịch vụ
+
+| Nhóm dịch vụ | Đơn vị tính giá phù hợp để khảo sát | Chi phí trực tiếp cần đo | Rủi ro làm sai khi tính lợi nhuận |
+|---|---|---|---|
+| Vệ sinh/bảo dưỡng máy lạnh dân dụng | Bộ/thiết bị, có bậc giá theo công suất và số lượng | Giờ-người, hóa chất/vật tư, di chuyển, dụng cụ, PPE, phí vào tòa nhà | Bỏ qua thời gian di chuyển, số lượng máy trên cùng tuyến, thời gian vệ sinh khác nhau |
+| Sửa chữa điện lạnh | Phí kiểm tra + công sửa + linh kiện/vật tư theo báo giá | Giờ chẩn đoán, giờ sửa, linh kiện, bảo hành, quay lại, công cụ đo | Gộp linh kiện vào công sửa; không tính thời gian chẩn đoán hoặc lỗi tái phát |
+| Lắp đặt/tháo dỡ/di dời | Bộ/thiết bị + mét vật tư + điều kiện vị trí | Nhân lực theo số người, ống/dây/giá đỡ, vận chuyển, khoan/đục, thiết bị nâng và an toàn | Báo giá theo bộ nhưng không đo chiều dài ống, vị trí khó và rủi ro làm việc trên cao |
+| Điện/nước dân dụng | Theo giờ/gói hoặc từng hạng mục sau khảo sát | Giờ xử lý, vật tư, kiểm tra, di chuyển, chi phí phát sinh được khách duyệt | Gói giờ không giới hạn rõ phạm vi; không tách vật tư và phát sinh |
+| Bảo trì nhiều thiết bị tại cơ sở | Theo thiết bị, lượt, kỳ hoặc hợp đồng | Nhân công theo lịch, thời gian đi tuyến, vật tư định kỳ, quản lý tài sản, báo cáo | Giá mỗi thiết bị thấp nhưng bỏ qua chi phí di chuyển, điều phối, hồ sơ và SLA |
+| Bảo trì tòa nhà/nhà xưởng | Hợp đồng/kỳ, hạng mục hoặc đơn giá theo khối lượng | Kỹ năng chuyên sâu, ca trực, vật tư dự phòng, kiểm định, an toàn, bảo hiểm, SLA | Định giá thấp do chưa tính ca trực, trách nhiệm sự cố, phụ tùng và điều kiện công trình |
+
+Không áp một công thức đơn giá duy nhất cho mọi nhóm dịch vụ. Đơn vị tính giá phải khớp với phạm vi khách hàng có thể xác nhận và dữ liệu chi phí doanh nghiệp có thể đo.
+
+### 23.4. Mô hình lãi góp theo Work Order
+
+Cấu trúc quản trị đề xuất:
+
+**Doanh thu thuần Work Order = giá trị dịch vụ được ghi nhận − giảm giá/chiết khấu/hoàn trả doanh thu theo chính sách kế toán.**
+
+**Chi phí trực tiếp Work Order = nhân công trực tiếp + vật tư thực sử dụng + chi phí di chuyển phân bổ + chi phí thuê ngoài/thiết bị trực tiếp + khoản trực tiếp khác.**
+
+**Lãi góp Work Order = doanh thu thuần Work Order − chi phí trực tiếp Work Order.**
+
+**Tỷ lệ lãi góp = lãi góp Work Order / doanh thu thuần Work Order.**
+
+Báo cáo quản trị cần hiển thị riêng:
+- Giá báo, giá khách duyệt và giá trị nghiệm thu.
+- Doanh thu ghi nhận và tiền đã thu.
+- Khoản phải thu/khách trả trước.
+- Lãi góp trước chi phí chung.
+- Chi phí chung được phân bổ.
+- Chi phí bảo hành/làm lại phát sinh sau đó.
+- Lợi nhuận theo đội/khu vực/kỳ sau phân bổ.
+
+Nếu có VAT, phải so sánh giá và doanh thu trên cùng cơ sở trước/không bao gồm VAT theo phương pháp kế toán áp dụng. Không lấy giá đã gồm VAT trừ chi phí chưa VAT để tính biên lợi nhuận mà không điều chỉnh.
+
+### 23.5. Điểm hòa vốn và công suất
+
+Với một nhóm dịch vụ có giá bán và cấu trúc chi phí tương đối ổn định:
+
+**Lãi góp bình quân mỗi Work Order = doanh thu thuần bình quân − chi phí biến đổi bình quân.**
+
+**Số Work Order hòa vốn kỳ = chi phí cố định kỳ / lãi góp bình quân mỗi Work Order.**
+
+Công thức chỉ có ý nghĩa khi lãi góp bình quân dương và tập Work Order tương đối đồng nhất. Nếu nhiều nhóm dịch vụ có lãi góp khác nhau, cần dùng cơ cấu dịch vụ dự kiến và trọng số doanh thu/lãi góp; không lấy một mức bình quân tùy tiện.
+
+Phải tính điểm hòa vốn cùng năng lực đội:
+- Số Work Order hòa vốn có nằm trong công suất khả dụng không?
+- Công suất đó có đạt được mà không vi phạm giờ làm, an toàn và chất lượng không?
+- Có đủ nhu cầu theo mùa vụ để duy trì đội không?
+- Số Work Order có đủ lớn để bù thời gian di chuyển, khảo sát, chờ và làm lại không?
+- Tăng số việc có buộc tăng ca, thêm người, thêm xe hoặc mở kho không?
+
+Một mô hình có lãi góp dương trên mỗi Work Order vẫn có thể lỗ ở cấp đội nếu khối lượng không đủ bù chi phí cố định. Ngược lại, không nên kết luận một Work Order riêng lẻ lỗ chỉ vì bị phân bổ toàn bộ chi phí cố định tháng vào một việc.
+
+### 23.6. So sánh theo kịch bản và độ nhạy
+
+Không có dữ liệu doanh nghiệp để điền số liệu giả định cho giá vốn. Khi có dữ liệu pilot, nên chạy ít nhất các kịch bản:
+- **Cơ sở:** trung vị giờ công, vật tư, km và tỷ lệ hoàn thành của nhóm dịch vụ.
+- **Nhu cầu thấp:** số Work Order thấp, thời gian nhàn rỗi tăng, chi phí cố định giữ nguyên.
+- **Mùa cao điểm:** số việc tăng, nhưng có thể phát sinh OT, thời gian chờ, trễ hẹn và làm lại.
+- **Tuyến phân tán:** km/Work Order tăng, thời gian di chuyển tăng.
+- **Tuyến gom cụm:** nhiều khách trong cùng khu vực, chia sẻ chi phí di chuyển nhưng phải tính điều phối và khung giờ.
+- **Sự cố/bảo hành tăng:** tỷ lệ quay lại và chi phí khắc phục tăng.
+- **B2B nhiều thiết bị:** giá mỗi thiết bị có thể giảm theo số lượng nhưng giảm thời gian di chuyển trên mỗi thiết bị; cần đo tổng giờ-người và chi phí phục vụ hợp đồng.
+
+Các kịch bản phải lấy từ dữ liệu thực tế hoặc ghi rõ giả định, không đưa các tỷ lệ tăng/giảm tự đặt thành dự báo.
+
+### 23.7. Bộ chỉ số cần theo dõi
+
+| Chỉ số | Công thức/định nghĩa | Mục đích |
+|---|---|---|
+| Average selling price | Doanh thu thuần / số Work Order hoàn thành | Theo dõi giá bán thực tế |
+| Direct labor hours/WO | Tổng giờ-người trực tiếp / Work Order | So sánh năng suất theo dịch vụ |
+| Direct labor cost/WO | Tổng chi phí lao động trực tiếp / Work Order | Tính giá vốn nhân công |
+| Travel cost/WO | Chi phí tuyến được phân bổ / Work Order | Đo ảnh hưởng địa bàn |
+| Material consumption/WO | Giá trị vật tư thực sử dụng / Work Order | Kiểm soát vật tư |
+| Rework rate | Work Order phải làm lại / Work Order hoàn thành | Chất lượng |
+| Warranty cost ratio | Chi phí bảo hành được quy thuộc / doanh thu thuần tương ứng | Đo chi phí sau bán |
+| Contribution margin | Lãi góp / doanh thu thuần | Hiệu quả trước chi phí chung |
+| Team utilization | Giờ trực tiếp / giờ có thể phân công | Mức sử dụng năng lực |
+| On-time completion | Work Order đúng hẹn / Work Order đến hạn | Chất lượng điều phối |
+| Collection rate | Tiền đã thu / khoản đến hạn thu trong kỳ | Dòng tiền và công nợ |
+| Customer acceptance rate | Báo giá được khách chấp thuận / báo giá đã gửi | Hiệu quả báo giá |
+
+Cần định nghĩa mẫu số và thời điểm chốt nhất quán. Ví dụ, tỷ lệ thu tiền trong kỳ không được dùng tiền khách trả trước để kết luận toàn bộ dịch vụ đã sinh lời.
+
+### 23.8. Kế hoạch pilot đo lợi nhuận
+
+1. Chọn nhóm dịch vụ có phạm vi rõ và đội đủ năng lực.
+2. Ghi nhận giá báo, giá duyệt, giá nghiệm thu và điều chỉnh phát sinh.
+3. Gắn mọi giờ-người, vật tư thực sử dụng, km, chi phí trực tiếp và bảo hành vào Work Order.
+4. Ghi nhận doanh thu, khoản thu, khoản trả trước và công nợ tách biệt.
+5. Đối soát dữ liệu Work Order với bảng lương, kho, phương tiện và chứng từ kế toán.
+6. Phân tích theo dịch vụ, khách hàng, tuyến, đội, mùa vụ và kênh tiếp nhận.
+7. Tính lãi góp trước, sau đó mới phân bổ chi phí chung ở cấp đội/kỳ.
+8. Chỉ công bố biên lợi nhuận khi dữ liệu chi phí và doanh thu đã được đối soát; ghi rõ số Work Order, kỳ đo và các trường hợp bị loại.
+
+Chưa ấn định số lượng Work Order tối thiểu hoặc thời gian pilot vì chưa biết quy mô doanh nghiệp, số đội và biến động mùa vụ. Kết quả pilot ban đầu là dữ liệu vận hành của mẫu được quan sát, không tự động đại diện cho toàn thị trường.
+
+### 23.9. Các quyết định chưa thể kết luận
+
+- Bảng giá theo nhóm dịch vụ, công suất, địa bàn, giờ phục vụ và số lượng.
+- Cách tách phí kiểm tra, phí di chuyển, công sửa, linh kiện và vật tư.
+- Quy tắc chiết khấu cho nhiều thiết bị/khách B2B và thẩm quyền duyệt.
+- Chính sách VAT, thời điểm ghi nhận doanh thu và xử lý khách trả trước theo tình huống.
+- Cơ sở phân bổ chi phí tuyến, chi phí chung và công suất nhàn rỗi.
+- Mức lãi góp mục tiêu, điểm hòa vốn và tiêu chí nhận/không nhận việc.
+- Cách quy thuộc bảo hành/làm lại và xử lý tranh chấp nguyên nhân.
+- Mức SLA và giá phụ thu cho khẩn cấp/ngoài giờ.
+- Cỡ mẫu, thời gian pilot và điều kiện mở rộng.
+
+Các mục này tiếp tục OPEN/PROPOSED; chưa chuyển thành bảng giá, validation hoặc KPI cứng trong hệ thống.
+
+## 24. Danh mục nguồn đã sử dụng
+120. Thợ Việt — Bảng giá dịch vụ cập nhật 12/2026, có giá vệ sinh máy lạnh hộ gia đình/văn phòng và bậc giá theo số lượng: https://thoviet.com.vn/bang-gia-dich-vu-tho-viet
 1. Đồng Hồ Hải Triều — Tuyển dụng kỹ thuật viên điện/điện lạnh nội bộ: https://tuyendung.donghohaitrieu.com/ky-thuat-vien-dien-dien-lanh
 2. TopCV — Black Pearl, kỹ thuật điện nước Hải Phòng: https://www.topcv.vn/viec-lam/nhan-vien-ky-thuat-dien-nuoc/2235897.html
 3. TopCV — IMP, kỹ thuật viên bảo trì điện: https://www.topcv.vn/viec-lam/ky-thuat-vien-bao-tri-dien/2317445.html
@@ -2820,7 +2969,7 @@ Các nội dung này tiếp tục ở trạng thái OPEN/PROPOSED. Không dùng 
 118. An Toàn Nam Việt — Bảng giá tham khảo huấn luyện an toàn lao động theo nhóm, mức giá thay đổi theo số lượng và điều kiện: https://en.antoannamviet.com/chung-chi-huan-luyen-an-toan-lao-dong/
 119. Nam Phương — Bảng giá tham khảo phụ kiện bảo hộ lao động kỹ sư, cần đối chiếu tiêu chuẩn và báo giá thực tế: https://dongphucnamphuong.com/phu-kien-bao-ho-lao-dong-ky-su/
 
-## 24. Nhật ký thay đổi
+## 25. Nhật ký thay đổi
 
 | Phiên bản | Ngày | Nội dung |
 |---|---|---|
@@ -2839,4 +2988,4 @@ Các nội dung này tiếp tục ở trạng thái OPEN/PROPOSED. Không dùng 
 | 1.3 | 25/12/2026 | Bổ sung số liệu thị trường thiết bị gia dụng có giới hạn phạm vi, benchmark giá dịch vụ công khai tại Việt Nam, dữ liệu lương JobOKO 2026 và khoảng trống khảo sát thực địa |
 | 1.4 | 25/12/2026 | Bổ sung so sánh mô hình đội nội bộ, nền tảng partner, trung tâm ủy quyền, hợp đồng bảo trì B2B và benchmark bảo hành dịch vụ |
 | 1.5 | 25/12/2026 | Bổ sung phân khúc hộ gia đình/căn hộ, cửa hàng/văn phòng, tòa nhà và nhà xưởng; so sánh B2C/B2B, mùa vụ, giả thuyết hành vi mua, đề xuất pilot và kế hoạch khảo sát thực địa |
-| 1.6 | 25/12/2026 | Bổ sung benchmark lương, bảo hiểm, lương tối thiểu 2027, OT, phương tiện, PPE, mô hình giá vốn Work Order, năng lực phục vụ và kế hoạch đo pilot |
+| 1.6 | 25/12/2026 | Bổ sung benchmark lương, bảo hiểm, lương tối thiểu 2027, OT, phương tiện, PPE, mô hình giá vốn Work Order, năng lực phục vụ và kế hoạch đo pilot |\n| 1.7 | 25/12/2026 | Bổ sung so sánh giá công khai theo nhóm dịch vụ, mô hình lãi góp, điểm hòa vốn, độ nhạy công suất, KPI kinh tế đơn vị và kế hoạch pilot đo lợi nhuận |
