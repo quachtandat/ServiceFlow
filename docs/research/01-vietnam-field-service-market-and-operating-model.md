@@ -1,7 +1,7 @@
 # Nghiên cứu thị trường và mô hình vận hành dịch vụ kỹ thuật tại Việt Nam
 
 - Mã tài liệu: RSH-01
-- Phiên bản: 0.7
+- Phiên bản: 0.8
 - Ngày nghiên cứu: 25/12/2026
 - Trạng thái: Nghiên cứu bước đầu; chưa phải kết luận đại diện toàn ngành
 - Phạm vi: Dịch vụ kỹ thuật hiện trường, bảo trì nội bộ, bảo trì hệ thống/công trình; ưu tiên mô hình doanh nghiệp trực tiếp quản lý kỹ thuật viên
@@ -1031,7 +1031,268 @@ Các bản ghi phải lưu nguồn chứng từ và trạng thái. Không xóa l
 
 Các mục trên phải được đưa vào workshop và Open Decisions Register. Không tự đặt tỷ lệ lợi nhuận mục tiêu, định mức giờ, tỷ lệ bảo hành hoặc hệ số phân bổ.
 
-## 14. Danh mục nguồn đã sử dụng
+## 14. Nghiên cứu chuyên sâu: xây dựng giá bán, báo giá và kiểm soát biên lợi nhuận
+
+### 14.1. Phạm vi và kết luận bằng chứng
+
+Nghiên cứu này tập trung vào cơ chế hình thành giá cho dịch vụ kỹ thuật tại nhà/hiện trường, sửa chữa, lắp đặt và bảo trì. Nguồn công khai tìm được hỗ trợ tốt cho cấu trúc dữ liệu và cách vận hành báo giá của phần mềm FSM/ERP, nhưng chưa đủ để kết luận một bảng giá chung đại diện cho toàn thị trường Việt Nam. Các bảng giá đăng trên website doanh nghiệp thường khác nhau về phạm vi, thiết bị, khu vực, thời điểm, thuế, vật tư bao gồm và điều kiện bảo hành; không thể lấy một mức giá quảng cáo làm chuẩn thị trường.
+
+Do đó:
+- Dữ liệu giá niêm yết của doanh nghiệp cụ thể chỉ là bằng chứng cho chính doanh nghiệp đó và tại thời điểm công bố.
+- Bảng giá công khai có thể dùng làm tham khảo đối chiếu, không tự động dùng làm bảng giá chuẩn của ServiceFlow.
+- Giá cuối cùng cần dựa trên phạm vi công việc khảo sát, điều kiện hiện trường, vật tư, nhân công, chi phí phục vụ và điều khoản khách chấp thuận.
+- Không tự điền giá, định mức, hệ số lợi nhuận hoặc phụ phí nếu doanh nghiệp chưa cung cấp dữ liệu và phê duyệt.
+
+### 14.2. Căn cứ pháp lý về thông tin giá và giao dịch với khách hàng
+
+**Luật Giá 16/2023/QH15:**
+- Có hiệu lực từ 01/07/2024.
+- Điều 29 quy định nguyên tắc niêm yết giá: giá niêm yết là giá mua/bán hàng hóa, dịch vụ đã bao gồm thuế, phí, lệ phí nếu có; phải thể hiện rõ ràng, không gây nhầm lẫn.
+- Doanh nghiệp cần rà soát nghĩa vụ niêm yết giá áp dụng cho loại hình dịch vụ và cách thể hiện giá trên website, văn phòng, bảng giá hoặc kênh bán hàng. Không được dùng một con số “giá từ” mà che khuất điều kiện làm thay đổi đáng kể số tiền khách phải trả.
+
+**Nghị định 85/2024/NĐ-CP:** văn bản quy định chi tiết một số điều của Luật Giá. Cần kiểm tra quy định cụ thể và các văn bản sửa đổi còn hiệu lực tại thời điểm doanh nghiệp vận hành; không suy diễn từ quy định quản lý giá hàng hóa/dịch vụ thuộc danh mục Nhà nước định giá sang dịch vụ sửa chữa thông thường.
+
+**Luật Bảo vệ quyền lợi người tiêu dùng 19/2023/QH15:**
+- Có hiệu lực từ 01/07/2024.
+- Doanh nghiệp cần cung cấp thông tin chính xác, đầy đủ về nội dung dịch vụ, giá và điều kiện giao dịch; khách hàng cần được biết phạm vi, khoản phải trả, điều kiện bảo hành và các nội dung quan trọng trước khi đồng ý.
+- Với giao dịch từ xa/hợp đồng theo mẫu/điều kiện giao dịch chung, cần rà soát nghĩa vụ cung cấp thông tin và lưu bằng chứng chấp thuận theo đúng loại giao dịch.
+- Khi dịch vụ không đúng cam kết, xử lý khắc phục theo Điều 36; không dùng điều khoản báo giá mơ hồ để loại bỏ trách nhiệm pháp luật.
+
+**Nghị định 70/2025/NĐ-CP về hóa đơn:**
+- Giá báo, tiền đặt trước/ứng trước, tiền thu và doanh thu kế toán là các khái niệm khác nhau.
+- Thời điểm lập hóa đơn dịch vụ phải được cấu hình theo quy định hóa đơn hiện hành và bản chất khoản thu; không chờ trạng thái “đã thu đủ” nếu quy định yêu cầu lập hóa đơn ở thời điểm sớm hơn.
+- Chiết khấu, giảm giá, điều chỉnh giá và hoàn tiền phải có chứng từ và cách xử lý hóa đơn phù hợp. Cần kế toán/đại lý thuế xác nhận quy tắc trước khi tự động hóa.
+
+### 14.3. Mô hình cấu thành giá bán
+
+Có thể chia báo giá thành các cấu phần độc lập để minh bạch và kiểm soát:
+
+| Cấu phần | Ví dụ | Cách hình thành |
+|---|---|---|
+| Phí kiểm tra/khảo sát | Kiểm tra thiết bị, đo đạc, chẩn đoán | Phạm vi kiểm tra, kỹ năng, thời gian, di chuyển và policy phí |
+| Công sửa chữa/lắp đặt | Tháo lắp, xử lý lỗi, lắp thiết bị | Loại việc, độ phức tạp, cấp kỹ thuật, thời lượng/đơn giá |
+| Vật tư/linh kiện | Linh kiện thay thế, dây, ống, phụ kiện | Mã hàng, chất lượng/xuất xứ, lượng dự kiến, giá bán |
+| Phí di chuyển/hiện trường | Khu vực xa, gửi xe, vận chuyển thiết bị | Khu vực, tuyến, chuyến, điều kiện tiếp cận |
+| Thuê thiết bị/nhà thầu | Thiết bị nâng, máy chuyên dụng, dịch vụ phụ | Báo giá nhà cung cấp và chi phí điều phối |
+| Phụ phí theo điều kiện | Ngoài giờ, khẩn cấp, làm ngày nghỉ | Policy được công bố trước, căn cứ hợp đồng và pháp luật |
+| Thuế và khoản thu khác | Thuế GTGT, phí hợp lệ | Cấu hình theo tư vấn kế toán/thuế và quy định hiện hành |
+| Giảm giá/ưu đãi | Giảm theo hợp đồng, chương trình | Quyền hạn, lý do, ngân sách và thời hạn hiệu lực |
+
+Không phải công việc nào cũng có đủ tất cả cấu phần. Mỗi dòng cần thể hiện đơn vị tính, số lượng, đơn giá, thành tiền, thuế (nếu có), mô tả và điều kiện áp dụng.
+
+### 14.4. Ba cách định giá cần phân biệt
+
+**A. Định giá theo công việc/định mức (fixed price):**
+- Khách được báo một giá cho phạm vi xác định.
+- Doanh nghiệp phải xây dựng danh mục công việc, tiêu chuẩn thực hiện, thời lượng và vật tư tham chiếu.
+- Phù hợp việc lặp lại, quy trình ổn định, dễ dự báo.
+- Nếu thực tế khác giả định ban đầu, phải có cơ chế phát sinh và khách chấp thuận trước.
+
+**B. Định giá theo thời gian và vật tư (time and materials):**
+- Tiền công tính theo thời gian/đơn giá đã thỏa thuận; vật tư tính theo lượng sử dụng và đơn giá.
+- Cần quy định cách làm tròn thời gian, mức tối thiểu tính phí, loại thời gian tính tiền, giá vật tư và bằng chứng xác nhận.
+- Phù hợp sửa lỗi chưa thể xác định trước phạm vi hoặc công việc phức tạp.
+- Phải có cơ chế ước tính/giới hạn chi phí và thông báo khi gần vượt dự toán.
+
+**C. Định giá theo gói/hợp đồng định kỳ:**
+- Thu theo kỳ hoặc gói phạm vi; Work Order phát sinh để thực hiện từng lần bảo trì/kiểm tra.
+- Phải định nghĩa số lượt, hạng mục, tần suất, vật tư bao gồm/không bao gồm, thời gian phản hồi, phạm vi địa lý, giờ phục vụ, ngoại lệ và cách tính phần việc vượt gói.
+- Không tính doanh thu toàn hợp đồng vào từng Work Order nếu chưa có quy tắc phân bổ được kế toán/doanh nghiệp duyệt.
+
+Một doanh nghiệp có thể kết hợp ba cách trên theo loại dịch vụ, nhưng phải cho biết cách định giá nào đang áp dụng ở từng dòng báo giá.
+
+### 14.5. Cách xây dựng bảng giá nội bộ
+
+Bảng giá nội bộ không nên chỉ là một danh sách tên dịch vụ và con số. Cần có:
+
+- Mã dịch vụ và phiên bản.
+- Nhóm dịch vụ: kiểm tra, sửa chữa, lắp đặt, bảo trì, thay thế.
+- Mô tả phạm vi bao gồm và loại trừ.
+- Đơn vị tính: lần, giờ, thiết bị, bộ, mét, điểm, chuyến hoặc gói.
+- Điều kiện áp dụng: loại thiết bị, công suất, độ phức tạp, khu vực, thời gian phục vụ.
+- Thành phần vật tư mặc định (nếu có), số lượng tham chiếu và điều kiện thay đổi.
+- Thời lượng chuẩn để lập kế hoạch, không mặc định là thời gian tính lương.
+- Giá bán cơ sở, loại giá (chưa thuế/đã thuế) và cách tính thuế được kế toán duyệt.
+- Ngày bắt đầu/kết thúc hiệu lực.
+- Kênh áp dụng: khách lẻ, khách doanh nghiệp, hợp đồng, khu vực.
+- Người lập, người duyệt và lịch sử thay đổi.
+- Chính sách bảo hành và điều kiện loại trừ được phép theo pháp luật.
+
+Cần tách giá vốn chuẩn dùng nội bộ khỏi giá bán cho khách. Nhân viên bán hàng/điều phối không nhất thiết được xem đơn giá chi phí và biên lợi nhuận nếu không thuộc phạm vi quyền.
+
+### 14.6. Cách hình thành giá công lao động
+
+Có thể xây dựng đơn giá bán công theo:
+- Loại dịch vụ và thao tác.
+- Cấp độ kỹ năng/chứng chỉ cần thiết.
+- Độ phức tạp và rủi ro công việc.
+- Số lượng kỹ thuật viên cần huy động.
+- Thời lượng dự kiến và yêu cầu chuẩn bị.
+- Khung giờ phục vụ và khu vực.
+- Thiết bị/công cụ chuyên dụng.
+- Nghĩa vụ kiểm tra, chạy thử, nghiệm thu và bảo hành.
+
+Không lấy lương nhân viên nhân với một hệ số tùy ý để tạo giá bán. Đơn giá bán phải xét thêm chi phí phục vụ, chi phí chung, rủi ro thương mại, thuế, chính sách giá và khả năng cạnh tranh. Cấu phần chi phí lao động dùng tính giá vốn cũng không giống đơn giá công bán cho khách.
+
+### 14.7. Phí kiểm tra, khảo sát và xử lý khi khách không sửa
+
+Quy tắc đã chốt trong dự án: phí kiểm tra tùy trường hợp, phải báo trước và khách đồng ý.
+
+Để triển khai:
+- Trước khi đặt lịch, cho biết có phí hay miễn phí, phạm vi kiểm tra, khu vực/điều kiện áp dụng và khoản được khấu trừ/miễn nếu khách đồng ý sửa.
+- Ghi nhận khách đã được thông báo và chấp thuận; lưu thời điểm, kênh và phiên bản nội dung.
+- Nếu kiểm tra phát hiện cần thêm việc, tạo kết quả khảo sát và báo giá mới/phiên bản phát sinh.
+- Không thu phí nếu chưa có căn cứ thỏa thuận trước.
+- Nếu khách từ chối sửa, chỉ thu khoản phí kiểm tra mà khách đã chấp thuận và policy cho phép.
+- Nếu khách đồng ý sửa và có chính sách khấu trừ phí kiểm tra, thể hiện rõ trên báo giá/hóa đơn/chứng từ phù hợp.
+
+### 14.8. Phát sinh và thay đổi phạm vi
+
+Luồng khuyến nghị:
+1. Kỹ thuật viên ghi nhận vấn đề phát sinh, ảnh/chứng cứ, nguyên nhân và tác động.
+2. Tạm dừng phần việc bị ảnh hưởng nếu cần phê duyệt hoặc có rủi ro an toàn.
+3. Điều phối/giám sát kiểm tra thông tin.
+4. Tạo phiên bản báo giá bổ sung hoặc change order, thể hiện phần tăng/giảm giá, thời gian và vật tư.
+5. Khách hàng/người có thẩm quyền chấp thuận bằng kênh được doanh nghiệp công nhận.
+6. Chỉ sau khi có chấp thuận mới thực hiện phần việc phát sinh, trừ trường hợp khẩn cấp được quy định riêng và phù hợp pháp luật.
+7. Cập nhật dự toán, lịch, vật tư và giới hạn chi phí.
+8. Giữ nguyên báo giá cũ và toàn bộ lịch sử.
+
+Không cho phép nhân viên tự sửa trực tiếp tổng giá trị báo giá đã được khách chấp thuận mà không có version và bằng chứng đồng ý.
+
+### 14.9. Hạn mức báo giá, phê duyệt và giảm giá
+
+Cơ chế kiểm soát đề xuất:
+- Nhân viên tiếp nhận được lập yêu cầu/bản nháp nhưng không tự phê duyệt mọi mức giá.
+- Người khảo sát xác nhận phạm vi kỹ thuật và ước tính vật tư.
+- Bộ phận báo giá/điều phối lập giá theo price list và policy.
+- Quản lý có thẩm quyền duyệt ngoại lệ, giảm giá, biên lợi nhuận dưới ngưỡng hoặc phát sinh ngoài bảng giá.
+- Khách hàng chấp thuận phiên bản cuối cùng.
+- Kế toán kiểm soát quy tắc thuế, hóa đơn và điều chỉnh tài chính theo chức năng.
+
+Các hạn mức theo tiền, tỷ lệ giảm giá, biên lợi nhuận tối thiểu và cấp duyệt chưa có bằng chứng doanh nghiệp cung cấp; để OPEN. Không cài cứng vào phần mềm trước workshop.
+
+Mọi lần giảm giá cần lưu: giá trước giảm, giá sau giảm, số tiền/tỷ lệ giảm, lý do, chương trình/nguồn ngân sách, người yêu cầu, người duyệt, khách áp dụng, thời gian hiệu lực và phiên bản báo giá.
+
+### 14.10. Báo giá, dự toán và kiểm soát giá vốn
+
+Mỗi báo giá nên có hai góc nhìn độc lập:
+
+**Giá bán cho khách:**
+- Dòng dịch vụ, số lượng, đơn giá.
+- Vật tư/linh kiện, đơn giá và số lượng dự kiến.
+- Phí kiểm tra, đi lại, phụ phí.
+- Giảm giá, thuế và tổng thanh toán.
+- Phạm vi, loại trừ, thời hạn hiệu lực, lịch dự kiến, điều kiện thanh toán và bảo hành.
+
+**Dự toán nội bộ:**
+- Vật tư theo giá vốn dự kiến.
+- Giờ công theo từng cấp kỹ thuật/đội.
+- Chi phí di chuyển/hiện trường.
+- Thuê ngoài và thiết bị.
+- Chi phí chung dự kiến theo chính sách.
+- Chi phí rủi ro/dự phòng quản trị nếu được phép.
+- Biên lợi nhuận dự kiến và mức cảnh báo.
+
+Dự toán nội bộ không hiển thị cho khách nếu không có chủ đích. Sau nghiệm thu, so sánh estimate với actual; nếu lãi thấp hơn kỳ vọng, phân tích nguyên nhân thay vì chỉ báo một con số.
+
+### 14.11. Hợp đồng bảo trì và định giá định kỳ
+
+Hợp đồng định kỳ cần xác định:
+- Tài sản/thiết bị và địa điểm được bao phủ.
+- Số lần, tần suất và hạng mục bảo trì.
+- Danh mục kiểm tra, tiêu chuẩn nghiệm thu và báo cáo.
+- Vật tư tiêu hao/linh kiện bao gồm hay tính riêng.
+- Công việc sửa chữa ngoài phạm vi.
+- Thời gian phục vụ, khung giờ, thời gian phản hồi và ngoại lệ.
+- Giá hợp đồng, kỳ thanh toán, điều chỉnh giá, thuế và hóa đơn.
+- Cách xử lý lần bảo trì bị hoãn/không thể thực hiện.
+- Điều kiện chấm dứt, gia hạn và thay đổi tài sản.
+
+Mỗi lần thực hiện nên sinh Work Order riêng để lưu nhân công, vật tư, kết quả, chi phí và lịch sử thiết bị. Hợp đồng có thể tạo lịch công việc và hóa đơn theo cấu hình; phải tránh ghi nhận trùng doanh thu giữa hóa đơn hợp đồng và hóa đơn Work Order. Microsoft Dynamics 365 Field Service mô tả hợp đồng có thể sinh Work Order và hóa đơn theo lịch, đồng thời lưu price list, incident, sản phẩm, dịch vụ và tài sản liên quan. Đây là benchmark sản phẩm, không phải quy định bắt buộc cho ServiceFlow.
+
+### 14.12. Benchmark phần mềm FSM/ERP
+
+**Microsoft Dynamics 365 Field Service:**
+- Price list và price list item dùng kiểm soát giá sản phẩm/dịch vụ trên Work Order.
+- Hỗ trợ các lựa chọn nâng cao như minimum charge, duration rounding và flat fee.
+- Work Order lưu sản phẩm, dịch vụ, số lượng ước tính/đã dùng, giá ước tính/tổng giá và trạng thái sử dụng.
+- Có thể bật theo dõi estimated cost và actual cost trên dòng sản phẩm/dịch vụ và tổng Work Order.
+- Incident type có thể gom service tasks, products, services, duration và quy trình chuẩn cho loại lỗi/công việc.
+
+**Odoo Project Profitability:**
+- Liên kết dự án với analytic account để tổng hợp doanh thu và chi phí.
+- Doanh thu có thể đến từ timesheet, vật tư bán, hóa đơn khách hàng, subscription, down payment và chi phí lập hóa đơn lại.
+- Chi phí có thể đến từ timesheet, purchase order/vendor bill, vật tư qua stock move đã xác nhận, expenses đã duyệt và chi phí khác.
+- Cách tiếp cận này hỗ trợ yêu cầu liên kết mọi giao dịch với Work Order/dự án/cost object để xem hiệu quả.
+
+Các benchmark trên xác nhận mô hình dữ liệu và tính năng sản phẩm đang được dùng trong phần mềm thương mại; không chứng minh doanh nghiệp Việt Nam đang áp dụng cùng chính sách giá.
+
+### 14.13. Trường dữ liệu và kiểm soát báo giá
+
+Tối thiểu cần:
+- Quote ID, version, khách hàng, địa điểm, tài sản và yêu cầu.
+- Người lập, người khảo sát, người duyệt, ngày lập, hạn hiệu lực.
+- Price list, phiên bản bảng giá và currency.
+- Dòng dịch vụ/vật tư/phụ phí, đơn vị, số lượng, đơn giá, thuế và thành tiền.
+- Phạm vi bao gồm/loại trừ, giả định và điều kiện hiện trường.
+- Giá bán, giá vốn dự toán và biên lợi nhuận dự kiến (phân quyền).
+- Mức giảm, lý do, người duyệt.
+- Trạng thái: Draft, Pending Approval, Approved, Sent, Customer Accepted, Rejected, Expired, Superseded.
+- Bằng chứng gửi/nhận/chấp thuận.
+- Liên kết hợp đồng, Work Order, hóa đơn, thanh toán và change order.
+
+Kiểm soát:
+- Báo giá đã gửi/được chấp thuận không bị ghi đè; tạo version mới.
+- Giá bán và giá vốn có quyền xem khác nhau.
+- Không cho phép duyệt chính báo giá do mình lập nếu quy tắc SoD áp dụng.
+- Chỉ báo giá được khách chấp thuận mới làm căn cứ tạo nghĩa vụ thực hiện theo phạm vi đã đồng ý.
+- Thay đổi price list không tự sửa báo giá/hợp đồng đã chốt.
+- Mọi điều chỉnh sau nghiệm thu có lý do, chứng từ và người duyệt.
+
+### 14.14. Ví dụ minh họa (số giả định, không phải giá thị trường)
+
+Một công việc sửa chữa có báo giá giả định:
+- Công sửa chữa: 1.200.000 đồng.
+- Linh kiện: 850.000 đồng.
+- Phí đi lại: 100.000 đồng.
+- Tổng trước thuế: 2.150.000 đồng.
+
+Dự toán nội bộ giả định:
+- Giá vốn linh kiện: 500.000 đồng.
+- Nhân công trực tiếp: 400.000 đồng.
+- Di chuyển: 70.000 đồng.
+- Chi phí chung phân bổ: 180.000 đồng.
+- Tổng chi phí dự toán: 1.150.000 đồng.
+
+Kết quả dự kiến trước các khoản khác là 1.000.000 đồng. Đây chỉ là ví dụ cách tính; không phải tỷ lệ lãi hoặc bảng giá tham chiếu cho ngành. Sau công việc, phải thay dữ liệu dự toán bằng dữ liệu thực tế đã xác nhận và đối chiếu chênh lệch.
+
+### 14.15. Các quyết định cần doanh nghiệp xác nhận
+
+1. Danh mục dịch vụ chuẩn và cách phân nhóm sửa chữa/lắp đặt/bảo trì/kiểm tra?
+2. Dịch vụ nào dùng giá cố định, dịch vụ nào tính theo thời gian và vật tư?
+3. Có mức phí kiểm tra tối thiểu, miễn phí hoặc khấu trừ khi sửa không?
+4. Có phí di chuyển theo khu vực, bán kính, tuyến hoặc chuyến không?
+5. Có phụ phí ngoài giờ, ngày nghỉ, khẩn cấp, khu vực xa hoặc điều kiện đặc biệt không?
+6. Đơn vị tính công lao động và quy tắc làm tròn thời gian?
+7. Giá vật tư bán cho khách dựa trên bảng giá riêng, giá nhập, giá vốn bình quân hay phương pháp khác?
+8. Bảng giá áp dụng theo khách lẻ, khách doanh nghiệp, hợp đồng, khu vực hay nhóm thiết bị?
+9. Ai sở hữu và cập nhật price list; tần suất cập nhật?
+10. Ngưỡng biên lợi nhuận cảnh báo và cấp duyệt ngoại lệ?
+11. Hạn mức giảm giá và quyền duyệt theo vai trò?
+12. Có giới hạn giá trị báo giá mà kỹ thuật viên/điều phối được tự lập hoặc gửi khách không?
+13. Quy trình change order và cách lấy chấp thuận của khách qua điện thoại, ứng dụng, email hoặc chữ ký?
+14. Cách báo giá khi chưa xác định được lỗi/vật tư?
+15. Hợp đồng bảo trì tính theo thiết bị, lượt, tháng, năm hay gói phạm vi?
+16. Vật tư, linh kiện, sửa chữa ngoài phạm vi bảo trì được tính thế nào?
+17. Cách xử lý khách hủy lịch, không có mặt hoặc không thể tiếp cận hiện trường?
+18. Báo giá đã bao gồm hay chưa bao gồm thuế; ai duyệt quy tắc thể hiện thuế?
+19. Báo giá/hợp đồng cần lưu bằng chứng chấp thuận nào để đủ căn cứ thực hiện và tranh chấp?
+20. Báo cáo hiệu quả cần xem giá bán, giá vốn và biên lợi nhuận theo loại dịch vụ, khách hàng, đội, khu vực hay tất cả?
+
+Chưa có đủ dữ liệu công khai để chốt con số hoặc policy cho 20 nội dung này. Đưa vào Open Decisions Register để doanh nghiệp quyết định; không chuyển thành validation cứng.
+
+## 15. Danh mục nguồn đã sử dụng
 
 1. Đồng Hồ Hải Triều — Tuyển dụng kỹ thuật viên điện/điện lạnh nội bộ: https://tuyendung.donghohaitrieu.com/ky-thuat-vien-dien-dien-lanh
 2. TopCV — Black Pearl, kỹ thuật điện nước Hải Phòng: https://www.topcv.vn/viec-lam/nhan-vien-ky-thuat-dien-nuoc/2235897.html
@@ -1069,7 +1330,18 @@ Các mục trên phải được đưa vào workshop và Open Decisions Register
 32. Odoo 18 — Project Profitability, theo dõi doanh thu và chi phí nhân công/vật tư/mua hàng/chi phí/bảo hành sau bán: https://www.odoo.com/documentation/18.0/applications/services/project/project_management/project_profitability.html
 33. Bộ Tài chính — Quy định mới về chế độ kế toán doanh nghiệp, giới thiệu Thông tư 99/2025/TT-BTC: https://www.mof.gov.vn/tin-tuc-tai-chinh/tin-chinh-sach-tai-chinh/quy-dinh-moi-ve-che-do-ke-toan-doanh-nghiep/
 
-## 15. Nhật ký thay đổi
+34. Quốc hội — Luật Giá số 16/2023/QH15, hiệu lực 01/07/2024: https://vanban.chinhphu.vn/?classid=1&docid=208367&orggroupid=1&pageid=27160
+35. Chính phủ — Nghị định 85/2024/NĐ-CP quy định chi tiết một số điều của Luật Giá: https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-85-2024-nd-cp-42318/50962.htm
+36. Công báo Chính phủ — Luật Bảo vệ quyền lợi người tiêu dùng số 19/2023/QH15: https://congbao.chinhphu.vn/van-ban/luat-so-19-2023-qh15-39843/45917.htm
+37. Công báo Chính phủ — Nghị định 70/2025/NĐ-CP sửa đổi quy định hóa đơn, chứng từ: https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-70-2025-nd-cp-44623/55799.htm
+38. Microsoft Learn — Dynamics 365 Field Service, Work Order experience: https://learn.microsoft.com/en-us/dynamics365/field-service/work-order-experience
+39. Microsoft Learn — Dynamics 365 Field Service, Incident type overview: https://learn.microsoft.com/en-us/dynamics365/field-service/incident-type-overview
+40. Microsoft Learn — Dynamics 365 Field Service, Customer agreements overview: https://learn.microsoft.com/en-us/dynamics365/field-service/agreements-overview
+41. Microsoft Learn — Dynamics 365 Field Service, Use price lists: https://learn.microsoft.com/en-us/dynamics365/field-service/create-price-list
+42. Microsoft Learn — Dynamics 365 Field Service, Configure default settings and estimated/actual Work Order costs: https://learn.microsoft.com/en-us/dynamics365/field-service/configure-default-settings
+43. Odoo 20 — Project Profitability, doanh thu/chi phí liên kết dự án: https://www.odoo.com/documentation/20.0/applications/services/project/project_management/project_profitability.html
+
+## 16. Nhật ký thay đổi
 
 | Phiên bản | Ngày | Nội dung |
 |---|---|---|
@@ -1080,3 +1352,4 @@ Các mục trên phải được đưa vào workshop và Open Decisions Register
 | 0.5 | 25/12/2026 | Bổ sung nghiên cứu kho đội/kho xe, luồng cấp phát-sử dụng-hoàn trả-thu hồi, mua hàng, kiểm kê, benchmark FSM và căn cứ kế toán |
 | 0.6 | 25/12/2026 | Bổ sung nghiên cứu thu tiền hiện trường, bàn giao tiền, chuyển khoản, thu trước, hóa đơn, công nợ, tạm ứng/hoàn ứng, thanh toán nhà cung cấp và kiểm soát dòng tiền |
 | 0.7 | 25/12/2026 | Bổ sung giá vốn và lợi nhuận theo Work Order, chi phí nhân công/vật tư/chi phí chung, sai lệch dự toán-thực tế, làm lại/bảo hành và yêu cầu dữ liệu quản trị |
+| 0.8 | 25/12/2026 | Bổ sung cơ chế định giá dịch vụ, bảng giá, báo giá, phí kiểm tra/di chuyển, phát sinh, giảm giá, hợp đồng định kỳ, benchmark FSM và quyết định cần doanh nghiệp xác nhận |
