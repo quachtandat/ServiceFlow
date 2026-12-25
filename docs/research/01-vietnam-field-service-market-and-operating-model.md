@@ -1,7 +1,7 @@
 # Nghiên cứu thị trường và mô hình vận hành dịch vụ kỹ thuật tại Việt Nam
 
 - Mã tài liệu: RSH-01
-- Phiên bản: 1.8
+- Phiên bản: 1.9
 - Ngày nghiên cứu: 25/12/2026
 - Trạng thái: Nghiên cứu bước đầu; chưa phải kết luận đại diện toàn ngành
 - Phạm vi: Dịch vụ kỹ thuật hiện trường, bảo trì nội bộ, bảo trì hệ thống/công trình; ưu tiên mô hình doanh nghiệp trực tiếp quản lý kỹ thuật viên
@@ -2500,7 +2500,7 @@ Nghị định 399/2026/NĐ-CP có hiệu lực từ 01/01/2027, thay thế Ngh�
 - Vùng III: 4.450.000 đồng.
 - Vùng IV: 4.040.000 đồng.
 
-Mức tối thiểu giờ tương ứng: 27.400; 24.400; 21.400; 19.400 đồng/giờ. Doanh nghiệp phải xác định vùng theo địa bàn hoạt động và phụ lục của nghị định, không suy ra vùng chỉ từ nơi cư trú của người lao động. Lương tối thiểu là ngưỡng pháp lý, không phải mức lương tuyển dụng hợp lý cho kỹ thuật viên có tay nghề.
+Mức tối thiểu giờ tương ứng: 27.400; 24.400; 21.400; 19.400 đồng/giờ. Doanh nghiệp phải xác định vùng theo địa bàn hoạt động và phụ lục của nghị định, không suy ra vùng chỉ từ nơi cư trú của người lao động. Ví dụ, địa bàn thành phố Hải Phòng được chia thành khu vực áp dụng Vùng I và khu vực áp dụng Vùng II; không được mặc định toàn thành phố cùng một mức tối thiểu. Phải tra đúng phường/xã nơi đơn vị sử dụng lao động hoạt động theo phụ lục chính thức. Lương tối thiểu là ngưỡng pháp lý, không phải mức lương tuyển dụng hợp lý cho kỹ thuật viên có tay nghề.
 
 ### 22.4. Ví dụ tính chi phí lương toàn phần — kịch bản minh họa
 
@@ -3006,3 +3006,4 @@ Các mục này tiếp tục OPEN/PROPOSED; chưa chuyển thành bảng giá, v
 | 1.6 | 25/12/2026 | Bổ sung benchmark lương, bảo hiểm, lương tối thiểu 2027, OT, phương tiện, PPE, mô hình giá vốn Work Order, năng lực phục vụ và kế hoạch đo pilot |
 | 1.7 | 25/12/2026 | Bổ sung so sánh giá công khai theo nhóm dịch vụ, mô hình lãi góp, điểm hòa vốn, độ nhạy công suất, KPI kinh tế đơn vị và kế hoạch pilot đo lợi nhuận |
 | 1.8 | 25/12/2026 | Rà soát và sửa tiêu đề phần bị lặp, đồng bộ phiên bản tài liệu; bổ sung benchmark năng suất HVAC quốc tế kèm giới hạn áp dụng và hướng dẫn không chuyển thành KPI/định mức Việt Nam |
+| 1.9 | 25/12/2026 | Làm rõ việc phân vùng lương tối thiểu tại Hải Phòng theo phường/xã, tránh áp dụng một mức chung cho toàn thành phố |
