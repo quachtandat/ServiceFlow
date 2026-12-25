@@ -1,6 +1,6 @@
 # SYSTEM_MAP — Bản đồ tài liệu và hệ thống ServiceFlow
 
-- Phiên bản: 2.1
+- Phiên bản: 2.2
 - Cập nhật: 25/12/2026
 - Trạng thái repository: Đang xây dựng bộ tài liệu nghiệp vụ; chưa có source code ứng dụng.
 
@@ -179,6 +179,10 @@ Khi một nguồn thay đổi, phải rà soát các yêu cầu tham chiếu ngu
 ## 10.6. QA-BA-04 — Rà soát bằng chứng và truy vết quyết định
 
 `docs/18-evidence-decision-traceability-audit.md` ghi nhận 153 mã OPEN duy nhất được phân tuyến 153/153 trong GOV-02 qua 8 workshop; 22 RSH-OPEN được theo dõi riêng; BA-09 có 62 TC và 25 NTC dự kiến, chưa chạy. Phát hiện khác biệt CONFIRMED/DECIDED giữa GOV-01 và Open Decisions Register đã được khắc phục ở cấp tài liệu.
+
+## 10.7. QA-BA-05 — Rà soát công thức giá vốn và lãi góp
+
+`docs/19-costing-and-contribution-formula-audit.md` ghi nhận 8 điểm rà soát COST-01–COST-08. GOV-03 §5.6–§5.10 đã làm rõ cost pool lao động, mẫu số, giờ-người, định giá vật tư, phân bổ chi phí chuyến, chi phí chung, lãi góp và chi phí hậu mãi; GOV-03 §6 tách direct-time share khỏi assignable-capacity utilization. RSH-01 §22.9 đã đồng bộ cách trình bày chi phí hậu mãi. Các công thức chưa được chạy trên dữ liệu pilot và cần kế toán/HR doanh nghiệp phê duyệt phương pháp.
 
 ## 11. Ánh xạ quy trình sang phân hệ
 
