@@ -1,7 +1,7 @@
 # Nghiên cứu thị trường và mô hình vận hành dịch vụ kỹ thuật tại Việt Nam
 
 - Mã tài liệu: RSH-01
-- Phiên bản: 0.6
+- Phiên bản: 0.7
 - Ngày nghiên cứu: 25/12/2026
 - Trạng thái: Nghiên cứu bước đầu; chưa phải kết luận đại diện toàn ngành
 - Phạm vi: Dịch vụ kỹ thuật hiện trường, bảo trì nội bộ, bảo trì hệ thống/công trình; ưu tiên mô hình doanh nghiệp trực tiếp quản lý kỹ thuật viên
@@ -785,7 +785,253 @@ Không dùng báo cáo “doanh thu theo tiền đã thu” thay thế báo cáo
 
 Các quyết định này phải được cập nhật vào Open Decisions Register sau workshop; không tự điền số tiền, thời hạn, hạn mức hoặc chính sách thu hộ khi chưa có xác nhận.
 
-## 13. Danh mục nguồn đã sử dụng
+## 13. Nghiên cứu chuyên sâu: giá vốn, chi phí thực tế và lợi nhuận theo Work Order
+
+### 13.1. Mục tiêu và nguyên tắc
+
+ServiceFlow cần trả lời được ba câu hỏi khác nhau:
+1. Công việc này đã tạo ra bao nhiêu doanh thu theo hợp đồng/nghiệm thu và quy tắc kế toán?
+2. Công ty đã tiêu tốn bao nhiêu nguồn lực để thực hiện công việc?
+3. Sau khi tính chi phí trực tiếp, chi phí chung được phân bổ và các nghĩa vụ làm lại/bảo hành, hiệu quả kinh tế của công việc là bao nhiêu?
+
+Không được đồng nhất:
+- Giá bán với doanh thu kế toán.
+- Tiền đã thu với doanh thu.
+- Giá trị vật tư đã xuất kho với giá trị vật tư thực tế tiêu hao.
+- Lương trả cho nhân viên với chi phí lao động trực tiếp phân bổ cho một Work Order.
+- Chi phí ước tính với chi phí đã phát sinh/được duyệt.
+- Lợi nhuận gộp quản trị với lợi nhuận kế toán hoặc lợi nhuận sau thuế.
+
+### 13.2. Căn cứ kế toán và giới hạn áp dụng
+
+**Thông tư 99/2025/TT-BTC — TK 154:**
+- TK 154 tập hợp chi phí sản xuất, kinh doanh để tính giá thành sản phẩm/dịch vụ; phản ánh dở dang đầu kỳ, phát sinh trong kỳ và dở dang cuối kỳ.
+- Doanh nghiệp dịch vụ có thể chi tiết TK 154 theo địa điểm phát sinh, đội, công trường, loại dịch vụ hoặc công đoạn dịch vụ.
+- Thành phần được nêu gồm nguyên vật liệu trực tiếp, nhân công trực tiếp và chi phí sản xuất chung phục vụ trực tiếp cho việc cung cấp dịch vụ.
+- Cuối kỳ, chi phí dịch vụ hoàn thành được xử lý theo quy định kế toán tương ứng.
+
+**Thông tư 99/2025/TT-BTC — TK 632:**
+- Phản ánh giá vốn của sản phẩm, hàng hóa, dịch vụ đã bán trong kỳ.
+- Chi phí nguyên vật liệu trực tiếp, nhân công trực tiếp vượt mức bình thường và chi phí sản xuất chung cố định không phân bổ được được tính vào giá vốn trong kỳ theo quy định.
+- Vì vậy, hệ thống phải giữ dữ liệu thực tế và dữ liệu định mức/chuẩn để kế toán đánh giá khoản vượt mức, không tự động vốn hóa mọi chi phí phát sinh vào từng Work Order.
+
+**VAS 02 — Hàng tồn kho:**
+- Nguyên vật liệu, công cụ, dụng cụ dùng cho hoạt động cung cấp dịch vụ và chi phí dịch vụ dở dang thuộc phạm vi hàng tồn kho theo chuẩn mực.
+- Chi phí sản xuất chung cố định phân bổ dựa trên công suất bình thường; chi phí cố định không phân bổ do hoạt động dưới công suất bình thường được ghi nhận vào chi phí kỳ theo nguyên tắc chuẩn mực.
+- Chi phí biến đổi được phân bổ theo chi phí thực tế phát sinh; tiêu thức phân bổ cần phù hợp và nhất quán.
+
+**VAS 14 — Doanh thu và thu nhập khác:**
+- Doanh thu dịch vụ được ghi nhận khi kết quả giao dịch được xác định đáng tin cậy và thỏa các điều kiện về doanh thu, lợi ích kinh tế, phần công việc hoàn thành và chi phí.
+- Với dịch vụ nhiều kỳ, doanh thu được ghi nhận theo phần công việc hoàn thành khi đủ điều kiện.
+- Đây là nguyên tắc kế toán doanh thu; không thể suy ra doanh thu chỉ từ tiền thu, phiếu thu hoặc trạng thái đóng Work Order.
+
+Thông tư 99 là chế độ kế toán doanh nghiệp áp dụng từ 01/01/2026. Việc xác định tài khoản chi tiết, chính sách giá thành, thời điểm kết chuyển và xử lý thuế phải do kế toán doanh nghiệp quyết định; ServiceFlow cung cấp dữ liệu và kiểm soát, không tự thay thế hệ thống kế toán.
+
+### 13.3. Cấu trúc chi phí cần theo dõi theo Work Order
+
+| Nhóm chi phí | Thành phần ví dụ | Căn cứ ghi nhận đề xuất |
+|---|---|---|
+| Vật tư trực tiếp | Linh kiện thay thế, dây điện, ống, vật tư tiêu hao | Phiếu sử dụng vật tư gắn Work Order và giá xuất kho |
+| Nhân công trực tiếp | Thời gian thực tế của từng kỹ thuật viên tham gia | Nhật ký thời gian được xác nhận và đơn giá chi phí lao động do kế toán xác lập |
+| Chi phí đi lại trực tiếp | Phí gửi xe, cầu đường, vận chuyển đặc thù, thuê xe cho công việc | Chứng từ/định mức được duyệt và liên kết Work Order |
+| Thuê ngoài trực tiếp | Dịch vụ chuyên môn hoặc nhà thầu phụ cho công việc | Hợp đồng/đơn hàng, nghiệm thu, hóa đơn/chứng từ |
+| Máy móc, công cụ sử dụng | Thuê thiết bị, nhiên liệu, hao mòn hoặc khấu hao phân bổ nếu chính sách cho phép | Nhật ký sử dụng, thời lượng, tài sản và phương pháp phân bổ |
+| Chi phí chung vận hành | Điều phối, kho, quản lý đội, phần mềm, mặt bằng, bảo dưỡng phương tiện | Tập hợp theo kỳ và phân bổ theo tiêu thức được phê duyệt |
+| Chi phí làm lại/bảo hành | Vật tư, nhân công, di chuyển, thuê ngoài cho lần xử lý lại | Hồ sơ bảo hành/khiếu nại liên kết Work Order gốc |
+| Chi phí bất thường | Hao hụt vượt mức, hư hỏng, chờ đợi bất thường, sự cố | Ghi riêng nguyên nhân, trách nhiệm và phê duyệt; không tự động phân bổ |
+
+Phải phân biệt chi phí trực tiếp với chi phí chung. Một khoản chỉ được gắn trực tiếp Work Order khi có căn cứ hợp lý cho thấy nó phát sinh để thực hiện công việc đó. Không phân bổ tùy tiện toàn bộ lương quản lý, thuê văn phòng hoặc chi phí bán hàng vào từng lệnh.
+
+### 13.4. Cách tính chi phí nhân công thực tế
+
+Quy tắc đã chốt của ServiceFlow là kết hợp thời gian thực tế và định mức. Cách dùng phù hợp:
+
+- Thời gian thực tế: cơ sở ghi nhận nguồn lực đã tiêu tốn và tính chi phí lao động trực tiếp theo chính sách kế toán.
+- Định mức: cơ sở lập kế hoạch, ước tính giá, so sánh hiệu quả và nhận diện sai lệch.
+- Không thay thế giờ thực tế bằng giờ định mức khi tính báo cáo chi phí thực tế.
+- Không dùng chênh lệch định mức làm căn cứ tự động phạt hoặc trừ lương nhân viên.
+
+Công thức quản trị đề xuất:
+
+**Chi phí lao động trực tiếp thực tế của Work Order**
+= Tổng theo từng nhân viên (giờ trực tiếp được duyệt × đơn giá chi phí lao động/giờ tương ứng).
+
+Đơn giá chi phí lao động/giờ phải do kế toán và nhân sự xác định theo cấu phần chi phí phù hợp, kỳ tính và cách phân bổ; không tự lấy lương cơ bản chia số giờ tùy ý. Cần xác định cách xử lý phụ cấp, các khoản doanh nghiệp chịu, làm thêm giờ, thời gian đào tạo, nghỉ phép, thời gian chờ và di chuyển. Không cộng trùng khoản đã nằm trong đơn giá.
+
+Với đội nhiều người, tính riêng từng thành viên rồi cộng lại. Một nhân viên có thể tham gia nhiều Work Order trong ngày; nhật ký thời gian phải phân bổ được thời lượng theo từng công việc và loại thời gian.
+
+Các loại thời gian tối thiểu nên tách:
+- Di chuyển đến hiện trường.
+- Chờ điều phối/khách/vật tư.
+- Làm việc trực tiếp tại hiện trường.
+- Kiểm tra, nghiệm thu và bàn giao.
+- Di chuyển giữa các địa điểm.
+- Nghỉ theo quy định.
+- Làm thêm giờ.
+
+Việc loại hay đưa từng loại thời gian vào giá thành trực tiếp phải là chính sách được kế toán/nhân sự phê duyệt; hệ thống nên lưu dữ liệu gốc để có thể phân tích lại, không xóa mất thời gian.
+
+### 13.5. Vật tư: xuất kho không đồng nghĩa tiêu hao
+
+Để tính giá vốn đúng, mỗi dòng vật tư cần phân biệt:
+1. Dự kiến cần dùng.
+2. Đã yêu cầu/cấp phát.
+3. Đã giao cho kỹ thuật viên.
+4. Đã sử dụng thực tế.
+5. Còn thừa và hoàn trả kho.
+6. Hỏng/không dùng được.
+7. Thu hồi từ thiết bị khách hàng.
+8. Được khách hàng cung cấp hoặc khách hàng sở hữu.
+
+Chi phí vật tư theo Work Order chỉ lấy lượng thực tế sử dụng và giá trị xuất kho được xác định theo phương pháp kế toán doanh nghiệp áp dụng. Vật tư thừa hoàn kho phải giảm lượng tiêu hao của Work Order theo chứng từ hoàn trả hợp lệ. Vật tư hỏng, mất hoặc thu hồi phải có hồ sơ riêng, không tự gộp vào vật tư tiêu hao.
+
+Vật tư tháo từ thiết bị khách hàng không mặc nhiên là tài sản công ty. Phải ghi nhận quyền sở hữu, quyết định trả khách, bàn giao khách hoặc xử lý theo thỏa thuận.
+
+### 13.6. Chi phí đi lại, công tác và chi phí hiện trường
+
+Đề xuất phân loại:
+- Chi phí trực tiếp xác định được cho một Work Order: ghi trực tiếp.
+- Chi phí dùng chung cho nhiều Work Order: tập hợp theo kỳ và phân bổ theo tiêu thức có căn cứ.
+- Chi phí cá nhân tự chi: phải có đề nghị thanh toán/hoàn ứng và chứng từ theo quy chế.
+- Chi phí không có chứng từ hoặc chưa được duyệt: giữ trạng thái chờ xác minh, không đưa vào số chi phí đã duyệt.
+- Chi phí được khách hoàn trả/thu lại: theo dõi riêng doanh thu/thu hồi chi phí theo hướng dẫn kế toán, tránh tự bù trừ làm mất dấu vết chi phí gốc.
+
+Không mặc định mọi thời gian di chuyển đều được tính là chi phí trực tiếp của một Work Order. Có thể cần phân bổ theo chuyến, tuyến, km, thời gian hoặc số lượt, nhưng phải chọn tiêu thức phù hợp với dữ liệu thực tế và nhất quán.
+
+### 13.7. Phân bổ chi phí chung
+
+Các khoản có thể tập hợp theo tháng/kỳ:
+- Điều phối và quản lý vận hành.
+- Quản lý đội và giám sát kỹ thuật.
+- Kho trung tâm/kho khu vực.
+- Phương tiện và bảo dưỡng dùng chung.
+- Công cụ/thiết bị dùng chung.
+- Phần mềm vận hành và hạ tầng.
+- Chi phí mặt bằng/kho bãi phục vụ hoạt động dịch vụ.
+
+Tiêu thức phân bổ có thể được xem xét:
+- Giờ lao động trực tiếp.
+- Số lượt/Work Order.
+- Thời gian sử dụng phương tiện hoặc thiết bị.
+- Số lượng vật tư xử lý.
+- Diện tích/thời gian sử dụng kho.
+- Một tiêu thức kết hợp đã được kế toán phê duyệt.
+
+Không có một tiêu thức duy nhất phù hợp mọi khoản chi phí. Mỗi nhóm chi phí phải có cost pool, tiêu thức, kỳ phân bổ, người duyệt và phiên bản chính sách. Báo cáo cần hiển thị riêng chi phí trực tiếp, chi phí chung phân bổ và khoản chưa phân bổ để người quản trị không nhầm lẫn.
+
+### 13.8. Doanh thu và giá trị thương mại của Work Order
+
+Cần tách:
+- Giá báo ban đầu.
+- Giá trị báo giá phiên bản khách đã chấp thuận.
+- Giá trị phát sinh được khách chấp thuận.
+- Giá trị nghiệm thu cuối cùng.
+- Giá trị hóa đơn đã lập.
+- Tiền đã thu.
+- Khoản phải thu/còn nợ.
+- Giảm giá, miễn phí, hoàn tiền hoặc cấn trừ đã được duyệt.
+
+Không cộng khoản khách ứng trước vào doanh thu quản trị chỉ vì đã nhận tiền. Không lấy tổng hóa đơn làm doanh thu kế toán mà bỏ qua điều kiện ghi nhận doanh thu. Không tự coi khoản phát sinh chưa được khách chấp thuận là doanh thu.
+
+Đối với hợp đồng bảo trì nhiều kỳ hoặc dịch vụ kéo dài, cần theo dõi hợp đồng/dịch vụ định kỳ ở cấp hợp đồng và phân bổ thực hiện theo các kỳ/công việc tương ứng. Kế toán xác định phương pháp ghi nhận doanh thu; ServiceFlow giữ dữ liệu thực hiện và bằng chứng.
+
+### 13.9. Chi phí làm lại, bảo hành và khiếu nại
+
+Luật Bảo vệ quyền lợi người tiêu dùng 2023, Điều 36 quy định khi dịch vụ không đúng nội dung đã cam kết, doanh nghiệp phải thỏa thuận biện pháp khắc phục như cung cấp lại dịch vụ, tiếp tục cung cấp không thu tiền/giảm giá phần đã cung cấp, chấm dứt và hoàn tiền hoặc biện pháp khác; doanh nghiệp chịu chi phí khắc phục theo điều luật.
+
+Do đó, hệ thống cần:
+- Tạo hồ sơ bảo hành/khiếu nại riêng, liên kết Work Order gốc.
+- Ghi nhận nguyên nhân: lỗi kỹ thuật, vật tư lỗi, thao tác, thiết kế/phạm vi sai, khách sử dụng sai, nguyên nhân bên ngoài hoặc chưa xác định.
+- Ghi nhận vật tư, giờ công, di chuyển, thuê ngoài và khoản giảm giá/hoàn tiền liên quan.
+- Phân biệt việc khắc phục nghĩa vụ với khách và việc xác định trách nhiệm nội bộ.
+- Chỉ đóng hồ sơ khi có kết quả xử lý, xác nhận khách/biên bản hoặc căn cứ đóng được phê duyệt.
+
+Không tự động quy trách nhiệm cho kỹ thuật viên khi phát sinh làm lại. Cần bằng chứng, quy trình xác minh và quyền giải trình.
+
+**Lưu ý kế toán:** hướng dẫn TK 3521 của Thông tư 99 mô tả dự phòng bảo hành sản phẩm, hàng hóa đã bán có cam kết bảo hành. Không được tự động áp dụng TK 3521 cho mọi cam kết bảo hành dịch vụ sửa chữa/bảo trì. Nghĩa vụ bảo hành dịch vụ, sửa lại do lỗi cung cấp dịch vụ và nghĩa vụ hợp đồng cần được kế toán rà soát theo bản chất, chuẩn mực và chính sách kế toán hiện hành. ServiceFlow trước hết cần theo dõi chi phí thực tế và hồ sơ nghĩa vụ; không tự trích lập dự phòng khi chưa có kết luận kế toán.
+
+### 13.10. Mô hình so sánh dự toán và thực tế
+
+Mỗi Work Order nên có ít nhất ba lớp dữ liệu:
+
+| Lớp | Nội dung | Mục đích |
+|---|---|---|
+| Estimate | Chi phí dự kiến trước khi làm | Lập giá, duyệt ngân sách, dự báo |
+| Actual | Chi phí thực tế đã phát sinh/được xác nhận | Đo lường tiêu hao nguồn lực |
+| Approved/Posted | Chi phí đã qua kiểm tra và được duyệt/ghi nhận kế toán | Báo cáo quản trị chính thức và đối chiếu kế toán |
+
+Các khoản chờ hóa đơn, chờ hoàn ứng, chờ kiểm nhận hoặc chờ phê duyệt không được trộn với chi phí đã duyệt. Báo cáo có thể hiển thị cả số tạm tính và số chính thức, nhưng phải gắn nhãn trạng thái.
+
+### 13.11. Công thức chỉ số quản trị
+
+Các chỉ số dưới đây là chỉ số quản trị đề xuất, không thay thế chỉ tiêu kế toán/pháp định:
+
+- **Doanh thu quản trị được xác nhận** = giá trị dịch vụ đã được xác nhận theo quy tắc hợp đồng/nghiệm thu và chính sách ghi nhận quản trị, loại trừ khoản chưa được duyệt.
+- **Chi phí trực tiếp thực tế** = vật tư thực dùng + lao động trực tiếp + chi phí hiện trường trực tiếp + thuê ngoài trực tiếp + khoản trực tiếp khác được duyệt.
+- **Lãi đóng góp trước chi phí chung** = doanh thu quản trị được xác nhận − chi phí trực tiếp thực tế.
+- **Chi phí chung phân bổ** = phần chi phí chung của kỳ được phân bổ theo chính sách đã duyệt.
+- **Kết quả quản trị sau phân bổ** = lãi đóng góp − chi phí chung phân bổ.
+- **Sai lệch chi phí** = chi phí thực tế − chi phí dự toán.
+- **Tỷ lệ sai lệch** = sai lệch chi phí / chi phí dự toán, chỉ tính khi mẫu số lớn hơn 0.
+- **Tỷ lệ làm lại/bảo hành** = chi phí làm lại/bảo hành trong phạm vi định nghĩa / doanh thu hoặc số Work Order trong cùng phạm vi đo lường. Phải công bố rõ mẫu số và kỳ đo.
+
+Không gọi lãi đóng góp hoặc kết quả quản trị sau phân bổ là lợi nhuận sau thuế. Không cộng trừ thuế GTGT đầu ra/đầu vào tùy tiện vào giá trị doanh thu/chi phí; kế toán phải xác định giá trị trước thuế, thuế được khấu trừ/không được khấu trừ và cách trình bày.
+
+### 13.12. Ví dụ minh họa cách đọc một Work Order
+
+Ví dụ giả định, chỉ nhằm minh họa cách phân biệt dữ liệu:
+- Giá trị dịch vụ được duyệt/nghiệm thu: 10.000.000 đồng.
+- Vật tư thực dùng: 2.500.000 đồng.
+- Nhân công trực tiếp theo thời gian thực tế và đơn giá chi phí được duyệt: 1.800.000 đồng.
+- Đi lại và chi phí hiện trường trực tiếp được duyệt: 300.000 đồng.
+- Thuê ngoài trực tiếp: 400.000 đồng.
+
+Chi phí trực tiếp minh họa là 5.000.000 đồng; lãi đóng góp trước chi phí chung là 5.000.000 đồng. Con số này chưa trừ chi phí chung, chi phí tài chính, thuế và các khoản khác; cũng không chứng minh đây là tỷ suất lợi nhuận điển hình của ngành.
+
+Nếu sau đó phát sinh 700.000 đồng chi phí làm lại do lỗi cung cấp dịch vụ, khoản này phải liên kết hồ sơ bảo hành/khiếu nại và Work Order gốc. Báo cáo quản trị có thể trình bày:
+- Kết quả ban đầu trước làm lại.
+- Chi phí làm lại phát sinh sau đó.
+- Kết quả sau khi tính chi phí làm lại.
+
+Không sửa ngược hoặc xóa lịch sử chi phí ban đầu.
+
+### 13.13. Thiết kế dữ liệu và kiểm soát ở mức nghiệp vụ (chưa phải ERD)
+
+Các bản ghi tối thiểu cần có:
+- Cost Estimate Line: dòng chi phí dự kiến, số lượng, đơn giá, phiên bản và người duyệt.
+- Labor Time Entry: nhân viên, Work Order, loại thời gian, thời điểm bắt đầu/kết thúc, thời lượng, người xác nhận.
+- Material Consumption: vật tư, lượng sử dụng, kho/nguồn cấp, giá trị, chứng từ xuất/hoàn trả.
+- Expense Entry: khoản chi, người chi, Work Order, loại chi, chứng từ, trạng thái duyệt.
+- Vendor Service/Invoice Link: nhà cung cấp, nội dung, Work Order, nghiệm thu, hóa đơn.
+- Overhead Allocation: cost pool, kỳ, tiêu thức, hệ số, số phân bổ và phiên bản chính sách.
+- Rework/Warranty Case: Work Order gốc, nguyên nhân, trách nhiệm đang xác minh, chi phí và kết quả xử lý.
+- Cost Adjustment: điều chỉnh, lý do, người tạo, người duyệt, dữ liệu trước/sau.
+- Work Order Financial Snapshot: ảnh chụp kết quả tại thời điểm chốt, phiên bản và người xác nhận.
+
+Các bản ghi phải lưu nguồn chứng từ và trạng thái. Không xóa lịch sử khi thay đổi giá, giờ công, vật tư hoặc phân bổ. Thay đổi sau khi chốt phải tạo điều chỉnh có audit trail.
+
+### 13.14. Các câu hỏi cần doanh nghiệp xác nhận
+
+1. Doanh nghiệp muốn xem lợi nhuận theo Work Order, hợp đồng, khách hàng, đội kỹ thuật, khu vực hay tất cả?
+2. Đơn giá chi phí lao động/giờ do bộ phận nào xây dựng và duyệt, cập nhật theo tháng/quý hay theo thay đổi lương?
+3. Những thành phần nào của chi phí nhân sự được tính vào đơn giá lao động trực tiếp?
+4. Thời gian di chuyển, chờ khách, chờ vật tư, chuẩn bị và nghiệm thu được phân loại thế nào?
+5. Chi phí xe, xăng, cầu đường và gửi xe được ghi trực tiếp hay phân bổ theo tuyến/ca?
+6. Tiêu thức phân bổ chi phí điều phối, quản lý đội, kho, phương tiện và công cụ dùng chung?
+7. Giá vật tư xuất kho áp dụng phương pháp nào theo chính sách kế toán?
+8. Ai xác nhận lượng vật tư thực dùng và vật tư hoàn trả?
+9. Chi phí làm lại do lỗi kỹ thuật, lỗi vật tư, khách đổi yêu cầu và nguyên nhân bên ngoài được phân loại thế nào?
+10. Cam kết bảo hành dịch vụ kéo dài bao lâu, điều kiện từ chối và người phê duyệt ngoại lệ?
+11. Kế toán xác định cách ghi nhận nghĩa vụ bảo hành dịch vụ và dự phòng (nếu có) ra sao?
+12. Khi nào Work Order được coi là đủ điều kiện chốt giá thành: hoàn thành kỹ thuật, nghiệm thu khách hàng, đủ chứng từ hay kế toán duyệt?
+13. Chi phí chờ hóa đơn/chờ hoàn ứng/chờ kiểm tra được hiển thị ở báo cáo nào?
+14. Có cần khóa sổ chi phí theo tháng và cho phép điều chỉnh kỳ đã khóa qua phê duyệt không?
+15. Biên lợi nhuận tối thiểu/điểm cảnh báo có tồn tại không, ai được quyền thiết lập?
+16. Doanh nghiệp muốn xem báo cáo dự toán-thực tế theo loại dịch vụ, thiết bị, độ phức tạp và đội kỹ thuật ra sao?
+
+Các mục trên phải được đưa vào workshop và Open Decisions Register. Không tự đặt tỷ lệ lợi nhuận mục tiêu, định mức giờ, tỷ lệ bảo hành hoặc hệ số phân bổ.
+
+## 14. Danh mục nguồn đã sử dụng
 
 1. Đồng Hồ Hải Triều — Tuyển dụng kỹ thuật viên điện/điện lạnh nội bộ: https://tuyendung.donghohaitrieu.com/ky-thuat-vien-dien-dien-lanh
 2. TopCV — Black Pearl, kỹ thuật điện nước Hải Phòng: https://www.topcv.vn/viec-lam/nhan-vien-ky-thuat-dien-nuoc/2235897.html
@@ -813,7 +1059,17 @@ Các quyết định này phải được cập nhật vào Open Decisions Regis
 23. Ngân hàng Chính sách xã hội — Bài giảng nghiệp vụ ngân quỹ, phần quy trình thu/chi tiền mặt và kiểm đếm: https://vbsp.org.vn/wp-content/uploads/2023/04/BAI-2-NGHIEP-VU-NGAN-QUY.pdf
 24. Kreston Vietnam — Thư viện kế toán, tài khoản 131 theo Thông tư 99/2025/TT-BTC (nguồn tra cứu hỗ trợ, đối chiếu bản Công báo): https://thuvien.kreston.vn/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/131/
 
-## 14. Nhật ký thay đổi
+25. Cổng Công báo Chính phủ — Thông tư 99/2025/TT-BTC, phần TK 154 và TK 632: https://congbao.chinhphu.vn/tai-ve-van-ban-so-99-2025-tt-btc-46529-59637?format=pdf
+26. Thư viện Kreston — VAS 02 Hàng tồn kho, văn bản chuẩn mực và nội dung phân bổ chi phí: https://thuvien.kreston.vn/ke-toan/chuan-muc-ke-toan/vas-02/
+27. Thư viện Kreston — VAS 14 Doanh thu và thu nhập khác, điều kiện ghi nhận doanh thu dịch vụ: https://thuvien.kreston.vn/ke-toan/chuan-muc-ke-toan/vas-14/
+28. Cổng Công báo Chính phủ — Luật Bảo vệ quyền lợi người tiêu dùng 19/2023/QH15, Điều 36: https://congbao.chinhphu.vn/tai-ve-van-ban-so-19-2023-qh15-39843-45917
+29. Microsoft Learn — Dynamics 365 Field Service, Work Order Experience: https://learn.microsoft.com/en-us/dynamics365/field-service/work-order-experience
+30. Microsoft Learn — Dynamics 365 Field Service, Work Order Architecture và nhật ký thời gian/chi phí lao động: https://learn.microsoft.com/en-us/dynamics365/field-service/field-service-architecture
+31. Microsoft Learn — Dynamics 365 Field Service, cấu hình tính chi phí dự toán và thực tế theo Work Order: https://learn.microsoft.com/en-us/dynamics365/field-service/configure-default-settings
+32. Odoo 18 — Project Profitability, theo dõi doanh thu và chi phí nhân công/vật tư/mua hàng/chi phí/bảo hành sau bán: https://www.odoo.com/documentation/18.0/applications/services/project/project_management/project_profitability.html
+33. Bộ Tài chính — Quy định mới về chế độ kế toán doanh nghiệp, giới thiệu Thông tư 99/2025/TT-BTC: https://www.mof.gov.vn/tin-tuc-tai-chinh/tin-chinh-sach-tai-chinh/quy-dinh-moi-ve-che-do-ke-toan-doanh-nghiep/
+
+## 15. Nhật ký thay đổi
 
 | Phiên bản | Ngày | Nội dung |
 |---|---|---|
@@ -823,3 +1079,4 @@ Các quyết định này phải được cập nhật vào Open Decisions Regis
 | 0.4 | 25/12/2026 | Nghiên cứu sâu cấu phần thu nhập, bốn mô hình trả lương, tiêu chí thưởng, thời gian di chuyển/chờ, phân bổ chi phí nhân công và quyết định cần xác nhận |
 | 0.5 | 25/12/2026 | Bổ sung nghiên cứu kho đội/kho xe, luồng cấp phát-sử dụng-hoàn trả-thu hồi, mua hàng, kiểm kê, benchmark FSM và căn cứ kế toán |
 | 0.6 | 25/12/2026 | Bổ sung nghiên cứu thu tiền hiện trường, bàn giao tiền, chuyển khoản, thu trước, hóa đơn, công nợ, tạm ứng/hoàn ứng, thanh toán nhà cung cấp và kiểm soát dòng tiền |
+| 0.7 | 25/12/2026 | Bổ sung giá vốn và lợi nhuận theo Work Order, chi phí nhân công/vật tư/chi phí chung, sai lệch dự toán-thực tế, làm lại/bảo hành và yêu cầu dữ liệu quản trị |
