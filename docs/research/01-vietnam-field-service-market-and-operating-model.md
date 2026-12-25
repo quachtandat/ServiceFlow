@@ -1,7 +1,7 @@
 # Nghiên cứu thị trường và mô hình vận hành dịch vụ kỹ thuật tại Việt Nam
 
 - Mã tài liệu: RSH-01
-- Phiên bản: 0.1
+- Phiên bản: 0.4
 - Ngày nghiên cứu: 25/12/2026
 - Trạng thái: Nghiên cứu bước đầu; chưa phải kết luận đại diện toàn ngành
 - Phạm vi: Dịch vụ kỹ thuật hiện trường, bảo trì nội bộ, bảo trì hệ thống/công trình; ưu tiên mô hình doanh nghiệp trực tiếp quản lý kỹ thuật viên
@@ -213,7 +213,157 @@ Các vòng nghiên cứu tiếp theo cần ưu tiên:
 4. Nghiên cứu dòng tiền khách hàng, tiền mặt kỹ thuật viên, tạm ứng và công nợ.
 5. Phỏng vấn/thu thập biểu mẫu thực tế nếu có thể; đánh dấu rõ nội dung chưa thể xác minh từ nguồn công khai.
 
-## 10. Danh mục nguồn đã sử dụng
+## 10. Nghiên cứu chuyên sâu: cơ chế trả lương kỹ thuật viên
+
+### 10.1. Bằng chứng công khai về các cấu phần thu nhập
+
+Các tin tuyển dụng cho thấy một số doanh nghiệp công bố thu nhập thành nhiều thành phần:
+
+| Doanh nghiệp/vị trí | Thành phần được công bố | Ý nghĩa tham khảo |
+|---|---|---|
+| Hải Triều — kỹ thuật điện/điện lạnh nội bộ | Lương cứng; phụ cấp; lương ngoài giờ; công tác phí; xăng xe/hao mòn xe | Phân biệt lương cố định với chi phí đi công tác và thời gian ngoài giờ |
+| Coway Vina — nhân viên kỹ thuật tại Hải Phòng | Lương cơ bản + hỗ trợ cố định; lương hiệu suất; tiền làm thêm; phụ cấp xăng xe và điện thoại | Thu nhập có phần cố định và phần biến đổi; tin không công bố công thức KPI |
+| Thiên Bình — kỹ thuật điện nước/thiết bị bếp | Lương cứng; thưởng theo vụ việc/công trình; chia lợi nhuận sửa chữa thiết bị; hoa hồng tư vấn bán thiết bị | Ví dụ về thưởng theo công việc và hoạt động bán hàng; không công bố cách chia |
+| IMT — kỹ thuật viên bảo trì HVAC | Lương tháng; thưởng theo đánh giá công việc và hiệu quả chung dự án; ăn trưa, công tác, nhà ở | Ví dụ về thưởng hiệu quả dự án và phụ cấp công tác |
+
+Nguồn:
+- Hải Triều: https://tuyendung.donghohaitrieu.com/ky-thuat-vien-dien-dien-lanh
+- Coway Vina: https://www.topcv.vn/viec-lam/nhan-vien-ky-thuat-tai-hai-phong-thu-nhap-12-18-trieu-di-lam-ngay/2205516.html
+- Thiên Bình: https://www.topcv.vn/viec-lam/nhan-vien-ky-thuat-dien-nuoc/1888905.html
+- IMT: https://hnivc.edu.vn/viec-lam2.html
+
+Các tin tuyển dụng chỉ xác nhận doanh nghiệp đã công bố những thành phần trên cho vị trí cụ thể. Không đủ dữ liệu để suy ra tỷ trọng lương cứng/biến đổi, mức thưởng trung bình hoặc tỷ lệ doanh nghiệp áp dụng.
+
+### 10.2. Phân biệt các nhóm khoản tiền
+
+| Nhóm | Bản chất cần quản lý | Ví dụ | Không nên xử lý như |
+|---|---|---|---|
+| Lương theo hợp đồng | Khoản trả cho công việc theo thỏa thuận lao động | Lương tháng, giờ, sản phẩm hoặc khoán | Doanh thu Work Order |
+| Tiền làm thêm/ban đêm/ngày nghỉ | Khoản trả theo thời gian và điều kiện làm việc thuộc diện áp dụng | Xử lý sự cố ngoài ca, làm đêm | Thưởng hiệu suất tùy ý |
+| Phụ cấp/chế độ khuyến khích | Theo thỏa thuận hoặc quy chế áp dụng | Phụ cấp trách nhiệm, ca, kỹ năng | Hoàn ứng chi phí thực tế |
+| Hoàn chi phí công tác | Hoàn khoản chi phục vụ nhiệm vụ theo chính sách và chứng từ | Lưu trú, đi lại, xăng xe theo định mức/chứng từ | Lương hoặc thưởng nếu bản chất là hoàn chi |
+| Thưởng hiệu suất/chất lượng | Khoản thưởng theo quy chế và tiêu chí được công bố | Thưởng chất lượng, kết quả dự án | Khoản lương mặc định chưa có điều kiện |
+| Hoa hồng bán hàng | Khoản khuyến khích gắn với hoạt động bán hàng theo quy chế | Tư vấn bán thiết bị | Tiền công sửa chữa nếu không phát sinh bán hàng |
+
+Phân loại kế toán, thuế và bảo hiểm của từng khoản phải được kế toán/nhân sự/pháp chế xác định theo bản chất, hồ sơ và quy định hiện hành. Bảng trên là phân loại nghiệp vụ để thiết kế hệ thống, không phải kết luận thuế hoặc bảo hiểm.
+
+### 10.3. Bốn mô hình trả lương có thể xem xét
+
+Đây là các phương án thiết kế để doanh nghiệp lựa chọn, không phải kết luận rằng thị trường có một mô hình chuẩn.
+
+**Mô hình A — Lương tháng cố định + khoản theo luật + phụ cấp/chế độ**
+
+- Phù hợp để xem xét cho đội bảo trì nội bộ, có lịch bảo trì định kỳ và xử lý sự cố.
+- Ưu điểm: thu nhập ổn định, không tạo động lực bỏ qua kiểm tra hoặc rút ngắn công việc để chạy số lượng.
+- Hạn chế: cần cơ chế ghi nhận hiệu suất và chất lượng để phân biệt mức đóng góp.
+- Bằng chứng tham khảo: Hải Triều công bố lương cứng cùng lương ngoài giờ và công tác phí; Thiên Bình cũng công bố lương cứng.
+
+**Mô hình B — Lương cố định + thưởng theo Work Order/công trình**
+
+- Có thể xem xét với công việc lắp đặt, sửa chữa có đầu ra và tiêu chí nghiệm thu rõ.
+- Thưởng nên xác định sau khi hoàn thành điều kiện như nghiệm thu, hồ sơ đầy đủ và xử lý vấn đề chất lượng thuộc phạm vi.
+- Cần quy định cách chia cho đội nhiều người, công việc phát sinh, bảo hành/làm lại, khách hủy và trường hợp Work Order chưa thu được tiền.
+- Bằng chứng tham khảo: tin Thiên Bình công bố thưởng theo vụ việc/công trình và chia lợi nhuận sửa chữa; không có công thức chia công khai.
+
+**Mô hình C — Lương theo sản phẩm hoặc khoán**
+
+- Bộ luật Lao động cho phép hai bên thỏa thuận hình thức trả lương theo thời gian, sản phẩm hoặc khoán.
+- Chỉ nên xem xét khi khối lượng, chất lượng, điều kiện hoàn thành, đơn giá và cách xử lý phát sinh có thể xác định minh bạch.
+- Rủi ro: kỹ thuật viên có thể chịu bất lợi khi gặp thiết bị khó, thiếu vật tư, chờ khách, điều kiện hiện trường khác dự kiến hoặc công việc an toàn đòi hỏi thêm thời gian.
+- Không lấy định mức kỹ thuật làm bằng chứng tự động rằng nhân viên làm chậm hoặc phải bị trừ lương.
+- Nếu công việc khoán kéo dài nhiều tháng, Điều 97 quy định về tạm ứng hằng tháng theo khối lượng công việc đã làm.
+
+**Mô hình D — Lương cố định + thưởng năng suất/chất lượng + phụ cấp**
+
+- Có thể cân bằng tính ổn định của đội nội bộ với động lực hoàn thành công việc.
+- Thưởng nên dựa trên nhiều tiêu chí: hoàn thành đúng phạm vi, chất lượng nghiệm thu, tỷ lệ làm lại/bảo hành, tuân thủ an toàn, hồ sơ đầy đủ và đánh giá khách hàng.
+- Không nên chỉ thưởng theo số Work Order đóng hoặc doanh thu, vì có thể tạo động lực nhận việc dễ, bỏ qua bảo trì phòng ngừa hoặc đóng việc trước khi xử lý triệt để.
+- Đây là phương án đáng đưa vào workshop để so sánh, chưa phải quyết định mô hình lương ServiceFlow.
+
+### 10.4. Thiết kế thưởng để tránh khuyến khích hành vi sai
+
+| Nhóm tiêu chí | Chỉ số có thể theo dõi | Rủi ro nếu dùng đơn lẻ |
+|---|---|---|
+| Sản lượng | Số Work Order hoàn tất, số lần bảo trì | Dễ ưu tiên việc nhanh/dễ, đóng việc sớm |
+| Chất lượng | Nghiệm thu đạt, lỗi quay lại, bảo hành/làm lại | Có thể bị ảnh hưởng bởi lỗi thiết bị hoặc vật tư ngoài kiểm soát |
+| Tiến độ | Đúng lịch, thời gian phản hồi, thời gian xử lý | Có thể thúc đẩy làm nhanh nhưng bỏ qua an toàn |
+| An toàn | Checklist an toàn, sự cố, tuân thủ quy trình | Có nguy cơ che giấu sự cố để giữ thưởng |
+| Kỷ luật hồ sơ | Nhật ký, ảnh, vật tư, chữ ký/xác nhận | Tránh hồ sơ thiếu và khó quyết toán |
+| Khách hàng | Mức độ hài lòng, khiếu nại hợp lệ | Cần xác minh phản hồi và phân biệt lỗi chủ quan/khách quan |
+| Hiệu quả chi phí | Chênh lệch dự toán-thực tế có giải trình | Không phạt tự động vì thay đổi phạm vi hoặc thiếu vật tư |
+
+Đề xuất kiểm soát:
+- Chốt tiêu chí, trọng số, kỳ đánh giá và người duyệt trước kỳ áp dụng.
+- Lưu dữ liệu gốc và phiên bản quy chế thưởng.
+- Có trạng thái chờ xác minh khi phát sinh khiếu nại, làm lại hoặc tranh chấp.
+- Không tự động trừ lương cơ bản khi KPI không đạt; thưởng biến đổi phải tuân theo quy chế và thỏa thuận phù hợp.
+- Không lấy số lượng sự cố được báo cáo thấp làm tiêu chí thưởng nếu có nguy cơ khiến nhân viên che giấu sự cố.
+
+### 10.5. Thời gian di chuyển, chờ và làm việc tại hiện trường
+
+Chưa có đủ bằng chứng công khai để kết luận các doanh nghiệp Việt Nam trong phân khúc này thống nhất trả lương thời gian di chuyển hoặc chờ như thế nào. Đây là chính sách phải xác nhận theo cách tổ chức công việc và quy định lao động, không tự đặt công thức chung.
+
+ServiceFlow nên ghi nhận tách biệt các khoảng thời gian để có dữ liệu kiểm soát:
+- Thời gian làm việc trực tiếp tại hiện trường.
+- Thời gian di chuyển giữa điểm xuất phát, địa điểm khách hàng và điểm tiếp theo.
+- Thời gian chờ khách, chờ phê duyệt, chờ vật tư hoặc chờ điều phối.
+- Thời gian nghỉ theo ca.
+- Thời gian làm thêm đã được yêu cầu/phê duyệt.
+- Thời gian đào tạo, họp, nhận/trả dụng cụ hoặc nhiệm vụ nội bộ nếu có.
+
+Mỗi khoảng thời gian cần có loại, thời điểm bắt đầu/kết thúc, Work Order hoặc nhiệm vụ liên quan, người ghi nhận và lý do chờ/ngoại lệ. Dữ liệu thời gian là bằng chứng vận hành; việc phân loại khoảng thời gian nào được tính là thời giờ làm việc và trả lương phải do chính sách nhân sự/pháp chế xác nhận.
+
+### 10.6. Ghi nhận giờ công và phân bổ chi phí nhân công
+
+Đối với Work Order có nhiều kỹ thuật viên:
+- Ghi nhận thời gian thực tế của từng thành viên, không chỉ tổng giờ của cả đội.
+- Ghi nhận người thực hiện, vai trò, thời điểm, nhiệm vụ và lý do điều chỉnh.
+- Thời gian chuẩn dùng để lập kế hoạch/so sánh, không tự động thay thế thời gian thực tế.
+- Phân bổ chi phí nhân công trực tiếp theo thời gian thực tế và đơn giá chi phí lao động phù hợp đã được kế toán xác định.
+- Nếu một người tham gia nhiều Work Order trong cùng ca, cần tránh ghi trùng giờ.
+- Thời gian chờ do thiếu vật tư, khách thay đổi phạm vi hoặc điều phối phải có mã lý do, không quy toàn bộ thành lỗi cá nhân.
+- Làm lại/bảo hành phải liên kết Work Order gốc để phân tích nguyên nhân và chi phí, không tự động tính là sản lượng mới để thưởng.
+
+Công thức phân tích nội bộ có thể dùng sau khi kế toán xác nhận cách xác định đơn giá:
+
+Chi phí nhân công trực tiếp của Work Order = Tổng (giờ công trực tiếp được phân bổ của từng nhân viên × đơn giá chi phí lao động tương ứng).
+
+Đây là công thức phân tích giá thành đề xuất, không phải công thức tính lương trả cho người lao động.
+
+### 10.7. Căn cứ pháp lý cần phản ánh trong thiết kế
+
+Bộ luật Lao động 45/2019/QH14, bản Công báo Chính phủ:
+https://congbao.chinhphu.vn/tai-ve-van-ban-so-45-2019-qh14-30232-29070?format=pdf
+
+Các điều cần lưu ý:
+- Điều 95: trả lương căn cứ tiền lương đã thỏa thuận, năng suất và chất lượng; bảng kê mỗi kỳ trả lương phải thể hiện lương, làm thêm, làm ban đêm và khoản khấu trừ.
+- Điều 96: hình thức trả lương theo thời gian, sản phẩm hoặc khoán do hai bên thỏa thuận.
+- Điều 97: quy định kỳ hạn trả lương; lương theo sản phẩm/khoán kéo dài nhiều tháng có cơ chế tạm ứng hằng tháng theo khối lượng đã làm.
+- Điều 98: tiền lương làm thêm giờ và làm ban đêm theo mức tối thiểu luật định.
+- Điều 101: tạm ứng tiền lương theo điều kiện luật định/thỏa thuận.
+- Điều 102: khấu trừ tiền lương chỉ trong trường hợp luật quy định về bồi thường thiệt hại do làm hư hỏng dụng cụ, thiết bị, tài sản; người lao động có quyền biết lý do; mức khấu trừ hằng tháng không quá 30% tiền lương thực trả sau các khoản bắt buộc theo điều luật.
+- Điều 103: nâng lương, nâng bậc, phụ cấp, trợ cấp và chế độ khuyến khích theo thỏa thuận hoặc quy định của người sử dụng lao động.
+- Điều 104: thưởng căn cứ kết quả sản xuất, kinh doanh và mức độ hoàn thành công việc; quy chế thưởng phải được công bố công khai theo điều luật.
+- Điều 105–107: giới hạn thời giờ làm việc bình thường, giờ làm ban đêm và điều kiện/giới hạn làm thêm giờ.
+
+Trước khi đưa vào sản phẩm cần rà soát văn bản sửa đổi/bổ sung, văn bản hướng dẫn hiện hành và cách áp dụng cho từng trường hợp lao động.
+
+### 10.8. Các quyết định doanh nghiệp cần xác nhận
+
+1. Đội kỹ thuật áp dụng lương tháng cố định, lương sản phẩm/khoán hay mô hình kết hợp?
+2. Những loại công việc nào được thưởng theo Work Order/công trình?
+3. Tiêu chí nghiệm thu và thời điểm đủ điều kiện ghi nhận thưởng là gì?
+4. Cách chia thưởng khi nhiều kỹ thuật viên cùng làm một Work Order?
+5. Có thưởng theo chất lượng, tỷ lệ làm lại, bảo trì đúng lịch hoặc phản hồi khách hàng không?
+6. Chính sách chi trả thời gian di chuyển và thời gian chờ?
+7. Cách tính phụ cấp xăng xe/điện thoại/công tác: định mức, chứng từ hay khoản cố định?
+8. Cách tính làm thêm giờ, ca đêm, ngày nghỉ và quy trình phê duyệt?
+9. Ai lập, kiểm tra, duyệt bảng công, bảng lương và bảng thưởng?
+10. Cách xử lý khiếu nại về giờ công, KPI, thưởng hoặc khoản chi phí?
+
+Các quyết định này cần được ghi nhận ở Open Decisions Register và cập nhật BR/FR liên quan sau khi được doanh nghiệp phê duyệt.
+
+## 11. Danh mục nguồn đã sử dụng
 
 1. Đồng Hồ Hải Triều — Tuyển dụng kỹ thuật viên điện/điện lạnh nội bộ: https://tuyendung.donghohaitrieu.com/ky-thuat-vien-dien-dien-lanh
 2. TopCV — Black Pearl, kỹ thuật điện nước Hải Phòng: https://www.topcv.vn/viec-lam/nhan-vien-ky-thuat-dien-nuoc/2235897.html
@@ -227,7 +377,8 @@ Các vòng nghiên cứu tiếp theo cần ưu tiên:
 10. Odoo 19 — Worksheets: https://www.odoo.com/documentation/19.0/applications/services/field_service/worksheets.html
 11. CONSFAST — Tính năng ERP cho thi công, kho, mua hàng, nhân sự và tài chính: https://consfast.vn/tinh-nang-noi-bat-erp-consfast
 12. JobOKO — Báo cáo thị trường tuyển dụng, việc làm 2027 (dữ liệu tuyển dụng 2026, khảo sát HR và người lao động): https://f-vn.joboko.com/docs/bao-cao-thi-truong-2026-2027/VI_%5BJobOKO%5D_bao_cao_thi_truong_tuyen_dung_2027.pdf
-13. Cổng Công báo Chính phủ — Văn bản hợp nhất Bộ luật Lao động: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/8/46084/58727-1-20251309-1310125-vbhn-vpqh.pdf
+13. Cổng Công báo Chính phủ — Bộ luật Lao động 45/2019/QH14, bản Công báo: https://congbao.chinhphu.vn/tai-ve-van-ban-so-45-2019-qh14-30232-29070?format=pdf
+14. Cổng Công báo Chính phủ — Văn bản hợp nhất Bộ luật Lao động: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/8/46084/58727-1-20251309-1310125-vbhn-vpqh.pdf
 
 ## 11. Nhật ký thay đổi
 
@@ -236,3 +387,4 @@ Các vòng nghiên cứu tiếp theo cần ưu tiên:
 | 0.1 | 25/12/2026 | Tạo bản nghiên cứu bước đầu về mô hình vận hành, ví dụ tuyển dụng, benchmark FSM, kho vật tư và căn cứ lao động |
 | 0.2 | 25/12/2026 | Bổ sung dữ liệu lương JobOKO 2026–2027, phương pháp và giới hạn đại diện; bổ sung hình thức trả lương, kỳ hạn, bảng kê và quy định thưởng/phụ cấp |
 | 0.3 | 25/12/2026 | Bổ sung Điều 102 về giới hạn khấu trừ tiền lương và nguyên tắc không tự động khấu trừ chênh lệch tiền/vật tư |
+| 0.4 | 25/12/2026 | Nghiên cứu sâu cấu phần thu nhập, bốn mô hình trả lương, tiêu chí thưởng, thời gian di chuyển/chờ, phân bổ chi phí nhân công và quyết định cần xác nhận |
