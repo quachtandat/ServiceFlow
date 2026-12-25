@@ -38,6 +38,10 @@ ServiceFlow là hệ thống quản lý hoạt động cung cấp dịch vụ k�
 - Quy trình xử lý lỗi tối đa 3 vòng sửa và kiểm thử lại. Lỗi chưa giải quyết phải được ghi nhận minh bạch.
 - Không tự suy đoán quyết định nghiệp vụ, hạn mức, chính sách hoặc quy định pháp lý. Nội dung chưa xác nhận phải được đánh dấu rõ.
 
+## Nghiên cứu ngành và thị trường
+
+[RSH-01 — Nghiên cứu thị trường và mô hình vận hành dịch vụ kỹ thuật tại Việt Nam](docs/research/01-vietnam-field-service-market-and-operating-model.md) là bản nghiên cứu bước đầu về ba nhóm vận hành, ví dụ tuyển dụng/lương đăng tuyển, benchmark Field Service, kho vật tư và căn cứ lao động. Đây chưa phải khảo sát đại diện toàn ngành; các khoảng trống và nội dung cần xác minh được ghi rõ trong tài liệu.
+
 ## Trạng thái repository
 
 Repository đang được khởi tạo từ bộ tài liệu nghiệp vụ. Chưa có source code ứng dụng ở thời điểm tạo tài liệu này.
