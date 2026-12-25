@@ -1,6 +1,6 @@
 # SYSTEM_MAP — Bản đồ tài liệu và hệ thống ServiceFlow
 
-- Phiên bản: 1.6
+- Phiên bản: 1.7
 - Cập nhật: 25/12/2026
 - Trạng thái repository: Đang xây dựng bộ tài liệu nghiệp vụ; chưa có source code ứng dụng.
 
@@ -29,6 +29,7 @@ Khi source code được tạo, phải cập nhật bản đồ này cùng mỗi
 | Decision Workshop Plan | `docs/decision-workshop-plan.md` | Phân tuyến 153 quyết định thành 8 phiên xác nhận, bằng chứng cần thu thập, mẫu biên bản và cổng trước BA-10 |
 | GOV-02 — Discovery Kit | `docs/11-as-is-to-be-discovery-kit.md` | Bộ câu hỏi 8 workshop, process walk-through AS-IS, mẫu TO-BE, Evidence Register, Decision Log và ma trận truy vết 153 mã OPEN đến QID; 22 RSH-OPEN theo dõi riêng |
 | GOV-03 — Field Pilot Validation | `docs/12-field-pilot-validation-plan.md` | Kế hoạch pilot, phạm vi/mẫu, data dictionary, activity code, đo thời gian, đối soát vật tư, giá vốn/lãi góp, chất lượng dữ liệu, cổng G0–G5 và mẫu báo cáo; chưa triển khai pilot |
+| QA-BA-02 — Pilot Readiness Audit | `docs/13-pilot-readiness-audit.md` | Rà soát cấu trúc và nhất quán GOV-03, liệt kê PILOT-001–PILOT-010, blocker và điều kiện trước pilot; chưa có dữ liệu pilot thực tế |
 | Nghiên cứu ngành và thị trường | `docs/research/01-vietnam-field-service-market-and-operating-model.md` | Bằng chứng công khai về mô hình vận hành, tuyển dụng/lương đăng tuyển, benchmark FSM, kho vật tư, dòng tiền, giá vốn/chi phí Work Order, định giá/báo giá, điều phối/SLA, tài sản khách hàng/chất lượng dịch vụ, KPI/tích hợp/an toàn thông tin, đối tác/hoa hồng/nhà thầu phụ, benchmark thị trường/giá dịch vụ, mô hình cạnh tranh và căn cứ pháp lý-kế toán; phân biệt quan sát với đề xuất và khoảng trống |
 | Bản đồ hệ thống | `SYSTEM_MAP.md` | Bắt đầu mọi công việc sửa chức năng hoặc cập nhật kiến trúc |
 
