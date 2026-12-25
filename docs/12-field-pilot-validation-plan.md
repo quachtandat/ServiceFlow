@@ -199,6 +199,62 @@ Nếu doanh thu thuần bằng 0 hoặc âm, không tính tỷ lệ; báo cáo g
 
 Không gọi lãi góp WO là lợi nhuận ròng hoặc lợi nhuận doanh nghiệp.
 
+### 5.6. Đơn giá chi phí lao động và mẫu số phân bổ
+
+Không dùng một phép chia tùy ý giữa lương tháng và số giờ của một Work Order. Trước khi tính, HR/kế toán phải xác định:
+- Cost pool: khoản chi phí lao động do doanh nghiệp thực chịu và được phép đưa vào mô hình quản trị/giá thành theo chính sách đã duyệt.
+- Thành phần bị loại: khoản khấu trừ từ người lao động, khoản thu hộ/khấu trừ hộ hoặc khoản đã nằm trong một cost pool khác; tránh cộng trùng.
+- Kỳ tính: tháng/kỳ lương hoặc kỳ phù hợp với dữ liệu.
+- Mẫu số: giờ năng lực bình thường/giờ có thể phân công theo phương pháp được duyệt, có xử lý nghỉ, đào tạo, họp, công việc nội bộ và biến động công suất.
+- Cách tính riêng cho lương cố định, khoản biến đổi, phụ cấp, làm thêm giờ và nhóm chức danh/cấp bậc nếu cấu trúc chi phí khác nhau.
+
+Công thức khung:
+
+**Đơn giá chi phí lao động trực tiếp/giờ = Cost pool lao động được phân bổ / Giờ năng lực phân bổ theo phương pháp đã duyệt.**
+
+**Chi phí lao động trực tiếp WO = Tổng theo từng nhân viên (giờ trực tiếp được duyệt × đơn giá tương ứng).**
+
+Nếu dùng công suất bình thường làm mẫu số, phần chi phí năng lực không sử dụng phải được theo dõi riêng ở cấp đội/kỳ theo chính sách kế toán/quản trị; không tự dồn toàn bộ vào một số WO ít ỏi. Kế toán phải xác định cost pool và mẫu số phù hợp với chế độ kế toán áp dụng. Không dùng công thức này để tính lương phải trả cho nhân viên.
+
+### 5.7. Quy ước giờ-người và mã hoạt động
+
+- Giờ-người là tổng thời lượng của từng nhân viên tham gia, không phải thời gian đồng hồ của WO. Hai người cùng làm 2 giờ tạo ra 4 giờ-người.
+- Mỗi nhân viên chỉ được ghi nhận một hoạt động tại một khoảng thời gian, trừ trường hợp có cách ghi nhận được giải thích và duyệt.
+- WORK, INSPECT, TEST và hoạt động kỹ thuật trực tiếp khác chỉ được xếp vào direct hours khi danh mục activity code đã được vận hành/kế toán phê duyệt.
+- TRAVEL, WAIT, ADMIN, TRAINING, BREAK, CUSTOMER_CONFIRM và các mã khác phải lưu riêng; việc đưa vào chi phí trực tiếp, chi phí đội hoặc chi phí kỳ cần policy được duyệt.
+- Không bỏ mất thời gian chờ hoặc di chuyển khỏi nhật ký chỉ vì chưa đưa vào giá vốn trực tiếp.
+- Phân biệt thời gian làm việc được trả lương, thời gian có thể phân công và giờ kỹ thuật trực tiếp; ba khái niệm có mẫu số khác nhau.
+
+### 5.8. Định giá vật tư và đối soát tiêu hao
+
+**Chi phí vật tư WO = Tổng (Số lượng thực dùng được xác nhận × Đơn giá xuất kho theo phương pháp kế toán doanh nghiệp áp dụng) + khoản xử lý vật tư trực tiếp được duyệt.**
+
+Phải đối chiếu số lượng đề nghị, duyệt, xuất, nhận, dùng, hoàn tốt, hỏng và thu hồi. Hàng hoàn trả hợp lệ giảm lượng tiêu hao của WO; vật tư hỏng/mất hoặc thu hồi phải có chứng từ và cách xử lý riêng. Phương pháp xác định đơn giá tồn kho không được tự chọn trong phần mềm; kế toán xác nhận phương pháp, thời điểm và cách xử lý điều chỉnh.
+
+### 5.9. Phân bổ chi phí di chuyển và chi phí dùng chung
+
+- Chi phí xác định trực tiếp cho một WO có chứng từ có thể ghi trực tiếp theo policy.
+- Chi phí một chuyến phục vụ nhiều WO phải tạo cost pool chuyến và phân bổ theo tiêu thức được duyệt, ví dụ km, thời gian, số điểm dừng hoặc kết hợp; lưu cả tổng chi phí, danh sách WO, tiêu thức và phiên bản phân bổ.
+- Không tính toàn bộ chi phí chuyến cho từng WO rồi lặp lại ở cấp đội.
+- Chi phí điều phối, kho, quản lý đội, phương tiện dùng chung, công cụ dùng chung và năng lực nhàn rỗi phải được tập hợp riêng theo kỳ/cost pool.
+- Mỗi cost pool cần có nguồn, kỳ, tiêu thức, mẫu số, người duyệt và cách xử lý phần chưa phân bổ.
+- Không phân bổ toàn bộ chi phí cố định kỳ vào một số WO thấp bất thường để kết luận từng WO không hiệu quả; báo cáo riêng chi phí năng lực chưa sử dụng và kết quả đội/kỳ.
+- Kế toán quyết định phần chi phí được tập hợp vào giá thành dịch vụ và phần phải ghi nhận trong kỳ theo chế độ kế toán.
+
+### 5.10. Tách lãi góp, giá vốn quản trị và chi phí hậu mãi
+
+Báo cáo cần giữ các lớp riêng:
+
+1. **Lãi góp trước chi phí chung** = Doanh thu thuần quản trị được xác nhận − Chi phí trực tiếp WO.
+2. **Kết quả sau phân bổ chi phí chung** = Lãi góp trước chi phí chung − Chi phí chung được phân bổ theo chính sách.
+3. **Chi phí bảo hành/làm lại vòng đời** = chi phí thực tế phát sinh sau bán được liên kết về WO gốc, trình bày riêng để phân tích chất lượng và hiệu quả vòng đời.
+
+Không gọi lãi góp trước chi phí chung là lợi nhuận ròng hoặc giá vốn đầy đủ. Nếu báo cáo giá vốn quản trị đã gồm chi phí chung, phải hiển thị riêng cấu phần và phương pháp phân bổ.
+
+Chi phí bảo hành/làm lại có thể được phân tích ở WO gốc hoặc cấp nhóm dịch vụ/kỳ. Nếu một lần xử lý được tạo thành WO hậu mãi riêng, cần liên kết WO gốc và tránh tính cùng khoản chi phí vừa ở WO hậu mãi vừa ở WO gốc. Kế toán xác định cách ghi nhận chính thức; hệ thống giữ dữ liệu nguồn và quan hệ liên kết.
+
+Doanh thu quản trị phải được tính trên cùng cơ sở VAT/thuế với chi phí khi so sánh. Không lấy giá đã gồm VAT trừ chi phí chưa VAT hoặc ngược lại nếu chưa điều chỉnh theo hướng dẫn kế toán. Khoản khách trả trước, tiền thu hộ và công nợ không tự thay thế doanh thu.
+
 ## 6. Chỉ số pilot và định nghĩa đo
 
 | Nhóm | Chỉ số | Công thức/định nghĩa | Nguồn |
@@ -213,7 +269,8 @@ Không gọi lãi góp WO là lợi nhuận ròng hoặc lợi nhuận doanh ngh
 | Thu tiền | Collection reconciliation rate | Giao dịch thu đã đối chiếu được với chứng từ/WO / tổng giao dịch thu trong phạm vi | Phiếu thu/sao kê |
 | Hồ sơ | Record completeness | Số WO có đủ trường bắt buộc theo checklist / số WO trong mẫu | Checklist dữ liệu |
 | Tài chính | Contribution per WO | Doanh thu thuần quản trị trừ chi phí trực tiếp theo phương pháp đã duyệt | Kế toán/WO |
-| Năng lực | Productive direct-time share | Direct hours / tổng giờ làm việc trong cùng phạm vi và cùng quy ước | Chấm công/nhật ký |
+| Năng lực | Direct-time share | Direct hours / giờ làm việc được trả lương trong cùng phạm vi, nhân viên và kỳ đo | Chấm công/nhật ký |
+| Năng lực | Assignable-capacity utilization | Direct hours / giờ có thể phân công sau khi trừ các khoảng không khả dụng đã được duyệt | Lịch ca/nhật ký hoạt động |
 
 Các công thức cần chốt định nghĩa mẫu số, điều kiện đủ dữ liệu, cohort và ngoại lệ trước khi tính. Không so sánh các đội nếu khác dịch vụ, địa bàn, ca, cơ cấu khách hoặc cách ghi nhận.
 
