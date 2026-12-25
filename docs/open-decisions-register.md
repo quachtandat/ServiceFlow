@@ -329,4 +329,5 @@ Chưa chuyển sang mô hình dữ liệu/thiết kế kỹ thuật cho đến k
 | Phiên bản | Ngày | Nội dung |
 |---|---|---|
 | 0.2 | 24/12/2026 | Chuẩn hóa sổ quyết định; trích xuất đúng các dòng OPEN từ BA-01 đến BA-09 và giữ nguyên mã nguồn |
-| 0.3 | 25/12/2026 | Bổ sung 14 câu hỏi mở từ nghiên cứu RSH-01 về chi phí lao động, phương tiện, PPE, năng lực phục vụ, phân bổ chi phí và chất lượng; tách riêng khỏi 153 mục BA-01 đến BA-09 |\n| 0.4 | 25/12/2026 | Bổ sung 8 câu hỏi mở về bảng giá, cấu trúc phí, chiết khấu B2B, costing, điểm hòa vốn, doanh thu/thu tiền, bảo hành và pilot unit economics |
+| 0.3 | 25/12/2026 | Bổ sung 14 câu hỏi mở từ nghiên cứu RSH-01 về chi phí lao động, phương tiện, PPE, năng lực phục vụ, phân bổ chi phí và chất lượng; tách riêng khỏi 153 mục BA-01 đến BA-09 |
+| 0.4 | 25/12/2026 | Bổ sung 8 câu hỏi mở về bảng giá, cấu trúc phí, chiết khấu B2B, costing, điểm hòa vốn, doanh thu/thu tiền, bảo hành và pilot unit economics |
